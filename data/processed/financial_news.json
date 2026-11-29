@@ -1,6 +1,262 @@
 {
-  "updated_at": "2026-11-28T20:45:38.776789+00:00",
+  "updated_at": "2026-11-29T03:25:09.333580+00:00",
   "items": [
+    {
+      "title": "外匯存底連28年正成長恐今年終結",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657038",
+      "summary": "外資11月賣超台股破兆元，資金大舉匯出令新台幣承壓，中央銀行「實彈」穩匯，加上美元居高，市場預期11月外匯存底恐將再度下滑、連3降。由於今年僅剩最後一個月，若12月外資匯出潮...…",
+      "published_at": "2026-11-29T11:10:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "網通族群吹反攻號角 智邦週漲逾26％領軍",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657035",
+      "summary": "隨台股走揚，網通族群上週也吹起反攻號角，其中以網通股王智邦（2345）股價單週漲幅高達26.42%最高，積極跨入光通訊領域的正文（4906）、主攻1.6T交換器的明泰（338...…",
+      "published_at": "2026-11-29T11:00:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "SpaceX太空資料中心點火 貿聯、宣德、萬泰科週漲逾25％",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657033",
+      "summary": "全球AI算力競賽從地表延伸至太空，美國聯邦通訊委員會日前有條件批准美國太空探索科技公司（SpaceX）的太空資料中心計畫，授權部署多達100萬顆衛星，隨著低軌衛星應用範疇持續...…",
+      "published_at": "2026-11-29T10:50:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "算力架構迎變局 CPU成資料中心布局新焦點",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657027",
+      "summary": "隨著全球人工智慧產業面臨新的監管變數，兼顧運算效能、營運成本及安全治理，成為AI商業化的重要課題；另一方面，AI應用從被動回答問題逐漸轉向自主執行任務，帶動資料中心運算架構出...…",
+      "published_at": "2026-11-29T10:40:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "不只拼晶片算力 AI大廠搶攻標準化與量產效率",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656988",
+      "summary": "全球人工智慧基礎設施競爭正從單一繪圖處理器效能，延伸至整座機櫃的運算、網路及系統整合能力。超微、輝達積極推進開放機櫃規格，博通則加速乙太網路技術布局，試圖讓不同晶片與設備能夠...…",
+      "published_at": "2026-11-29T10:30:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "台股震盪慘遭套牢！股民自嘲：持有虧損的台股比打猛健樂還有效",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657236",
+      "summary": "〔財經頻道／綜合報導〕台股近期走勢震盪，不少投資人面臨帳面虧損，投資壓力也成為網路熱議話題。一名股民近日在Threads發文自嘲，持有虧損的台股「比打猛健樂還有效」，不僅吃不下、睡不好，甚至連吃...…",
+      "published_at": "2026-11-29T10:20:06+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "AI基建商機外溢 電源、液冷、高速互連成台廠新金礦",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656976",
+      "summary": "全球AI基礎建設持續升級，台灣供應鏈正迎接新一波成長機會。隨著雲端服務供應商（CSP）擴大新世代AI伺服器部署，鴻海（2317）、廣達（2382）、緯創（3231）、緯穎（6...…",
+      "published_at": "2026-11-29T10:20:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "輝達豪擲千億美元建構「AI永動機」 財務風險隨之升溫",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656968",
+      "summary": "半導體巨擘輝達近年除了透過晶片及軟體平台掌握全球人工智慧（AI）產業發展脈動，更藉由股權投資、算力採購、信用擔保及第三方融資平台等多元方式，協助客戶突破資金與基礎建設瓶頸，從...…",
+      "published_at": "2026-11-29T10:10:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
+      "link": "https://www.cna.com.tw/news/afe/202611290039.aspx",
+      "summary": "（中央社記者蘇思云、呂晏慈台北29日電）金管會目前預告虛擬資產服務法相關子法，初期規劃僅開放銀行兼營交換商、移轉商、保管商及承銷商4類業務。銀行業者觀察，業界多數對交換、移轉與保管業務較有興趣，不過因部分業務僅限法人，若想爭取自然人商機，部分同業考慮透過投資或併購虛擬資產服務商（VASP）達成效益。",
+      "published_at": "2026-11-29T10:06:22+08:00",
+      "source": "中央社產經證券",
+      "category": "台股市場"
+    },
+    {
+      "title": "美政治版圖變天、監管升級 黃仁勳2.0難再大刀闊斧？",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656954",
+      "summary": "黃仁勳從11月12日宣布辭去輝達（NVIDIA）執行長及董事職務，到23日獲董事會全票通過復職，短短11天的去留牽動全球資本市場，從矽谷科技巨頭、華爾街投資人，到美國總統川普...…",
+      "published_at": "2026-11-29T10:00:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "華郵：伊朗藉星鏈衛星網路服務攻擊美軍",
+      "link": "https://www.cna.com.tw/news/aopl/202611290036.aspx",
+      "summary": "（中央社舊金山28日綜合外電報導）「華盛頓郵報」今天引述消息人士報導，在美國與以色列對伊朗發動攻擊後，伊朗利用SpaceX的星鏈（Starlink）衛星網路服務攻擊美軍。",
+      "published_at": "2026-11-29T09:51:16+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策",
+      "link": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+      "summary": "（中央社記者江明晏台北29日電）台股上週強勢反彈3274點，在選前觀望氣氛下指數未收復4萬關卡。感恩節後美股由AI科技股領漲，市場期待選後台股不確定因素消除，有助帶動資金回流。投顧分析，12月將觀察黃仁勳聽證會對AI產業的影響、美國利率決策，待利空出盡後，行情有望迎來反彈。",
+      "published_at": "2026-11-29T09:49:14+08:00",
+      "source": "中央社產經證券",
+      "category": "台股市場"
+    },
+    {
+      "title": "馬斯克：Google有意擴大租用SpaceX算力",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657175",
+      "summary": "〔財經頻道／綜合報導〕美國科技富豪馬斯克（Elon Musk）週六（29日）在社群平台X發文表示，Google有意向SpaceX租用更多運算資源，但並未透露雙方進一步合作的細節。 《路透社》...…",
+      "published_at": "2026-11-29T09:45:38+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "台灣搶美無人機關稅利多 業者：拚進核心供應鏈",
+      "link": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+      "summary": "（中央社記者江明晏台北29日電）美國無人機關稅出爐，台灣與日韓、歐盟等國同享15%低稅率，相較其他競爭對手具優勢，為台廠搶攻美國非紅供應鏈開啟機會。台灣無人機業者指出，關稅利多只是入場券，進入核心供應鏈才是長期價值，「台灣要爭取的是不可取代的產業地位」。",
+      "published_at": "2026-11-29T09:40:07+08:00",
+      "source": "中央社產經證券",
+      "category": "台股市場"
+    },
+    {
+      "title": "洋流未能翻轉台北 小笠原欣幸：沉默螺旋助蔣萬安連任",
+      "link": "https://www.cna.com.tw/news/aopl/202611290031.aspx",
+      "summary": "（中央社記者戴雅真東京29日專電）台灣九合一地方選舉落幕，國民黨成功守住北部票倉。日本學者小笠原欣幸分析，沈伯洋掀起的「洋流」雖然聲勢浩大，卻不敵國民黨支持者的「沉默螺旋」，加上藍白合作奏效，助蔣萬安成功連任台北市長。",
+      "published_at": "2026-11-29T09:32:05+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "川普家族支持加密貨幣暴跌約5成 政治掛鉤數位資產風險受關注",
+      "link": "https://www.cna.com.tw/news/aopl/202611290030.aspx",
+      "summary": "（中央社紐約28日綜合外電報導）由川普家族支持的世界自由金融公司（World Liberty Financial）發行的加密貨幣，一夜之間價格暴跌約50%，凸顯與政治人物關係密切的加密資產具有高度波動性。",
+      "published_at": "2026-11-29T09:30:02+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "台灣邦交國中最大經濟體國家 外媒示警勿掉進中國陷阱",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656706",
+      "summary": "初次上稿11-28 22:00 更新時間11-29 09：04 〔財經頻道／綜合報導〕中美洲媒體Centroamérica360報導，瓜地馬拉應繼續利用與台灣的外交關係，並評估與中國建交...…",
+      "published_at": "2026-11-29T09:04:05+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "馬斯克籲別賣SpaceX股票 達2目標市值將狂飆7500萬倍",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656905",
+      "summary": "初次上稿11-28 22:32 更新時間11-29 09：00 《Business Insider》報導，馬斯克建議投資人繼續持有手中SpaceX的股票，因為只要...…",
+      "published_at": "2026-11-29T09:00:36+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "飯店櫃台不說的秘密！旅客一進門「這些細節」全被看在眼裡",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5656953",
+      "summary": "初次上稿11-28 22:55 更新時間11-29 08：57 〔財經頻道／綜合報導〕當旅客拖著行李走進飯店大廳，櫃台人員最先注意的是什麼？是穿著打扮、名牌包包，還是外貌？外媒訪問5位飯...…",
+      "published_at": "2026-11-29T08:57:10+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "法國經濟較預期更嚴峻 GDP每季萎縮已陷技術性衰退",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5657005",
+      "summary": "初次上稿11-28 23:40 更新時間11-29 08：55 路透報導，法國第3季經濟萎縮的程度較先前預期嚴峻，法國國家統計與經濟研究所（INSEE）27日公佈...…",
+      "published_at": "2026-11-29T08:55:16+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "立陶宛耶誕市集慈善義賣 台灣代表處獻愛心",
+      "link": "https://www.cna.com.tw/news/aopl/202611290027.aspx",
+      "summary": "（中央社記者游堯茹維爾紐斯29日專電）由維爾紐斯國際婦女協會主辦的年度耶誕慈善市集昨日登場，吸引逾40國使館、國際組織及學校共襄盛舉。駐立陶宛台灣代表處連續第3年受邀參與，以特色茶品及益智桌遊投入公益義賣，展現台灣關懷社會的心意。",
+      "published_at": "2026-11-29T08:26:55+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "西班牙選前終場辯論 右翼領袖用詞遭批大男人主義",
+      "link": "https://www.cna.com.tw/news/aopl/202611290023.aspx",
+      "summary": "（中央社記者胡家綺馬德里29日專電）西班牙國會大選今天登場，選前關鍵的4黨領袖電視辯論會上，人民黨黨魁費霍因指責廣泛陣線候選人克勞過去對政府救災保持「沉默」，其用詞與手勢引爆「大男人主義」爭議。",
+      "published_at": "2026-11-29T08:09:46+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "洛杉磯地區規模5.0地震 震碎機場玻璃、客機被迫中止降落",
+      "link": "https://www.cna.com.tw/news/aopl/202611290022.aspx",
+      "summary": "（中央社洛杉磯28日綜合外電報導）美國南加州外海今天發生規模5.0地震，不僅震動洛杉磯地區的窗戶，更迫使一架客機中止降落洛杉磯機場。",
+      "published_at": "2026-11-29T08:00:44+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "布魯塞爾耶誕盛宴登場 擴大舉辦預計吸引400萬遊客",
+      "link": "https://www.cna.com.tw/news/aopl/202611290021.aspx",
+      "summary": "（中央社記者吳柏緯布魯塞爾28日專電）布魯塞爾每年最大的耶誕活動「冬日奇蹟」正式開始，同時進行布魯塞爾大廣場耶誕樹點燈儀式。今年活動適逢25週年，因此擴大舉辦，官方預估活動期間將吸引超過400萬名來自世界各地的遊客共襄盛舉。",
+      "published_at": "2026-11-29T07:45:42+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "房市交易冷3》舊案未清緩推新案 前3季新推案僅去年5成",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5653770",
+      "summary": "舊案還賣不完，不敢再推新案。根據網路房地產平台彙整，2024、2025年，連兩年全台新推建案總銷金額突破2兆元，但今年前三季則僅有1.03兆元，房產業者指出，根據市調數據...…",
+      "published_at": "2026-11-29T07:40:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "房市交易冷2》買賣移轉棟數大餅減 房仲營業員越分越少",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5653763",
+      "summary": "自從央行祭出第七波信用管制之後，房市買氣已連續兩年低迷，根據房產業者彙整近幾年的全國買賣移轉棟數以及房仲業營業員人數變化，2024年全國每位房仲營業員平均可分到近5.5棟...…",
+      "published_at": "2026-11-29T07:35:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "房市交易冷1》房仲業家數僅減2趴 銷售額卻崩35％",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5653756",
+      "summary": "即便9月央行再度鬆綁第二戶房貸管制，但在資金重押股市以及房貸荒等影響之下，整體房地產產業仍處於寒冬。根據財政部統計資料庫彙整，今年前8月房仲業家數衰退至7081家，累積銷...…",
+      "published_at": "2026-11-29T07:30:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "美國眾議員AOC是否選總統 左派組織明年春決定背書人選",
+      "link": "https://www.cna.com.tw/news/aopl/202611290019.aspx",
+      "summary": "（中央社記者廖漢原華盛頓28日專電）美國民主黨左派聯邦眾議員歐加修-寇蒂茲是否爭取2028總統大選提名，是期中選舉後的熱門話題。她所屬的「美國民主社會主義者」共同主席希狄克今天指出，有人可以疏導民眾對國家方向的恐懼，這令人感到興奮，組織將在明年春決定背書人選。",
+      "published_at": "2026-11-29T07:21:37+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "熱門族群》算力拚到外太空 連結元件股大漲",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5655943",
+      "summary": "全球AI算力競賽從地表延伸至太空，美國聯邦通訊委員會日前有條件批准美國太空探索科技公司（SpaceX）的太空資料中心計畫，授權部署多達100萬顆衛星，隨著低軌衛星應用範疇...…",
+      "published_at": "2026-11-29T07:05:51+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "熱門族群》光通訊題材再起 網通股扮反攻要角",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5655680",
+      "summary": "隨台股走揚，網通族群上週也吹起反攻號角，其中以網通股王智邦（2345）股價單週漲幅高達26.42%最高，積極跨入光通訊領域的正文（4906）、主攻1.6T交換器的明泰（3...…",
+      "published_at": "2026-11-29T07:00:00+08:00",
+      "source": "自由財經",
+      "category": "台股市場"
+    },
+    {
+      "title": "緬甸軍方3起空襲至少30死 婚禮場地、市場遇襲",
+      "link": "https://www.cna.com.tw/news/aopl/202611290018.aspx",
+      "summary": "（中央社緬甸代莫索28日綜合外電報導）目擊者表示，緬甸軍方今天發動3起空襲，造成至少30人喪生。國際法院19日裁定緬甸在內戰爆發前犯下種族滅絕罪後，各地空襲造成的死亡人數持續增加。",
+      "published_at": "2026-11-29T06:41:32+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
+    {
+      "title": "英國福利服務遭網攻部分線上功能暫停 資安事件考驗歐美舊數位系統",
+      "link": "https://www.cna.com.tw/news/aopl/202611290017.aspx",
+      "summary": "（中央社倫敦28日綜合外電報導）英國政府就業暨養老金事務部今天表示，遭到網路攻擊後，已暫停部分線上服務。這個負責管理英國3300億英鎊社會福利體系的部門，成為近期歐美接連傳出資安事件的最新案例。",
+      "published_at": "2026-11-29T05:31:28+08:00",
+      "source": "中央社國際",
+      "category": "美股國際"
+    },
     {
       "title": "阿爾巴尼亞反政府示威釀衝突 35人受傷",
       "link": "https://www.cna.com.tw/news/aopl/202611290016.aspx",
@@ -10,12 +266,36 @@
       "category": "美股國際"
     },
     {
-      "title": "洛杉磯地區規模5.0地震 2014年來首見規模逾5",
+      "title": "洛杉磯地區地震規模5.0 2014年來首見規模逾5",
       "link": "https://www.cna.com.tw/news/aopl/202611290015.aspx",
       "summary": "（中央社洛杉磯28日綜合外電報導）美國加州曼哈頓灘（Manhattan Beach）及周邊地區今天上午發生規模5.0地震。地震學家表示，這是洛杉磯地區多年來規模較大的地震之一。",
       "published_at": "2026-11-29T03:02:22+08:00",
       "source": "中央社國際",
       "category": "美股國際"
+    },
+    {
+      "title": "0050、0056買夠多就不怕跌！施昇輝曝存股心法 股民：成本越大下跌越痛 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SnczQTdIdVBzdHB0SGRudlJNWE9kSmN3MmNJcHpKaFM5aV9ubUJCWThmcDJ4ZnRKUE5UZkNrOWRYWGY5WllLSVNyWWF2ZTJTVFpV0gFYQVVfeXFMT0VwbFlXSzluNXo4MDlSVXRvdEtjVTZXUXN3RVhITTlEVl81ZFhzdVdZUGdLdU1pc0xoajJUZHpWWVpkaTBQT0s3QnlBcHU1enlvT004dGlNTg?oc=5",
+      "summary": "0050、0056買夠多就不怕跌！施昇輝曝存股心法 股民：成本越大下跌越痛 UDN",
+      "published_at": "2026-11-29T02:45:45+00:00",
+      "source": "Google 新聞－施昇輝",
+      "category": "投資人－施昇輝"
+    },
+    {
+      "title": "台股選後動向投顧：聚焦黃仁勳聽證會、美利率決策| 股市要聞| 股市 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IOHg0MVp3N2hVRnk5NXF0Zk4ydzRwV0pRcnhfQWxvNW5Oak41RllqcV9DMlJsMHg0dzRUbmJlSUxMXzFlY0gwcUxZelcwZ3JX?oc=5",
+      "summary": "台股選後動向投顧：聚焦黃仁勳聽證會、美利率決策| 股市要聞| 股市 UDN",
+      "published_at": "2026-11-29T02:24:56+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZS15RXYzU2dvQmgzNWxSNmZ4MDFfaUJPTHo2QThCZmZmRXZaOXBMMk9NaFIxc0V6VHlxVk1TZ056bFBVeWVxaVNHLWpxSlh5bVU0a2xOTVZ6X2hOdnhqWnc5UVo5ZWdTaGtLcGdTRjlJdGNZYUJXblJPOHBNVDZwMXVRNm1CRkg0dXBQN0JtLWpzUVUxTjBYZlg0SVFlLXo0d3ZybTRMSmtKdUtwRVJtRi1vODJreEhZeUxSZy1zNzg1QXJGaXZpR3Vwblc4S3lEbVNSMEZzMUJaNEZDNEhGRlJIa2NQRVVpX0FuNGVnVjRvclVkMlBoMmNYLUZQWlluak1fSk5FcTJvc0R0Sk1zZGlmc1owN0FublBoR3VWRU1nN1dxVUM0SHF5VThrQi01enZwWk5jYWlTbXVSTndjd01qMmtYWENLb1dmUlBGSFM3Q3dWNXphMGl1cw?oc=5",
+      "summary": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策 Yahoo股市",
+      "published_at": "2026-11-29T02:10:53+00:00",
+      "source": "Yahoo股市",
+      "category": "台股市場"
     },
     {
       "title": "尼坦雅胡提議輪替總理 艾森科特先任籌組團結政府",
@@ -24,6 +304,54 @@
       "published_at": "2026-11-29T02:01:18+08:00",
       "source": "中央社國際",
       "category": "美股國際"
+    },
+    {
+      "title": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlRrZnBPTkZKMHdPSkszV25nQVN5TmJCaV9xMGRuYXJubFRFb1d4cDhNU0REMTZmMWE1ZlJ5QXA0UlBZcVAyVEpUdXpmMkRnN0ZyTllfODJxZ9IBX0FVX3lxTFBrdFFNTm1sQXhaYWNudDZNeW5qQVRNdUVDWjlqZm84VVlsOFJJWWppaUhkOWJWYlVDaWgxRHY3c2VXX2oyeGxZandkLUdWc2I5Y3J4ajRBZFNsVDRlTTlB?oc=5",
+      "summary": "台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策 經濟日報",
+      "published_at": "2026-11-29T02:00:23+00:00",
+      "source": "經濟日報",
+      "category": "台股市場"
+    },
+    {
+      "title": "743萬票輾壓非核家園！達人示警綠能股 喊成立「雲豹核能」 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wV29laXFpbGh1WTZNS1EycDNoZHlGekRVQ3VNckg1Y0NnWWhkQlFSUW05UW1uZEUwaWlONmY4S29TMzlGVDRreTZ3MjBKcW1Cd1HSAVBBVV95cUxORGJKV09ycFpLZ192bjRtcVduTGd0X0xidVRSYWJUR1REaFZPZkFGTF9TTDJyU1ZjaThFSEUtd2FacGRySnlGVHZuM2xqWXVQWg?oc=5",
+      "summary": "743萬票輾壓非核家園！達人示警綠能股 喊成立「雲豹核能」 ETtoday財經雲",
+      "published_at": "2026-11-29T01:54:00+00:00",
+      "source": "ETtoday財經雲",
+      "category": "台股市場"
+    },
+    {
+      "title": "感恩節後台股行情可期 近十年12月八度收紅 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZ2NZVkVrUlgtM081WFd5YXdmOWkyX1pRTjhBbzloR2RpN09UX3NQSGZ3ZHBSRkU5a3ctYmtVdUY0Zjd6S3ZBTHhGa3pDckl0enUxQlAwXzFoQdIBX0FVX3lxTE9kMEZOU0d3S1R4Y19hdXpUV1c3a0lybVA0T1BKQi1ONi10QXJaSmNJTWlRX2czbWY3NUpHcUtxLW1RS0NxbmNOLU05Sl96LVQ2YThnb1l1V3RpVmhIWFhn?oc=5",
+      "summary": "感恩節後台股行情可期 近十年12月八度收紅 經濟日報",
+      "published_at": "2026-11-29T01:23:10+00:00",
+      "source": "經濟日報",
+      "category": "台股市場"
+    },
+    {
+      "title": "台股、美股、ETF 一起震盪？群益證提醒年底資產健檢三重點 | 市場焦點 | 證券 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTmQwM1BtSWpTb1pWVTlPdm1EZ3RleHJkdHA3UEl2U3A3bHRObVQ0WmxlRmpQZWVZZEVSMG81VlFzeGJ4bnptWW55ZERkdll0TW1EVEdvZlRNdGx0RnZ5aHJtLXByZXctMU9yN3RUd0FVWW1UQmZYZ21PY2pzOWszLQ?oc=5",
+      "summary": "台股、美股、ETF 一起震盪？群益證提醒年底資產健檢三重點 | 市場焦點 | 證券 經濟日報",
+      "published_at": "2026-11-29T01:15:05+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "台股、美股、ETF 一起震盪？群益證提醒年底資產健檢三重點 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLZnpjTXg3RkQ4TG02bmNJdkowMHFTZVcyMG1hS1hnMnNtVXhNS2hwLWIzWmZEWFBhTC15ektkOFB6eEs3RnVMUDJSaS0wV25zUnVr0gFYQVVfeXFMTk9RcjBFNTgwMUtBMDBUelJMNWZDOTNhTHB6c01uUnBVTDhxZEtRaFh3cnNfSzM2OEZHV3ZuOFlBUVM3RXBFNGJORmtxM1hkT1lCS2xRZlRmQg?oc=5",
+      "summary": "台股、美股、ETF 一起震盪？群益證提醒年底資產健檢三重點 UDN",
+      "published_at": "2026-11-29T01:15:03+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "感恩節後台股行情可期 近10年12月8度收紅、漲幅2.18％ - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xUnQ1UXo1ZXl4TGJNU0huWUo0MnVTZjg0eEJ2OElnNEVWSnBtZERaVHhySzJVUk4tbkZBRVVKVDczck5vLV96OEtkSkdRdlVJS1HSAVBBVV95cUxQa25wTmh5ajFCLWV0VThjd2RHY0gyZzlWLXQxS0JQUlNQclJHYTdXdVduYWZVV3JTQmNDa3d0SXZGSHRzdGdhdlAxOEt0TW9mRw?oc=5",
+      "summary": "感恩節後台股行情可期 近10年12月8度收紅、漲幅2.18％ ETtoday財經雲",
+      "published_at": "2026-11-29T01:14:53+00:00",
+      "source": "ETtoday財經雲",
+      "category": "台股市場"
     },
     {
       "title": "美國黑色星期五網購年增11% 實體店來客數減2.2%",
@@ -42,27 +370,43 @@
       "category": "美股國際"
     },
     {
-      "title": "法國經濟較預期更嚴峻 GDP每季萎縮已陷技術性衰退",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5657005",
-      "summary": "路透報導，法國第3季經濟萎縮的程度較先前預期嚴峻，法國國家統計與經濟研究所（INSEE）27日公佈數據顯示，法國經濟已陷入技術性衰退。 INSEE指出，第3季法國國內...…",
-      "published_at": "2026-11-28T23:40:16+08:00",
-      "source": "自由財經",
+      "title": "外資今年賣超台股近3.5兆元 台股待 AI 重整進攻節奏 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRY0xXcEFPc0RBekZJdjJMM1U2VXh2TWYxdHFFaWh2VVlycHFFY0hEMVlhd3VLclFoU3RQM2ZfSHZmN19TT2JQUGVrNlRLRDZUcUFscUxZOTNYZ9IBX0FVX3lxTE5IMTZ3TDZ2YVV2M3hWRDhiMXo5SUx1UDJFRXlWNTQtMDdDbGtvVXI1RVZGR1otUkw5X1JqYWUyQ1NzLVhZa1lKdEtwMzhtb2lRMzRUd0tPNS0tbjlTWDBv?oc=5",
+      "summary": "外資今年賣超台股近3.5兆元 台股待 AI 重整進攻節奏 經濟日報",
+      "published_at": "2026-11-29T00:50:36+00:00",
+      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
-      "title": "飯店櫃台不說的秘密！旅客一進門「這些細節」全被看在眼裡",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656953",
-      "summary": "〔財經頻道／綜合報導〕當旅客拖著行李走進飯店大廳，櫃台人員最先注意的是什麼？是穿著打扮、名牌包包，還是外貌？外媒訪問5位飯店業界人士發現，他們真正關注的是旅客的肢體語言、臉部表情、說話語氣，甚至...…",
-      "published_at": "2026-11-28T22:55:10+08:00",
-      "source": "自由財經",
+      "title": "外資今年賣超台股近3.5兆元 台股待AI重整進攻節奏 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iRWdFd0tYWmJRQlpoN3JycDVGYUxlN21KaWlPcm5ySmFCSGItNzdiX1FtQW96ellwVWx0V0ZUcHJMVHdXQ21ZRUFwUW5rRHJk0gFWQVVfeXFMTzhqeUFaRDg2V29ZVVVZVkdyWG13WS1aZ0x2NjFmVmQ3SVd2eF9XLVJYWnprY09scnhUb1l4WUtzMGEyT2lIVmdmOU81RVhnRFctZlFmVVE?oc=5",
+      "summary": "外資今年賣超台股近3.5兆元 台股待AI重整進攻節奏 UDN",
+      "published_at": "2026-11-29T00:50:34+00:00",
+      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
-      "title": "馬斯克籲別賣SpaceX股票 達2目標市值將狂飆7500萬倍",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656905",
-      "summary": "《Business Insider》報導，馬斯克建議投資人繼續持有手中SpaceX的股票，因為只要該公司達成兩項成就，其市值可能是其當前規模的7500萬倍，或相當於1.28垓美...…",
-      "published_at": "2026-11-28T22:32:36+08:00",
-      "source": "自由財經",
+      "title": "台股上週飆3274點光復39K大關！國家隊砸35億狂掃0050與009816 反手補貨「瑤池金母」+00406A逾26萬張 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxObVFYdURKc2xfNi03N1NaVWtCRXRxNEhmS2FWOUtwNERqRDd3TDk1VTNpVkxaTExOaGdkeTVxejlyQ21OcENHTkt2b09CX0h5WUpCOXlzNUduSGdPODlhOElQNTAtU1JrLXBnRi11dVdrdkZVT3YtREl5QlJWdlZGWVlmVGN1a2lFVDQzbC01OW9sSHFnV1F5SjQ0dVViY0FCZVVBTUM4Q0Z0eG9ZQ0JnbHFpR191enBzZmUyNTJBX0d0NS02bkQ0bUNTbDlIWnF2M2t1ZGdkRklEUzBNY3ViVkJGSUNoYWxOWE5CVmZmWUVSUVk1TGNqWjdXdGVydW5tMDdHOEVCTWZzSTktWTZoQlJPWGtnZFN4aGgwVm5hWlJpNnNPM1ZpeGtfUVFveWlJdzdJazlUUUtMREYtUi11RnZjZEdvNkJSS0l3dF9xeEl4Z1hJZDI1SXhmZnNqVkU4WUpoakc2QktRYjQyZE80a2Exd2pCU0c4c2FPMjNZczhDZnlIZjRuSlpIOVJpbGRBR3FIU3pJRllmY0ZkOUprMV9WMXM5VWJhRXlDYjRveGZpNUpfOEozX0haRS1qTmpERGdXdjZ5d0x1YnZhbzVoYnM2SHc4WWZ2V3VJMzFwcEw?oc=5",
+      "summary": "台股上週飆3274點光復39K大關！國家隊砸35億狂掃0050與009816 反手補貨「瑤池金母」+00406A逾26萬張 Yahoo股市",
+      "published_at": "2026-11-29T00:45:36+00:00",
+      "source": "Yahoo股市",
+      "category": "台股市場"
+    },
+    {
+      "title": "CFA看AI投資：長線思維布局軟硬兼施| 雜誌 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zY2JFOUdGOXdUeWMyMUU0LVRkSTFsZlp1bGRkSTdCZXFOaUFSZ3ZTMm9zTm9EQW1EMGdYemdwRTJiSEtNQ2JkY0tZOTNkWm5S?oc=5",
+      "summary": "CFA看AI投資：長線思維布局軟硬兼施| 雜誌 UDN",
+      "published_at": "2026-11-28T23:33:05+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "選後拚台股！五大名師看好回歸基本面 短多主導明日盤勢 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOUGE3anh4YU1YRDEtUjBPeXdEWThFWk1WT0hJSmphalBfZzhOWG00Si1GdW9WUFhUb2JkY3k4bzkwaHA5T2JSR1BKeG8zal9fTU9NbTlqMVdZMDg3T2pHVnVjd2cybWFrQmZGUGs2VEhFYmVoVG1kOWxGSkN3aUdybDRTOUhKZ2E0UTVMOG9DaWo4Wi1qaUZMMFhWa1FjN1kxMW84bjg4Y1VJZVMwSllOS2VqUkdna1NYY1MtZWFraTFWZkt1VEhZMkZKWVkxOXFYWmdIeGdmWG9idUI4QzE5OGxVODZiNmM3TzhCYk5VcXh0MjlXXzd0VHVTTmI4QmRhcUpfZTZPcFRCQWRCZy00T3h0TEVfOWhEODQ5bXJpaThfeDJ1YjA1ZVdtTE53WEt1bm4yVURtbG1CdGsxdXN3ZnEtZ25YQ2xSSk1uMUJ6M3pCMWJiQ2gxeUgtZkZuMlZVZDJrSFdvODAtVkg4cjR6ejRzcEpEanc?oc=5",
+      "summary": "選後拚台股！五大名師看好回歸基本面 短多主導明日盤勢 Yahoo股市",
+      "published_at": "2026-11-28T22:16:52+00:00",
+      "source": "Yahoo股市",
       "category": "台股市場"
     },
     {
@@ -74,35 +418,11 @@
       "category": "台股市場"
     },
     {
-      "title": "快學起來！外媒揭長途飛行神器 竟是「這顆球」",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656839",
-      "summary": "〔財經頻道／綜合報導〕搭乘長途飛機，最怕久坐導致腰痠背痛、全身肌肉僵硬。除了頸枕，還有什麼小物能讓飛行旅程更舒適？外媒指出，一個看似與搭飛機毫無關聯的小物，竟能化身隨身按摩神器，不僅方便攜帶，還...…",
-      "published_at": "2026-11-28T22:13:57+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
       "title": "廢除非核家園公投通過 經部：核電議題依3原則審慎推動",
       "link": "https://www.cna.com.tw/news/afe/202611280198.aspx",
       "summary": "（中央社記者曾筠庭台北28日電）全國性公民投票第22案「廢除非核家園」今天通過，經濟部晚間表示，尊重公投結果，將持續推動二次能源轉型，強化各種能源供給，確保供電穩定；至於核能發電議題，仍將在「核安無虞」、「核廢有解」及「社會共識」3原則下，依據專業及科學審慎進行相關作業。",
       "published_at": "2026-11-28T22:05:00+08:00",
       "source": "中央社產經證券",
-      "category": "台股市場"
-    },
-    {
-      "title": "快學起來！外媒揭長途飛行神器 竟是「這顆球」",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656838",
-      "summary": "〔財經頻道／綜合報導〕搭乘長途飛機，最怕久坐導致腰痠背痛、全身肌肉僵硬。除了頸枕，還有什麼小物能讓飛行旅程更舒適？外媒指出，一個看似與搭飛機毫無關聯的小物，竟能化身隨身按摩神器，不僅方便攜帶，還...…",
-      "published_at": "2026-11-28T22:03:47+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "台灣邦交國中最大經濟體國家 外媒示警勿掉進中國陷阱",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656706",
-      "summary": "〔財經頻道／綜合報導〕中美洲媒體Centroamérica360報導，瓜地馬拉應繼續利用與台灣的外交關係，並評估與中國建交的政治、地緣戰略和商業影響；並強調台灣的投資機會、以及其他中美洲國家與台...…",
-      "published_at": "2026-11-28T22:00:05+08:00",
-      "source": "自由財經",
       "category": "台股市場"
     },
     {
@@ -190,8 +510,8 @@
       "link": "https://www.cna.com.tw/news/aopl/202611280116.aspx",
       "summary": "（中央社記者黃自強吉隆坡28日專電）馬來西亞投資、貿易及工業部副部長沈志勤宣布，投貿部已正式通知駐馬來西亞台北經濟文化辦事處，馬來西亞作為主辦國，將在投資工作小組（IWG）會議結束後，召開第11屆台馬經濟合作委員會（MTECC）會議。對此，駐馬代表處表示肯定，期待儘速召開相關會議。",
       "published_at": "2026-11-28T19:09:01+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
+      "source": "中央社產經證券",
+      "category": "台股市場"
     },
     {
       "title": "選後拚台股 五大名師看好回歸基本面 短多主導明日盤勢 - 經濟日報",
@@ -218,14 +538,6 @@
       "category": "台股市場"
     },
     {
-      "title": "澤倫斯基：烏克蘭擊沉利比亞俄艦 未事先與歐盟友協調",
-      "link": "https://www.cna.com.tw/news/aopl/202611280115.aspx",
-      "summary": "（中央社基輔28日綜合外電報導）烏克蘭總統澤倫斯基表示，烏克蘭軍方在利比亞海軍基地擊沉一艘俄羅斯軍艦的行動，並未事先與歐洲盟友協調。",
-      "published_at": "2026-11-28T19:01:59+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
-    },
-    {
       "title": "2026九合一選舉》台股選後勝率逾6成先戰年線- 日報 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iOUJkQURsZDNGV1JlQkR3SHZzX1hINUhGNXIydU5pMXNCekwzdE5IdFhSQ1k0M2RzeFdncVo3YkpMNjJFSzZjZGF1NUVncFRsRGdRY3dtblc3ckk4ejA4?oc=5",
       "summary": "2026九合一選舉》台股選後勝率逾6成先戰年線- 日報 工商時報",
@@ -250,28 +562,12 @@
       "category": "台股市場"
     },
     {
-      "title": "古巴西部外海貨輪沉沒 造成1死3失蹤",
-      "link": "https://www.cna.com.tw/news/aopl/202611280106.aspx",
-      "summary": "（中央社哈瓦那28日綜合外電報導）哈瓦那當局指出，一艘懸掛巴拿馬國旗、載有208個貨櫃的貨輪26日清晨在古巴西部外海沉沒，導致1名船員喪命、3人失蹤，救難人員正於當地海域搜索。",
-      "published_at": "2026-11-28T17:40:39+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
-    },
-    {
       "title": "川普43筆輝達交易曝光 竟在「這期間」拋售",
       "link": "https://ec.ltn.com.tw/article/breakingnews/5656417",
       "summary": "〔財經頻道／綜合報導〕英國《每日郵報》對美國總統川普財務披露的分析發現，就在國務卿盧比歐據稱警告川普有關輝達首席執行長黃仁勳與一名疑似中國間諜的關係幾天後，川普的股票投資組合拋售了價值高達100...…",
       "published_at": "2026-11-28T17:40:32+08:00",
       "source": "自由財經",
       "category": "台股市場"
-    },
-    {
-      "title": "海事機構：葉門南部外海一貨船遭劫持",
-      "link": "https://www.cna.com.tw/news/aopl/202611280094.aspx",
-      "summary": "（中央社杜拜28日綜合外電報導）英國海事貿易行動辦公室（UKMTO）今天通報，武裝分子在葉門南部外海劫持一艘船舶。",
-      "published_at": "2026-11-28T17:24:13+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
     },
     {
       "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周卡位營邦、國巨* | 台股擂台 | 證券 - 經濟日報",
@@ -288,14 +584,6 @@
       "published_at": "2026-11-28T17:17:35+08:00",
       "source": "自由財經",
       "category": "台股市場"
-    },
-    {
-      "title": "西班牙外海移民船獲救 逾百人遇險14死",
-      "link": "https://www.cna.com.tw/news/aopl/202611280093.aspx",
-      "summary": "（中央社馬德里27日綜合外電報導）西班牙埃菲通訊社（EFE）今天報導，一艘載有100多人的船隻在西班牙加納利群島（Canary Islands）附近獲救，船上發現14名死亡移民。當地移民抵達人數激增，已讓主管機關不堪負荷。",
-      "published_at": "2026-11-28T17:13:09+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
     },
     {
       "title": "國內油價連11凍 中油已吸收363.9億元",
@@ -338,14 +626,6 @@
       "category": "台股市場"
     },
     {
-      "title": "泰國將接任ACMECS主席 聚焦貿易、打詐與跨境污染",
-      "link": "https://www.cna.com.tw/news/aopl/202611280086.aspx",
-      "summary": "（中央社記者李宗憲曼谷28日專電）泰國總理阿努廷今天前往越南河內，出席「中南半島經濟合作策略組織（ACMECS）」第11屆峰會，泰國將接替緬甸，擔任2027至2028年輪值主席國，泰方將推動成員國貿易與投資合作，並加強處理跨境河川污染及網路詐騙等問題。",
-      "published_at": "2026-11-28T16:52:52+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
-    },
-    {
       "title": "美股回溫推升天然氣基建股 Williams股價走揚觸及67美元 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPUVE0TTRMU0ZaVFRfZndlMVRwRWEwREZ1cmVWemxBVTBRZnpJMUlDOEUxTkdSVlJzWThVQjNsbTR2Tk9WOV9pQ3l0ckEwSmxzOThENUtLZ0tEWXJhOWJ4SWFSQm94N3pyOGNKZDl6UnBUSmdHZmdRNkRFd19XaG9nbU1uS3I1MXhMQzVhV3A4MVk1NnFhMTNvaWk5ZHFpZEZfV0VybkJGVTkyTXI1NXN3ZjE1WktQUHJCNXRyLUhxZHF3aGlnNWxYVmNDUEtKcE50bFdFWjZ4SXZUT003MDN5QlRjdFlndEJTaXp3a045S3lhWkw4RVlocHlCUWVTeXBQMmVTRDYzNG5xRmVZQ0RLRFBWTkxISmptZW1QeVQ0MXJITkkxRzN6bzF2S1ExSlg2Tzc3MmF6NGRqUEhHcmhFcEs2VG9KejAteVNvRmhMY2RLNGc0aU1ZTjFR?oc=5",
       "summary": "美股回溫推升天然氣基建股 Williams股價走揚觸及67美元 Yahoo股市",
@@ -362,28 +642,12 @@
       "category": "台股市場"
     },
     {
-      "title": "俄羅斯稱一夜擊落1246架烏克蘭無人機 巴士遇襲釀9傷",
-      "link": "https://www.cna.com.tw/news/aopl/202611280082.aspx",
-      "summary": "（中央社莫斯科28日綜合外電報導）俄羅斯國防部今天表示，俄國防空部隊夜間擊落1246架烏克蘭無人機。布揚斯克州官員則稱，州內有一輛巴士遭無人機攻擊，造成9人受傷。",
-      "published_at": "2026-11-28T16:19:42+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
-    },
-    {
       "title": "華為任正非感謝川普1事、豪言中國終將超美 紐時揭殘酷現實",
       "link": "https://ec.ltn.com.tw/article/breakingnews/5656403",
       "summary": "〔財經頻道／綜合報導〕中國華為創辦人任正非接受《紐約時報》專訪，公開感謝美國總統川普，認為美國制裁迫使華為及中國走向科技自主，更豪言中國超越美國只是時間問題。然而，《紐時》也揭露殘酷現實，華為今...…",
       "published_at": "2026-11-28T16:11:25+08:00",
       "source": "自由財經",
       "category": "台股市場"
-    },
-    {
-      "title": "美國航空2客機起飛前擦撞機翼 FAA擬調查",
-      "link": "https://www.cna.com.tw/news/aopl/202611280078.aspx",
-      "summary": "（中央社華盛頓27日綜合外電報導）美國航空兩架客機今天在雷根華盛頓國家機場起飛前滑行時擦撞機翼。美國聯邦航空總署（FAA）擬展開相關調查。",
-      "published_at": "2026-11-28T15:59:34+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
     },
     {
       "title": "美股強彈帶動美鋁漲逾3% 市場緊盯能源與冶煉成本 - Yahoo股市",
@@ -432,22 +696,6 @@
       "published_at": "2026-11-28T15:07:55+08:00",
       "source": "自由財經",
       "category": "台股市場"
-    },
-    {
-      "title": "美空軍雲端傳遭駭 五角大廈稱軍事網路系統安全",
-      "link": "https://www.cna.com.tw/news/aopl/202611280074.aspx",
-      "summary": "（中央社華盛頓27日綜合外電報導）媒體報導美國空軍雲端系統遭駭客入侵後，美軍今天否認電腦安全存在任何問題；這起事件若屬實，將是美國數位基礎設施近幾週來最新一起備受矚目的資安漏洞。",
-      "published_at": "2026-11-28T15:01:24+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
-    },
-    {
-      "title": "美軍駐英基地遭無人機侵擾 約6架遭驅離後未尋獲",
-      "link": "https://www.cna.com.tw/news/aopl/202611280072.aspx",
-      "summary": "（中央社倫敦27日綜合外電報導）知情人士透露，本月稍早約有6架無人機成群飛向一座英國軍事基地，在遭到基地內的美軍防禦裝備驅離後，這些無人機並未被尋獲。",
-      "published_at": "2026-11-28T14:47:19+08:00",
-      "source": "中央社國際",
-      "category": "美股國際"
     },
     {
       "title": "台積電名次曝光！全球最有價值半導體企業排行揭曉",
@@ -530,6 +778,14 @@
       "category": "台股市場"
     },
     {
+      "title": "2026九合一大選》國民黨保住雙北 民進黨搶下台中重創盧秀燕 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YX2FFNDk2Zy1jNnRQMVRoX2dlTWZaeDl1MkRLbUFTNzk1dUFEOW4xQ3gtam52Y2xEX1FQck1NbHFacFBtU24tNWdvOEN4WkFfR3l2WmZkY3NRaTVGSVJvRHRVZlJYZXZNaFhlaTItbVIzZ1djU0k5eTRERQ?oc=5",
+      "summary": "2026九合一大選》國民黨保住雙北 民進黨搶下台中重創盧秀燕 財訊",
+      "published_at": "2026-11-28T13:32:47+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "2027年殖利率上看8.6%！外資撤2818億元血洗台股股災「卻118億掃這檔」 國泰金、中租-KY也上榜 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNZl9WRmh6cmdjdlg0X01ibG5NN1Rwbl8wbm42WG96ZXYxLVAzTFNWbnQ5WTZVclBBYW1GOVoxY2VFUXhJNzNNZ19aSkNFYlJvSmw5M1I2VE5qVTgwODQ1dFlReThMYl9vWDBCQmozWk9WcGNPazdJdTRrb014eFp6WDNRT0dqTkVzTDNmZ1VfRDc5b1pyeFh1SUliMDlYM0JrRDhKTmxuOUJuTmFVMXhmTzRqSHJ1Z3RKdDRwNnQ1Q0g5OTdLbEo1a18wWGU3bjhOOG5Ybm1Va0IxSWxuZU9JSkFvR056dnE0Nl9TeXVVMVkzSjVIb195TTU2aExObDVobXkwWDM2dXM4U1pPeTF0RVJ0ZXFDbUJ5dmRRS3VBOWhsQkJ3ZGxzR2ZpUWVpNlVyamJ3akM0UTZ2RHBOUGx2dC1ia1VvVUV1YkxhV1kzTUpGcWE0cl9xaDNObmRuR0dhdmFXQTJMS2hWMWNUQWxreVAyQ1FuVkVkV0pMSEJUMThJQ3BjUmNXbFdZMVRPeUFWUkNGSXhiTFVwSUJJR1E?oc=5",
       "summary": "2027年殖利率上看8.6%！外資撤2818億元血洗台股股災「卻118億掃這檔」 國泰金、中租-KY也上榜 Yahoo股市",
@@ -578,20 +834,28 @@
       "category": "台股市場"
     },
     {
+      "title": "2026九合一大選》民眾黨台北市議員選舉大獲全勝！提名6席全數當選 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pbE9wcDJ0STZ6Yi1jbExhNGJCMUlhR3UtdkpWS09YRjBTaXZ4b0dXaU5LUks2OGMxNFlYeGhYMlZYVmhBaTVlemR0SWF1MXhFLUdHQU1sY0ZNekt5VXJQOWlGWkpTX3lZX1RMdTRuQWhMVmpIVmhjang0dw?oc=5",
+      "summary": "2026九合一大選》民眾黨台北市議員選舉大獲全勝！提名6席全數當選 財訊",
+      "published_at": "2026-11-28T12:45:29+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "2026九合一大選》張嘉郡當選雲林縣長！張家接班成功，延續張麗善8年執政路線 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TSzVTZVUtQ2VIOGljUUQ3Ul8tbVpkQjh0UGlrZkJPTVI2LVZhUmNGOEE2LVhXR3RvYWdwemszWDNqUUFOVDdxa3ZTUG96QURLU3ExTm5YZnFfZUplRHUtaF9MVlhoeU5Gb0lKbXBWRjA0MWpPekE2bmp0bw?oc=5",
+      "summary": "2026九合一大選》張嘉郡當選雲林縣長！張家接班成功，延續張麗善8年執政路線 財訊",
+      "published_at": "2026-11-28T12:41:10+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "中國科技三巨頭市值暴跌 僅剩美股同業11%創歷史新低 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPWFZRTUEwSHdRN2p6OW5RRkRWQ19NZE5obnRQc2gzLWUtT2lfN1BSdVljZ1VRZjA1SGZOWjY5SEpBeWFBU19hdWpiVTdscFpoOVpMVEV1RlJQMWZ5dENleGxqZndzS1pFbkJkVXBIRXVyazZoYW03elpsZ0FlNE96VTBfYWNBdUFiRHl0U3dkMTEwUVJkV3phcFc0dHlLRmlSX0pzX291N1RWX0VyWEY5SzZyTDFTWHVTaEFsQnU2ZS1ENGRqUTNCcFM0Mzc3aVhBQ0JfbUV0VlRrWmFka25FUnpLZTR0QVBsYlpkV2JZT2VJSkhBcEsyZFBuVW1wckFuZ0tNTGt2b1hIaWtxVE9UX3ZKSk5WZnlIYWNiUmlPTko5MGw3WC15Ul9GOXM1UVFocmVtLTZOcWJsTjJpNGU4WTFXWDV6cGNiM05hTXhWWWNSdDhkWUxDaElYZEZOdWVFbzh5bFFTQzg?oc=5",
       "summary": "中國科技三巨頭市值暴跌 僅剩美股同業11%創歷史新低 Yahoo股市",
       "published_at": "2026-11-28T12:29:57+00:00",
       "source": "Yahoo股市",
       "category": "台股市場"
-    },
-    {
-      "title": "2026九合一大選》賴瑞隆勝選接棒陳其邁！從半導體、AI到國際機場，揭高雄下一步發展藍圖 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VUDNCS1pVZVJyeXNudzRubUhaSWdpNVI4RVgtMXIzT0dFTlRCamhlWmJPQUpqQkpYM0JmcHdIZlJfSUhqVWFuV21XTHBXWHh2OEhLWGpDNW51T2VNMS1TNjRIUTFFakZsOEJpOHYybkl2TDNxMjVraWtTVQ?oc=5",
-      "summary": "2026九合一大選》賴瑞隆勝選接棒陳其邁！從半導體、AI到國際機場，揭高雄下一步發展藍圖 財訊",
-      "published_at": "2026-11-28T12:19:04+00:00",
-      "source": "財訊",
-      "category": "投資理財"
     },
     {
       "title": "核電公投過了！同意票跨越500萬門檻 - UDN",
@@ -634,18 +898,18 @@
       "category": "台股市場"
     },
     {
+      "title": "盤中速報 - 英特格(ENTG-US)大漲5.09%，報134.9美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pRUNzNGlMci1NQ1dJclFtblZlX3lZdnlGQVNHNnNLV1k3OC1ub3IzaElfUW9paUF5Vm1HQU1LU3NjaTByckd3WlVpWHZBd2s?oc=5",
+      "summary": "盤中速報 - 英特格(ENTG-US)大漲5.09%，報134.9美元 鉅亨網",
+      "published_at": "2026-11-28T10:41:15+00:00",
+      "source": "鉅亨網",
+      "category": "台股市場"
+    },
+    {
       "title": "國際油價大跌！專家卻曝驚人預測",
       "link": "https://ec.ltn.com.tw/article/breakingnews/5656076",
       "summary": "〔財經頻道／綜合報導〕荷姆茲海峽油輪及沙烏地阿拉伯能源設施接連遭到攻擊，引發市場對中東原油供應中斷的憂慮。儘管國際油價週五（27日）回跌，布蘭特原油本週仍上漲約3%，終止連3週跌勢。澳盛銀行（A...…",
       "published_at": "2026-11-28T10:25:01+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "股民注意！24檔注意股名單一次看 股王也被盯上",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656088",
-      "summary": "〔財經頻道／綜合報導〕證交所、櫃買中心週五（27日）公告共計24檔注意股，其中上市股有12檔，包括千金股健策（3653）；上櫃股則有12檔，包括信驊（5274）。 根據證交所公告，千金股健策...…",
-      "published_at": "2026-11-28T10:24:31+08:00",
       "source": "自由財經",
       "category": "台股市場"
     },
@@ -656,14 +920,6 @@
       "published_at": "2026-11-28T10:20:00+00:00",
       "source": "Google 新聞－施昇輝",
       "category": "投資人－施昇輝"
-    },
-    {
-      "title": "歐洲大國出事了！法國主權信評展望遭降至「負面」 原因曝光",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656061",
-      "summary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇，恐讓政府削...…",
-      "published_at": "2026-11-28T10:14:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
     },
     {
       "title": "台股周漲逾9% 0050、00878等24檔台股ETF受益人數續飆新高 - UDN",
@@ -679,14 +935,6 @@
       "summary": "台股周漲逾9% 0050、00878等24檔台股 ETF 受益人數續飆新高 udn",
       "published_at": "2026-11-28T09:59:41+00:00",
       "source": "聯合新聞網",
-      "category": "台股市場"
-    },
-    {
-      "title": "黃金重返5000美元不是夢？低點大反攻後 專家曝下一步目標價",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5656050",
-      "summary": "〔財經頻道／綜合報導〕週五（27日）黃金價格自15個月低點強勢反彈，週線有望終止連2週跌勢，後市走勢備受關注。Audacity Capital市場分析師Zain Vawda表示，金價重返5000...…",
-      "published_at": "2026-11-28T09:42:02+08:00",
-      "source": "自由財經",
       "category": "台股市場"
     },
     {
@@ -754,14 +1002,6 @@
       "category": "投資理財"
     },
     {
-      "title": "投票日上班薪資怎麼算？月薪族、打工族「出勤時段雙倍」算法一次看",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655967",
-      "summary": "九合一地方選舉與全國性公投今（28）日登場，勞動部提醒，具有投票權且今天本來要上班的勞工，雇主應依法讓勞工放假一日，工資照給；如果不能放假且徵得勞工同意工作，也需給勞工時...…",
-      "published_at": "2026-11-28T08:06:50+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
       "title": "萬家福網購系統遭攻擊 未發現信用卡等金融資料外洩",
       "link": "https://www.cna.com.tw/news/ahel/202611280009.aspx",
       "summary": "（中央社記者吳家豪台北28日電）量販超市萬家福27日晚間發出電子郵件通知會員，證實近日萬家福系統委外廠商發現網購系統遭到攻擊。經初步調查，部分會員及訂單資料可能遭不當擷取，在訂單上的個人資料可能受到影響，但並無發現信用卡卡號、銀行帳戶等相關金融資料遭外洩；萬家福官網已暫停使用，進行功能維護。",
@@ -770,75 +1010,11 @@
       "category": "台股市場"
     },
     {
-      "title": "人口地圖》六都陰盛陽衰 農業縣男多於女",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5654482",
-      "summary": "根據內政部戶政司到今年10月底最新統計，台灣總人口性別比例（每百名女性對應的男性數）降至96.64，女性人口達1180萬人，比男性多出近39.7萬人；有趣的是，六都「陰盛...…",
-      "published_at": "2026-11-28T07:45:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "人口地圖》人少人老又窮 這2個偏鄉老後貧窮最嚴重",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5654222",
-      "summary": "日本NHK曾在10年製播探討一系列探討「老後貧窮」的紀錄片，如今在台灣也真實上演中。交叉比對內政部今年10月底最新人口統計，以及衛福部截至上半年的低收入戶與獨居老人數據，...…",
-      "published_at": "2026-11-28T07:40:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
       "title": "外資狂賣3.49兆、國安基金砸千億護盤！謝金河斷言台股選後走向 曝「這大咖」喊買進 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxOV3phczFack1VcFlsb0Q1ZlJ1eWFPXzA5dmhaRHZmVkZtMUduV3FpemI3SGxVRUNNRXVENTdveWhkZXRuQVNvT05iVlRLUU1QM05DaENaTGo3OGRyTHo2WFpDZjNtQm1mNDJtOGc1WVQ3YXFaUjVnUlhnMW1iSUprNnBVUXozRTFkbDcyTW1fLVA5aXB2MlRtNVhJWkluSmQzT1JZOFpfS1M4cVdBU1c1YnE3Y0FtUS1xTkx2SjdQMmlWUkMyMUo5V1Y2QWFOM25PV1c2Y0hzXzVlcTBuejYwU0c4cGp3dkViQUZvOGhOZkJqcTlfTXRUbU1kc096R2JwdVRiakdVM0tOOVdyaXlfbnNYQTZOendoNW11R2hfajUwelhCUGp2YVdCUVVZRUhGaFplMndlNVFubGtvRWJiMlVvZ05vT19NVzlGckhkX0JsMjJ1RnE2cmZiRGIycEw5QzZfY2dMVFFkRWViV0JNQWctalc4WHh5SGZzYzU2REdHSFdacFNfdWx2aGdGeXkyRVp3ZEVDdUE4N2Za?oc=5",
       "summary": "外資狂賣3.49兆、國安基金砸千億護盤！謝金河斷言台股選後走向 曝「這大咖」喊買進 Yahoo股市",
       "published_at": "2026-11-28T07:40:00+00:00",
       "source": "Yahoo股市",
-      "category": "台股市場"
-    },
-    {
-      "title": "人口地圖》偏鄉、都會同樣孤獨？這8個地方每戶不到2人",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5654221",
-      "summary": "根據內政部今年10月底最新戶籍資料推算「人口數除以戶數」，全台共有8個鄉鎮市區的「每戶平均人口」跌破2人關卡，可說是全台最「孤獨」的地方；有趣的是，不管是偏鄉或是都會都存...…",
-      "published_at": "2026-11-28T07:35:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "人口地圖》人口逐低房價而居！淡水增加奪第一、士林減少最多",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5654220",
-      "summary": "台灣人口地圖正進行一場重組。根據內政部10月底最新統計，不僅脫北潮持續、人口也加速向新市鎮移動。新北市淡水區近1年戶籍人口大增3103人，高居全台首位，近10年來更大增4...…",
-      "published_at": "2026-11-28T07:30:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "72歲阿嬤退休12年不啃老本！204萬退休金竟一毛沒花 真相很實際",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655907",
-      "summary": "初次上稿11-27 22:14 更新時間11-28 07：18 〔財經頻道／綜合報導〕「有房才能安心養老」是不少人的傳統觀念，但日本一名72歲女性卻選擇租屋度過晚年，退休12年來，100...…",
-      "published_at": "2026-11-28T07:18:47+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "馬斯克叔叔「紅包」加碼！全美兒童2股SpaceX、每年再贈1股",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655906",
-      "summary": "初次上稿11-27 22:20 更新時間11-28 07：16 全球首富馬斯克（Elon Musk）和旗下美國太空探索科技公司（SpaceX）宣布，將贈送美國每名...…",
-      "published_at": "2026-11-28T07:16:29+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "Costco熟食區有多操？新人上班第2天就想逃 網勸先忍忍",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655733",
-      "summary": "初次上稿11-27 23:02 更新時間11-28 07：15 〔財經頻道／綜合報導〕Costco熟食區憑藉平價熱狗、披薩等餐點吸引大批消費者，但高人氣背後，第一線員工的工作壓力可能超乎...…",
-      "published_at": "2026-11-28T07:15:00+08:00",
-      "source": "自由財經",
-      "category": "台股市場"
-    },
-    {
-      "title": "輝達Blackwell晶片驚傳流入中國資料中心 與黃仁勳小三黃樂難脫關係",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655945",
-      "summary": "初次上稿11-27 23:21 更新時間11-28 07：14 彭博披露，兩家中國企業將輝達強大的Blackwell晶片，裝置於上海一處與輝達執行長黃仁勳外遇對象...…",
-      "published_at": "2026-11-28T07:14:17+08:00",
-      "source": "自由財經",
       "category": "台股市場"
     },
     {
@@ -855,14 +1031,6 @@
       "summary": "台股重挫散戶恐慌！這檔ETF逆勢吸180萬人搶買 5大王牌成分股曝光 Yahoo股市",
       "published_at": "2026-11-28T07:09:26+00:00",
       "source": "Yahoo股市",
-      "category": "台股市場"
-    },
-    {
-      "title": "黃仁勳剛回歸輝達 疑似座機今晨降落松山機場引熱議",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655973",
-      "summary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）日前雖歷經風波並一度請辭，後續仍在董事會同意下復職，昨深夜他曾搭乘過的同型飛機則引發關注，因為航班追蹤網站顯示，...…",
-      "published_at": "2026-11-28T06:56:55+08:00",
-      "source": "自由財經",
       "category": "台股市場"
     },
     {
@@ -970,10 +1138,10 @@
       "category": "台股市場"
     },
     {
-      "title": "美股狂飆！道瓊大漲近600點創2022年來最佳單週表現 黃仁勳復職點火、AI股強彈 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNWnp0UTAtUHlxdXpsQlY0X2MzQUFwQlo2RWYyaUowbGpiT2lxaTg2QXJBZU95c3VSRlg0dHd2SkQ2Zk9zQWZPOUtuODczVDVyQ093bmVDSjFiWnVsQzVBY1daeXlDSDdXczFISDk3cFg3WlRlTm5na0VMbGVEVUt4SEkwR2NaSDkycjJYdFMyZW85U3psS2hxZng2aFlYMnhjeWJCblFGVkFQd0hjaFBxMzlCSDRYc3FDcy1GRThaSWozaUpub28xU0xMeU56aWdJQ0ZyemFEcElkdGRYYmRBVUFZM2tqTjdFZHBVZjVVX25wUFJkS2YxcmdLSlhSdlVhb2NrdnNhTzJxRTB3M3J5eDFLQmdURHUwTlRUVlp0REdPTk9ONHJiTmJRdVhRc1FucVRvQ3U4dGdqcjJ5bUJhWTJkeFo5cGlVdUs5TFR3QjJkRml3cVJuODI1M0dyRTEycDFCQmFJLWZIYXlkWndJQ1dabXZ1ZVlPRG4tS19jSHlMaFFiMGJWWTRnd2xQMnR6SURIR19XdWFJSjl4TGxqMUZnS3laQVhKNzd1SzhfcUJsY0hBbHpVbVBwX3RySF9Cc05TcmR2RQ?oc=5",
-      "summary": "美股狂飆！道瓊大漲近600點創2022年來最佳單週表現 黃仁勳復職點火、AI股強彈 Yahoo股市",
-      "published_at": "2026-11-28T02:32:09+00:00",
+      "title": "趁反彈偷賣台積電！杜金龍曝「這價位」可長線布局 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPVVBqc052T2FyRGp6VG1Da3Nxc2prQVBDemN2UHhHUFVsbGtGYXRiYWJzSGZTeVE4a2J4RnRlQjZTYmxoZHltWDE3Q1hidkZURng0eEUteVctYllyMGZtck5LUnZjRk9hM1pYNDFtSlh4YlNjcEFWcEp1YWkzVHZUMHRyYVJodjh2Z1Z2TDE5WThta2hxMVBWREIybHN2YUtUU09XV192UEVlSmpncWxfNFVnT1VPaVVOVGlYeVVOZERBUTAtUnFjWTZEMTZzWTlPTjBNRC1rRmRfTDNTemNKQkxzdVN1cDN1RTJhQWt2S01HSGpneEljXzNnTjR4cVJXVG81M2dxakxJNzBSS044YzVOaVM2bnlUdG1Yb1hZdkt0RG9sR2lJUklhcHF1a0hVbVVQa0hvNk94VDhZZlVKdkNWMzFreExMcWJhbFlvZw?oc=5",
+      "summary": "趁反彈偷賣台積電！杜金龍曝「這價位」可長線布局 Yahoo股市",
+      "published_at": "2026-11-28T02:47:25+00:00",
       "source": "Yahoo股市",
       "category": "台股市場"
     },
@@ -1015,14 +1183,6 @@
       "summary": "（中央社倫敦27日綜合外電報導）受到人工智慧（AI）巨擘鉅額支出前景不明朗影響，本週股市走勢震盪，在科技股漲勢延續下，為動盪的一週劃下句點，歐洲股市今天收紅。",
       "published_at": "2026-11-28T01:33:34+08:00",
       "source": "中央社產經證券",
-      "category": "台股市場"
-    },
-    {
-      "title": "金獎歌手蔡家蓁剛慘賠台股200萬！又爆健康亮紅燈「全身發麻、呼吸急促」 急送醫 - 噓！星聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NWXliWW5tUlpoNVIyUEhnY1dlWV9SeS1JQk1XdkNnQkZkQ1QwMEd5OHlyTHcyYW5peHlxTV9iQXJtMDVrVVBfQVJqZGpCS1NSckt6bkwzdVRWd9IBX0FVX3lxTE5VYmhFN04xRmM2bTBSRHFHWVNFZDk0akp2VE5uMTZfWEszQ2tDQWN3NndvOU5mWEJpa0hObTN2cU9GdHNRZ2NtVm5BbmtqSjhsLXZlSWdFcy1fdGxWUkdV?oc=5",
-      "summary": "金獎歌手蔡家蓁剛慘賠台股200萬！又爆健康亮紅燈「全身發麻、呼吸急促」 急送醫 噓！星聞",
-      "published_at": "2026-11-28T01:05:58+00:00",
-      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
@@ -1090,14 +1250,6 @@
       "category": "台股市場"
     },
     {
-      "title": "台股缺「成交量」東風！下周外資回歸定生死 6檔低軌衛星股發動 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOOGI0UkxCb3hfQXZMNVdoTXgyTkp3UkQ2NUl5N1ZERTlGWmlVdUdwNUVHMVdJdzItSGUyTEhQOS0zVmlpOXFxWFBCMTR1bW1lOGVmMkNRSDloWjNITzZYazkxSGRlMDVuYmJZNGFSRlJGX2NMVXBId0tNSjk1cTlnWHJxTURaQ0VBYUwwSzUwdVktNWMxbUdNcjdrRkJ4T3laRzlEU0w2dnI1NHZmZUZWTTJrRC1CUVdBaU9yUW9lajlaS21MUjdEd1NBM1FLdmZ1by15VE4ySS16MHF0UG9xVDFHQkEza2EwNDhxT2hUUjZaU1BhUFVWdTZYRV9DdHdyUUZvRmU4S3F1SGsxNU1YOWZ2bnRPRm9jRWJpYUY1aVFPUDR0QzVGa0MtWWxOVloyTVozaUE1U2gwUGdkdWZ4WF96UjdPcDlMeU5pQS1QbWE5d2x0RE1EOFFVS21tVGxkMUcwNC14dGdOeVhWUFk0aE55RDcwdW13bmVuTXdURm9QWkhJdHJqcVZFV1dqZw?oc=5",
-      "summary": "台股缺「成交量」東風！下周外資回歸定生死 6檔低軌衛星股發動 Yahoo股市",
-      "published_at": "2026-11-27T23:05:30+00:00",
-      "source": "Yahoo股市",
-      "category": "台股市場"
-    },
-    {
       "title": "友達ADR27日上漲0.16美元漲幅2.22%折台股24.27元 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQb0ZnelZaa0NLR0Q4NkFvZTJOV3JsSXBnYU9TMU1wOWpleTRVNHppbk84ajd6NHo5aWFSOXJQaXlfMXowb0RHV1VpLUZkS3hHT2NPZTg2c2VsYVlIWktiZlRZLXg0WjFnWUFUWnBwTFpjVGg3TzBCNXRRYTFTUFhGRlN2R3ZZQWw3cmc0MzkwdEc5Vmw5enM2NXVhcE5uNFpNR2dHRkFIYnQ2UHFIc1QtOF9iaUlUVTJickFtOTVSZ2ZCcWRtRldaU0tVWEtZZ2Z4aFR0QXU0LU5laWVGUnRfUTdzalpYWUxlZHRLT2UwMWp1V1o2bGc1dldzdW5qYXJnN0pxd1NWajA3S2dXeEJKeA?oc=5",
       "summary": "友達ADR27日上漲0.16美元漲幅2.22%折台股24.27元 Yahoo股市",
@@ -1127,6 +1279,14 @@
       "summary": "台積電ADR27日上漲11.00美元漲幅3.21%折台股2327.45元 Yahoo股市",
       "published_at": "2026-11-27T22:41:08+00:00",
       "source": "Yahoo股市",
+      "category": "台股市場"
+    },
+    {
+      "title": "市場交投清淡國際油價震盪收低| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1RTlRSU9FTkJYSnhxZ21GUlBrUHp0bFVlY0pmdHRZR3JfUUwyM2lhXzA3M1BDQlVUMzRWSUVpX2phclNfbGhBaG1CakwxTmZM?oc=5",
+      "summary": "市場交投清淡國際油價震盪收低| 全球財經| 全球 UDN",
+      "published_at": "2026-11-27T22:32:02+00:00",
+      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
@@ -1170,22 +1330,6 @@
       "category": "台股市場"
     },
     {
-      "title": "韓國財經女主播報導股災忍不住哽咽 引發揣測",
-      "link": "https://www.cna.com.tw/news/aopl/202611270260.aspx",
-      "summary": "（中央社首爾27日綜合外電報導）韓國1名財經電視台節目女主播25日播報全球科技股跌勢時，當現場螢幕秀出韓國科技業巨頭三星電子的相關金融商品大跌圖表後，她忍不住哽咽，引發網友猜測她是否也蒙受損失。",
-      "published_at": "2026-11-27T21:21:17+08:00",
-      "source": "中央社產經證券",
-      "category": "台股市場"
-    },
-    {
-      "title": "第一金：目標股利配發率6成以上 評估證券壽險子公司增資",
-      "link": "https://www.cna.com.tw/news/afe/202611270255.aspx",
-      "summary": "（中央社記者高華謙台北27日電）第一金控今天表示，今年前3季稅後淨利達新台幣262.25億元，每股盈餘（EPS）為1.82元，再創歷史新高。股利方面，仍以發放現金股利為主，原則上股利配發率以60%以上為目標，至於是否配股待討論。",
-      "published_at": "2026-11-27T20:56:06+08:00",
-      "source": "中央社產經證券",
-      "category": "台股市場"
-    },
-    {
       "title": "〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價 - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41Rm5NZm5vcDlXa243YzVjVUNmT2ZGa3luYXZWaG1OVzd6X0xQZUh5ZnlONUVQNlJUY3g4VW9vSXV1OEtEYWxEbk9kZ0pQR1k?oc=5",
       "summary": "〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價 鉅亨網",
@@ -1199,14 +1343,6 @@
       "summary": "11月28日 五件財經大事搶先看 經濟日報",
       "published_at": "2026-11-27T20:23:20+00:00",
       "source": "聯合新聞網",
-      "category": "台股市場"
-    },
-    {
-      "title": "【美股盤後】AI股帶領科技股跌深勁彈 收紅 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQRzJOdkttTVZBOUQ3NTFPTkp4R1ViX1VZdDZOR1VESGpqWWpvbEMwQlJIMDZzNlQ5bUVhWXJPOXJXTnR3d2kzeUtIbWhGVHY2bW9KcUVjMmo4Q1NCd1NkU0NYQ0VUa2hzeXhvLXJkTk9GVmJSNlhkWGc2X2RNSVJmVzdwSWxNV1g5cXFWUTh1ckZCZjItaEpNdU5Eb25zQmc0VC02clhHYjRCQmlxbkpTc29GbV9HQTF5QTZKal9yQlNuT1hVd0xkNE9UZHZyTmU5cktrZ1I5bTIyam5pWTJEc3AwRUpHLWx3dUZVSC0zOUx3YzNlMjE4S0pIT1BTTGdVVUZsNjVJMlZPcG1sSXh1MWVVem9PTEVUMVdOMTR2T3Q?oc=5",
-      "summary": "【美股盤後】AI股帶領科技股跌深勁彈 收紅 Yahoo股市",
-      "published_at": "2026-11-27T19:57:29+00:00",
-      "source": "Yahoo股市",
       "category": "台股市場"
     },
     {
@@ -1258,14 +1394,6 @@
       "category": "台股市場"
     },
     {
-      "title": "《跌勢美股特報》GDDY,EBAY等2檔 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYi05ZTVoc1Zzd093NHRtVlg4UzdhN2tKUDVHWHpBQ3RYSXZYYVZtUVZLbEJVaHZIcDZOUEg3VFY4QzVneTI5MjRMUEhLUFgtQU84U1h4ZXFaMWtWSWdhVHFLRDlqR2QyalItaHowa19OajAxTVU2Z1FfQU1OR0VoUFpaTGJuMDVBWS1kMGNoLWViYUstZ3dEem1adVU3ZEVpTDVzZ2RKcEs3WDhsSnJNejF0VzEwNG1GTE5oUW5XRGUwQk1aOElhWE1B?oc=5",
-      "summary": "《跌勢美股特報》GDDY,EBAY等2檔 Yahoo股市",
-      "published_at": "2026-11-27T19:04:00+00:00",
-      "source": "Yahoo股市",
-      "category": "台股市場"
-    },
-    {
       "title": "台股還在震、這15檔低點已墊高！南亞科、華通入列法人周買超各逾千張- 日報 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iVU1jSmJOcTBuQ0xjVHo1ZFZEeW5feC1xc2loUWJta21Ta25CT3JVRENrNjRpTjllZl9xUWp2enFzZDFNMU1hN09NcGhDQWY2aFdEQkdybGpNc0tfWXdj?oc=5",
       "summary": "台股還在震、這15檔低點已墊高！南亞科、華通入列法人周買超各逾千張- 日報 工商時報",
@@ -1314,6 +1442,14 @@
       "category": "台股市場"
     },
     {
+      "title": "經濟新里程碑 明年人均GDP挑戰5萬美元 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zXzNLMnZoVDRZYWdPcEViQ1ZKNVJMd0xqaW0yNGExbHppbThFbHd0R2JnNkZHZTBSVXlsZjlPTmFmTGw1YU5SSXhBLUwyLXFF0gFWQVVfeXFMTl84LTBacjBwdnU3VGJMakxJX1RSRDlXN1E1Z2w1OF9lZUFGc2psTUh6LWF4TzlqOFdWN3BRN1QyZFhJR3BzaFNTUjE4MUNrb0tzQjdpbFE?oc=5",
+      "summary": "經濟新里程碑 明年人均GDP挑戰5萬美元 UDN",
+      "published_at": "2026-11-27T18:31:36+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
       "title": "學者：AI 產業面臨結構性轉變 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5bXhIVGJGcjAyaHhOS3NMRDd6LWtEWmJGSzJBb1FZMDBZeXhRSmVQcExvdVAyV0tKc3VPN3ZnSGMxNlBwcEFnRWJpS25kX2Jw0gFWQVVfeXFMUHJvaHJJcVN3VFpvTzQyaFJRdGt2VzRiNmtMRG9FSXhWX2xMU1RjN3lWaUQwZlpNbVBaT3R0S2lOd0xuQUt2U1h1OHE5emZQNGI0amNSdEE?oc=5",
       "summary": "學者：AI 產業面臨結構性轉變 UDN",
@@ -1358,7 +1494,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TaHpHcm5PelRFR0ZZZkV6d2p6TlpTYV9IQXc5ejQxZzBYOUF2WTZZVnFDUU0yLWRVVGFwZmU1UlYzc2s3ZWtrTjZUVW9pOTVIc09ibF9NRjlsUdIBX0FVX3lxTFBwWjYybFFWd2t3dWlUVE1sSXh0YzE1LTRGRk5EcFpiS2pmR1lsTGt2RmlmU2F3RWNLM2RYeGFJRGN3YVpzZUNoRlFSSFA1ckZQWmwwVGZqWXF4LTg1QzRJ?oc=5",
       "summary": "台股周漲逾9% 0050、00878等24檔台股 ETF 受益人數續飆新高 經濟日報",
       "published_at": "2026-11-27T18:00:00+00:00",
-      "source": "經濟日報",
+      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
@@ -1394,17 +1530,17 @@
       "category": "台股市場"
     },
     {
-      "title": "《強勢美股特報》AVAV,NOVT,CNH,CLF等10檔 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3pmMTZWUm12OUJydF9mRHYxU1l5RFdQb1ZKanFKeDVya0lsU0RkR0RBV2xjeTRaRzFDLXJDb0l3NGFERURraVNobGJJZ2JDMk81Zm5POTd1LUhvQm1ET25FLVV1MnBfb0x3ZFUyLWhoYWhKZWRGQlk0TjIxYkxZbW9uclFBLUZZR3BjN2J1eF92Zw?oc=5",
-      "summary": "《強勢美股特報》AVAV,NOVT,CNH,CLF等10檔 MoneyDJ",
+      "title": "《跌勢美股特報》SFM,FIVE,GME,NTNX等10檔 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjQ2VjJBbjB0d0JXRFpnVDBhd3lZeEoxM0ZXd1RiLU94Z2M2WHVzam00TnUwUkEybFVCd3BTd1NpWjN1VXE0R05ZWk5xSnNGdm5kb29ucTB4RkpYNU5lSXNHOE83VHFoaVd0V3VqU2VtYXBENS1YTXlJNl9PX1hhN3BpcTdkZDZqX1VtdTRtSFdZZw?oc=5",
+      "summary": "《跌勢美股特報》SFM,FIVE,GME,NTNX等10檔 MoneyDJ",
       "published_at": "2026-11-27T16:15:00+00:00",
       "source": "MoneyDJ理財網",
       "category": "台股市場"
     },
     {
-      "title": "《跌勢美股特報》SFM,FIVE,GME,NTNX等10檔 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjQ2VjJBbjB0d0JXRFpnVDBhd3lZeEoxM0ZXd1RiLU94Z2M2WHVzam00TnUwUkEybFVCd3BTd1NpWjN1VXE0R05ZWk5xSnNGdm5kb29ucTB4RkpYNU5lSXNHOE83VHFoaVd0V3VqU2VtYXBENS1YTXlJNl9PX1hhN3BpcTdkZDZqX1VtdTRtSFdZZw?oc=5",
-      "summary": "《跌勢美股特報》SFM,FIVE,GME,NTNX等10檔 MoneyDJ",
+      "title": "《強勢美股特報》AVAV,NOVT,CNH,CLF等10檔 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3pmMTZWUm12OUJydF9mRHYxU1l5RFdQb1ZKanFKeDVya0lsU0RkR0RBV2xjeTRaRzFDLXJDb0l3NGFERURraVNobGJJZ2JDMk81Zm5POTd1LUhvQm1ET25FLVV1MnBfb0x3ZFUyLWhoYWhKZWRGQlk0TjIxYkxZbW9uclFBLUZZR3BjN2J1eF92Zw?oc=5",
+      "summary": "《強勢美股特報》AVAV,NOVT,CNH,CLF等10檔 MoneyDJ",
       "published_at": "2026-11-27T16:15:00+00:00",
       "source": "MoneyDJ理財網",
       "category": "台股市場"
@@ -1422,6 +1558,14 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hRkpGTFZEb1VPZUY0ZFlhRjdMSXZha2tJOWhkNU83MG9BS1JrZGRMSm1IaTJKeFJuQWxxemZtel9Xd0JlMVdVQm8zSTRJbWh40gFWQVVfeXFMTTlaZnJ3S0dOUklUTW5kVENBSURpZ0NkbG10YzJNUE5sX3NMaU5BYTQ1dXFEMElTZTZzeXBEeWFmb2lWdkRGdW5MSE8welVrYkM0YmR0c3c?oc=5",
       "summary": "台股重挫衝擊投資信心 學者憂房市也低迷 UDN",
       "published_at": "2026-11-27T15:50:53+00:00",
+      "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "創48年新高 今年經濟成長上修至13.28% - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDYlBxX1M0M0RzcHJQWGpnU19JTWpJN2xrS2VRcHRCSkpnUm1BQ1VYZUJaMks0dEVSTGJSckRaTkVuRVJKdlFBSVV5cE5kcE5I0gFWQVVfeXFMTXZuVHc1NWRQLTBWUkVwQUg0Rm40ODVrbUtyTnh5Tkh6a2NMYkNnRHluYjE0NFV3Y2hVUmhrQVNmQlV3STZJQmRDQkJFTklfMFZEOGpiR1E?oc=5",
+      "summary": "創48年新高 今年經濟成長上修至13.28% UDN",
+      "published_at": "2026-11-27T15:50:13+00:00",
       "source": "聯合新聞網",
       "category": "台股市場"
     },
@@ -1450,10 +1594,18 @@
       "category": "台股市場"
     },
     {
-      "title": "美股盤中晶片概念股普漲，邁威爾科技漲 6.1%，Arm 漲 5.1% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yMWRZd1RqTjBMWFB4VFJibVVzNTByRzhyWWgycUpsbm9MeHFYNWZwcmF1WmJTYXNkWGFtcVFtOVFERlhwUVZLVXluRmFfc0k?oc=5",
-      "summary": "美股盤中晶片概念股普漲，邁威爾科技漲 6.1%，Arm 漲 5.1% 鉅亨網",
-      "published_at": "2026-11-27T15:00:54+00:00",
+      "title": "盤中速報 - ANSYS公司(ANSS-US)大跌5.13%，報15.26美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmNrMFRzZS04bVZ0UnBYS1VIVm1CeVNBWnhjcDQ5NWdjN2Z5OF9tZHNBMkZLQk9INXZSTVVmN09kcHhwMHFDdjlieVpwQlE?oc=5",
+      "summary": "盤中速報 - ANSYS公司(ANSS-US)大跌5.13%，報15.26美元 鉅亨網",
+      "published_at": "2026-11-27T14:51:35+00:00",
+      "source": "鉅亨網",
+      "category": "台股市場"
+    },
+    {
+      "title": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大漲5.01%，報151.63美元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TZmxfTktuTUJycnJTM3Fkd3htVl95SlFkZXVrOWdrak42MklDNGo1SFBrVEotNmR3RENuYUppMkd3blRZV1dOWXFCY2VvZUU?oc=5",
+      "summary": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大漲5.01%，報151.63美元 鉅亨網",
+      "published_at": "2026-11-27T14:49:18+00:00",
       "source": "鉅亨網",
       "category": "台股市場"
     },
@@ -1490,14 +1642,6 @@
       "category": "台股市場"
     },
     {
-      "title": "在今天看見明天 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rcVJTVXA1cmxRbFVFX3JxRHlOWnRUdkRoREZ3TWZaSmY3ZUc0R3N2a2xodUFiN3lNbUNGOTV5TWpwcENKMFhqYUc3encxTjRJbUkteU85Mk9leWgtYWlSc0VKSThjZ1NZaEZkbHhIR0xZbmhDZmNWX0ZLWGs?oc=5",
-      "summary": "在今天看見明天 今周刊",
-      "published_at": "2026-11-27T13:00:08+00:00",
-      "source": "今周刊",
-      "category": "投資理財"
-    },
-    {
       "title": "美股盤前納指期貨漲超2%，半導體與存儲板塊集體大漲，閃迪漲超11% - 鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kbi1BbmUzN2JOTFBleUlKSkJ4WEUtVURDS0xmb1V1Rzd1eHRudnpPTVN4WkJQa1VGbkUtSDFnRGJWT09ZeXdlbUFnZFZMWWM?oc=5",
       "summary": "美股盤前納指期貨漲超2%，半導體與存儲板塊集體大漲，閃迪漲超11% 鉅亨網",
@@ -1520,14 +1664,6 @@
       "published_at": "2026-11-27T12:00:00+00:00",
       "source": "今周刊",
       "category": "投資理財"
-    },
-    {
-      "title": "友達華亞廠找到新買家 售予矽品處分利益估104億元 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mSEg5SDlCZnAzdEFHeVpGaTAyMFM0N1hwa1BxUllqTDhkYUVEc3ZLMUI4MGJ6VHBmNU9CaWFQNndzSk5NSy1sLUNqbzRUeFU?oc=5",
-      "summary": "友達華亞廠找到新買家 售予矽品處分利益估104億元 鉅亨網",
-      "published_at": "2026-11-27T11:26:34+00:00",
-      "source": "鉅亨網",
-      "category": "台股市場"
     },
     {
       "title": "台股一直跌 施昇輝點名「這2檔」買夠多就無感 - 三立新聞",
@@ -1618,14 +1754,6 @@
       "category": "投資理財"
     },
     {
-      "title": "黃仁勳11天閃辭回任，哪些事回不去了？「一人說了算」時代終結！2027迎接AI減速年，專家點出3大隱憂 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Fb25Ib0o2YzdGaTdsbmM0MzltLXdQbVlxZTNpdTNzbi05MjRodmZDanU1ZXdCMUVLSVVBczVKU285YVo0OVZaNDFhT2lhTHhxMjlWOTVqX29RYjBna0FsYWZMbUFpNEhZa05FR2w2c3VBUy1IOVZFY2xPdw?oc=5",
-      "summary": "黃仁勳11天閃辭回任，哪些事回不去了？「一人說了算」時代終結！2027迎接AI減速年，專家點出3大隱憂 財訊",
-      "published_at": "2026-11-27T09:42:58+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
       "title": "投資行為大轉型 ETF變主流 「全民懂投資」時代來了 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3Q0WmxkLUxCRTVrRTVKRU5XUnNrV1puUlN5QVNqMmVCc1N6cHJpXzViRUZub3ZHSU1tMzhyRlpoNWxWbmtnT001WU5xNWxxcmtrdUd3MFN2UEhScFJSdVkwb0hWaUxSeHlleXhCVC03ZU5qbHhZVWR6djAzVFd6NQ?oc=5",
       "summary": "投資行為大轉型 ETF變主流 「全民懂投資」時代來了 今周刊",
@@ -1640,14 +1768,6 @@
       "published_at": "2026-11-27T09:29:26+00:00",
       "source": "鉅亨網",
       "category": "台股市場"
-    },
-    {
-      "title": "資訊混沌的起點走到公平競爭 金鑽獎30年重塑投資人理財觀 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV21YYkVLQUJEX2k3UjB1b3JmQ3ZmLWZxWWZrOWhCV1VPSjBaaUxtQjUtempvQmlTVWZtTS1nVlZJazVxcjhpNTBMSmlSbDIwM1lfRHFpTmlBQkNCOThxbkZCcXF5by1IQ2txQ0ZfQk9kSGtXdjllN1YybkxxUGc1VA?oc=5",
-      "summary": "資訊混沌的起點走到公平競爭 金鑽獎30年重塑投資人理財觀 今周刊",
-      "published_at": "2026-11-27T09:22:00+00:00",
-      "source": "今周刊",
-      "category": "投資理財"
     },
     {
       "title": "外資連10賣！ 一文看進出前10大 調節4檔金控股 - ETtoday財經雲",
@@ -1682,28 +1802,12 @@
       "category": "台股市場"
     },
     {
-      "title": "證交所：積極推動證券商於下單軟體適當位置揭露ETF 折溢價資訊- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNUFTXzQwdGhUeXJHWnUwcF9mOTJRYlBoYmRHLUc0UXlfX1o1RWdROTVxeEVuMGZpeTllMkFwcDZrWkMycVFjNnRQUFpOc0lKMkpDcS1TX2pvdWFFRWZZSjNNMExJeTRTWW1HQTg3SUtwLTBxLWoxM19sYllza2p2cHh5aEFJWjlIdkozUlVpTjUyQQ?oc=5",
-      "summary": "證交所：積極推動證券商於下單軟體適當位置揭露ETF 折溢價資訊- 新聞 MoneyDJ",
-      "published_at": "2026-11-27T08:52:00+00:00",
-      "source": "MoneyDJ理財網",
-      "category": "台股市場"
-    },
-    {
       "title": "00406A跌到6塊多，不到49萬就能月領1萬！能取代0056、00878、00919？若配息縮水，每月現金流剩多少 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVVIcnJPdHNWd3NmZ0U4Vm1uWC1VS3hPMUQ0RVRfZ1AxelJVeUFNNDVTQXRtY3ZwRlBaNTc4cVJlYmNFLXpydDB4N0NnanM2bTRDVERrdUp5M0tzckJHdUdmQXVXcGcwSndjbkV5QjVPWW44V2hZa0l0aHZaNGhDag?oc=5",
       "summary": "00406A跌到6塊多，不到49萬就能月領1萬！能取代0056、00878、00919？若配息縮水，每月現金流剩多少 今周刊",
       "published_at": "2026-11-27T08:33:00+00:00",
       "source": "今周刊",
       "category": "投資理財"
-    },
-    {
-      "title": "觀望氣氛濃厚 台股短線有壓 法人：待 AI 重整進攻節奏 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MM2lxQ2pFNWQ1Nk1VTlBScVZMeGhPZnlmRWxpWTZyWXROczhlNUg5eXRtQU5YVklnMUJuc29lSUNZU0RjSWx4cG1PdGJQZEhSdnFzZS1Hd3FsZ9IBX0FVX3lxTFBKd3k3YVVCdkU5M0ZxbWU2bkVfdHgxWnB1VlU5UUJSR2V4TDRmZDhfbngtQzNKd2VFTEEyUnpEcE5zYjBGb1djRm9Qa29ZQUJqUkhsWmlEZWFSM3V2Y0JJ?oc=5",
-      "summary": "觀望氣氛濃厚 台股短線有壓 法人：待 AI 重整進攻節奏 經濟日報",
-      "published_at": "2026-11-27T08:30:35+00:00",
-      "source": "聯合新聞網",
-      "category": "台股市場"
     },
     {
       "title": "群益時機對策非投資等級債券基金十月市場綜合評論 - MoneyDJ",
@@ -1778,11 +1882,11 @@
       "category": "台股市場"
     },
     {
-      "title": "某巨鯨建倉1842萬美元美股多單，近六成資金押注半導體 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSm5RM0pUQXo3b3Y5NGVSNGtYOThyV0VsN1dEcFVUQUxYdjRXcmtmVXkwSHpTSHlzQVVJYVhDYXJBcnItdHR3RmNmNTlnTWc?oc=5",
-      "summary": "某巨鯨建倉1842萬美元美股多單，近六成資金押注半導體 鉅亨網",
-      "published_at": "2026-11-27T08:06:04+00:00",
-      "source": "鉅亨網",
+      "title": "聯邦優勢策略全球債券組合基金十月份操作策略 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkFFWXVMUXNkNEVTVVNfSUJ5LXNzanZlUkFaRTBWR05Rai1YMTd2MkVpbFhVMFRjNXNSMlhiQzhiMXlKZWtQdm5FX0R4ZUh6ZXlfdTJYR2lQeXIwZ3NiLW1iM1FOMWdyX2thMFhGQkh6ZWRiTWhSWUdYU3dNaFQ1eVZPVlZaaDlRWFZtUmVtaHhWSERGeS04?oc=5",
+      "summary": "聯邦優勢策略全球債券組合基金十月份操作策略 MoneyDJ",
+      "published_at": "2026-11-27T08:08:00+00:00",
+      "source": "MoneyDJ理財網",
       "category": "台股市場"
     },
     {
@@ -1790,6 +1894,14 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUHJiRksxdE1OcFlNYkZYYlQ0bW5BeXUyNFpWNG90MHBwd2NFQnRvdE9kOE92RUJJNGtCeUdCSFQwVFc1WnRtMkt5bTR4YlQyckF4dmUwa3RDZFZUSHBEdzgwZWZEdEZXaE1EbzlnN1hUNThmMmJhRGdWbHJZeWhXcC1zcktuR1Zsc2tHX1pyNGs4ODQxVnNN?oc=5",
       "summary": "聯邦金鑽平衡基金十月份操作策略 MoneyDJ",
       "published_at": "2026-11-27T08:05:00+00:00",
+      "source": "MoneyDJ理財網",
+      "category": "台股市場"
+    },
+    {
+      "title": "聯邦永騰亞洲非投資等級債券基金十月份操作策略 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3pUeFgzMTE2OFZULW9CQ1c0Nmd6LV9wZVg1RFc4UGQxa0h3MFBVX0dPb0Q4M2xLQ1R6Y3dVRFBCQmRjcmZkMzM2cTlxZ09ZNDYzQ0hGdjRfSlZ5YWxGV3R1Q3lRaldaZExtdk54R3E0Q2N2bzF0ajNLdC1NNjFUVjJPN3F0dGpKTkNxSklzRjlLVEpfTzRZ?oc=5",
+      "summary": "聯邦永騰亞洲非投資等級債券基金十月份操作策略 MoneyDJ",
+      "published_at": "2026-11-27T08:04:00+00:00",
       "source": "MoneyDJ理財網",
       "category": "台股市場"
     },
@@ -1802,9 +1914,9 @@
       "category": "台股市場"
     },
     {
-      "title": "AI泡沫先從債市爆？CoreWeave、甲骨文亮紅燈，資金轉抱非AI公司債－商周頭條｜商周 - 商周",
+      "title": "AI泡沫先從債市爆？CoreWeave、甲骨文亮紅燈，資金轉抱非AI公司債 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUXpGWjJ0bXB5Q29PRklEaEpiVnVGTlF3dFFpdG1WQzNiVFhlTjgtWVBTMkY5aWlaRXM3RzRManpCdmhUTUtBY2trTlFOTjdkbVM1RzNoQlk1cmJqUUdtdDdJaXd3UQ?oc=5",
-      "summary": "AI泡沫先從債市爆？CoreWeave、甲骨文亮紅燈，資金轉抱非AI公司債－商周頭條｜商周 商周",
+      "summary": "AI泡沫先從債市爆？CoreWeave、甲骨文亮紅燈，資金轉抱非AI公司債 商周",
       "published_at": "2026-11-27T08:00:53+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -1822,7 +1934,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWE5zWVA3V1VaNXBrSmFfeXp3TjZBOW9mVk9FcG82akpYRTRfR0NfOHNRS2FvV3U0bXZBb19nX0ZjQ0ROeUR6cFFxS1BuVnNvQnE5SDA2c092Z9IBX0FVX3lxTE5DNTB0eUhVRHFJeFU0XzNRbnV1WkRwLW5EekhodDZucFR3cHhzeVVWWGZ4MmJfNHQxbkRyWVpUTDBPRzJXbGZZWmIyYnFVRXdkMU4zVFBPeWUzOFFyRV9R?oc=5",
       "summary": "台積電硬撐台股翻紅！三大法人仍賣超213億元 本周提款2,916億元 經濟日報",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "source": "聯合新聞網",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
@@ -1830,7 +1942,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OWC1MR3NZSG5QLVJiU0c2VXpnMWtKdEt6SEVMazdsWERjdDF3azcybDdOd2YyQmtDTS1jWkV4VnQ3UXFmbGNydGNJNzZzS1pHQ0dhSEtTbkpUUTA?oc=5",
       "summary": "台股收盤／上漲156.27點收39,308.08點 台積電收2,180元漲1.63% | AI 人機協作 | 證券 經濟日報",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "source": "聯合新聞網",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
@@ -1842,11 +1954,27 @@
       "category": "台股市場"
     },
     {
+      "title": "台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQlNEWmRBVHN6OWs4THVIeF9NZzBZbUtDUG9XU0lQb0w1Tlh3VDR4OXQxdlBiVVBuN1MzTWtjWGdKLUZieS1CMmFLWUlvbC1xQ09vZTFJaEszd9IBX0FVX3lxTFBTSU43MDhDbDRnYnU0RzVqa2plMVpXSlBoby15dUlRWTFfSVRQUWlnR1B0bm96YmdOb3FXemtBQThzbWdCUnhYUEJDcDR2QlB6cm43aUR6MGNvbEk2ZGJN?oc=5",
+      "summary": "台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ 經濟日報",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "source": "經濟日報",
+      "category": "台股市場"
+    },
+    {
       "title": "《台股盤後》選前觀望量縮小漲156點；本週飆漲9%-新聞內容-基金 - MoneyDJ",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzFjbEo1aWxYQWN3a0x1Q3p4dlpoUzlYWEZDZ2tYZlRNWlFIR29ETjlmSUNVTlBJSHJzWmZmNFdBOXF4ZXpDdjdzYmtvVmVJaGNpc19rQ3lMaVNCSTJ2TEs2TnZTLUJuc1NmREx3c2VVTC1rZlNVemxGU01GYzJUTFh0b2x3d09IbEdoUzc3djU?oc=5",
       "summary": "《台股盤後》選前觀望量縮小漲156點；本週飆漲9%-新聞內容-基金 MoneyDJ",
       "published_at": "2026-11-27T07:58:00+00:00",
       "source": "MoneyDJ理財網",
+      "category": "台股市場"
+    },
+    {
+      "title": "金獎歌手蔡家蓁剛慘賠台股200萬！又爆健康亮紅燈「全身發麻、呼吸急促」 急送醫 - 噓！星聞",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NWXliWW5tUlpoNVIyUEhnY1dlWV9SeS1JQk1XdkNnQkZkQ1QwMEd5OHlyTHcyYW5peHlxTV9iQXJtMDVrVVBfQVJqZGpCS1NSckt6bkwzdVRWd9IBX0FVX3lxTE5VYmhFN04xRmM2bTBSRHFHWVNFZDk0akp2VE5uMTZfWEszQ2tDQWN3NndvOU5mWEJpa0hObTN2cU9GdHNRZ2NtVm5BbmtqSjhsLXZlSWdFcy1fdGxWUkdV?oc=5",
+      "summary": "金獎歌手蔡家蓁剛慘賠台股200萬！又爆健康亮紅燈「全身發麻、呼吸急促」 急送醫 噓！星聞",
+      "published_at": "2026-11-27T07:56:55+00:00",
+      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
@@ -1863,6 +1991,14 @@
       "summary": "股息再投資、科技股助攻日股連兩天上漲| 全球財經| 全球 UDN",
       "published_at": "2026-11-27T07:52:17+00:00",
       "source": "聯合新聞網",
+      "category": "台股市場"
+    },
+    {
+      "title": "國泰金法說會／國壽前三季股票處分利益破千億元 台股投報率37.6% - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkd3V1WG1mQVNhd0U4VDd4TWpxRHRhYjRWOHBoamMzT1dXWnRRVEFnYmhfTFRKd3RMb18ya0hrNzVsZGNOSFFSU3lUM0tWMndId3YxUGktbVA1Z9IBX0FVX3lxTE4xTFZpUWtXVHFfRGhVVHNRVHpfeTJNY3V4WXVPOUd6UHlobHZ2VHg2SGlPYk52Ry1aSUR1ejMwdW5DSEdlOTZPNnoyUEd1bmpZNHRNMVp6ZTlqcDNINndR?oc=5",
+      "summary": "國泰金法說會／國壽前三季股票處分利益破千億元 台股投報率37.6% 經濟日報",
+      "published_at": "2026-11-27T07:49:38+00:00",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
@@ -1890,34 +2026,10 @@
       "category": "台股市場"
     },
     {
-      "title": "黃仁勳回歸 AI技術路徑前景清晰 頎邦、世芯、智邦、致茂瑞銀列首選 可逢低布局 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11VmNJT29UWU9TaVBRZ3JxV0ktZzA3M0N6VXRhak9MN3FIT1lOdjZmV0VfOFZ4RU9vZUlCTzktM3oySjVPbVR3MDZmVmNNdmhDOXNpNTJTWGFKUUF1VzBFeEV0RDBwZWtqZTBIUG5YQk11aElXQzdvRW9VNA?oc=5",
-      "summary": "黃仁勳回歸 AI技術路徑前景清晰 頎邦、世芯、智邦、致茂瑞銀列首選 可逢低布局 財訊",
-      "published_at": "2026-11-27T07:22:35+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "2027年遺產稅、贈與稅免稅額可望調高 房產、現金、股票該先給還是等繼承？ - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0YkxIQk1KWC1vNWZPVV9wSDRfZlFsc0NuVWMtZVVYNFhOMGZROUdYTXJfbTV1a19hV2VaUVZscjdFUEhyUWxrQXJrM3hhQ1lNeXY2ZUMtcnlWZFVkbjJ5XzEtRjd0VTg1Q185dlNGTWN1VW51enVycFdsQQ?oc=5",
-      "summary": "2027年遺產稅、贈與稅免稅額可望調高 房產、現金、股票該先給還是等繼承？ 財訊",
-      "published_at": "2026-11-27T07:22:28+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
       "title": "台積電硬撐台股翻紅！三大法人仍賣超213億元 本周提款2,916億元 - udn",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ma1J0OXJDZEZibGJOWDZwTVAtMWlWMUZaQzV6QmVtZDhrSk1RYXNNa1k3bURvbHZ0NFBOMEdsb0FleXpPZlFpRE5sazctc1o50gFWQVVfeXFMUDZ3aFdxVy1WU2VmMkZTVnpzVkxYc1E0TnBDRFU1alVmRk1IZjJYRnF1c1NVekQtRDR4S2VFbXhVelBRN0xTdDAwZDVlOXlYT29XMXlKV2c?oc=5",
       "summary": "台積電硬撐台股翻紅！三大法人仍賣超213億元 本周提款2,916億元 udn",
       "published_at": "2026-11-27T07:20:38+00:00",
-      "source": "聯合新聞網",
-      "category": "台股市場"
-    },
-    {
-      "title": "三大法人賣超台股213.04億元| 股市要聞| 股市 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LZ2JIV3Rwa1ZaWkhSN2R3NVRnVEh4d0pQdUV3ZTJhOWxvTkFEN3l2b3k4ckZkcWc3QnZoZmZ1NEQ3aFpVbkF0Z3BUdWxxYWFy?oc=5",
-      "summary": "三大法人賣超台股213.04億元| 股市要聞| 股市 UDN",
-      "published_at": "2026-11-27T07:16:53+00:00",
       "source": "聯合新聞網",
       "category": "台股市場"
     },
@@ -1930,16 +2042,16 @@
       "category": "產業科技"
     },
     {
-      "title": "台股量縮收漲156點 週線收紅勁揚3274點 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyRENMci0tdTdMZm1vam9XNTgxNElHdFZQRmpsUE5xVC1ONG1OSUZ4YUM0cElET0d1YXBiMXR6cmFybERLcTF4NWlQSC16ZnRN?oc=5",
-      "summary": "台股量縮收漲156點 週線收紅勁揚3274點 UDN",
-      "published_at": "2026-11-27T07:13:07+00:00",
-      "source": "聯合新聞網",
+      "title": "三大法人賣超台股213.04億元 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZTQ3RWFvQ1QtZjhFVGZ2NlRJR1FSb2FkQXdRWElrRDdVRHZnZ1lUZklPd1owa1lVeVN5WDNSNEpsMlRRY055aGRzMVpUVmVyYVpPcGhxQm1Pd9IBX0FVX3lxTE5kQVNfS3ZGeENicVVFRHF5a2VLRWEyU01lRFhfVDFRVjVYTjRNYzRGRVA0ampnOU5YSmIzY3FUSzhieVBkaHNJWEdpb2lVTXJJMy1EendLQ1FrTTYxSjBF?oc=5",
+      "summary": "三大法人賣超台股213.04億元 經濟日報",
+      "published_at": "2026-11-27T07:12:32+00:00",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
       "title": "三大法人賣超台股213.04億元 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZTQ3RWFvQ1QtZjhFVGZ2NlRJR1FSb2FkQXdRWElrRDdVRHZnZ1lUZklPd1owa1lVeVN5WDNSNEpsMlRRY055aGRzMVpUVmVyYVpPcGhxQm1Pd9IBX0FVX3lxTE5kQVNfS3ZGeENicVVFRHF5a2VLRWEyU01lRFhfVDFRVjVYTjRNYzRGRVA0ampnOU5YSmIzY3FUSzhieVBkaHNJWEdpb2lVTXJJMy1EendLQ1FrTTYxSjBF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yNnBIcUs3a0JMWXhmZFRBWDlral8zaXJiVHk4bC1jRDBkQjFzSHZxZ0dCZk11cG9VSi04a0VYOXJUQkVGcVdua0xqelRId2lZQ29rZXdXYkgzQdIBX0FVX3lxTE9semlDYmJUYWFmQzRyYmJ0WEFfYkZKTGV1aGJITHJDcWJfb25hdjIyNXhNZ2JBTmxITHQ3Zmt5LVNwdlQzUVlaeDl1SzhVOXVUN2tTRnNXZTUtd09RYUlB?oc=5",
       "summary": "三大法人賣超台股213.04億元 經濟日報",
       "published_at": "2026-11-27T07:12:32+00:00",
       "source": "經濟日報",
@@ -1975,14 +2087,6 @@
       "summary": "2026九合一選舉行情會來嗎？過去三屆選後60日全上漲，這次台股為何不同？ 鉅亨網",
       "published_at": "2026-11-27T06:56:18+00:00",
       "source": "鉅亨網",
-      "category": "台股市場"
-    },
-    {
-      "title": "12月台股期指跌129點 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YR3E3YTlKOGhxYXFZaHkySElLMFFsVTNVWVNxVVQzYnF4dHlLNWN5bkZldjU5Yk5WdlA3OE1BTnVLdndUaUF4RmZDc1JrblBw?oc=5",
-      "summary": "12月台股期指跌129點 UDN",
-      "published_at": "2026-11-27T06:27:52+00:00",
-      "source": "聯合新聞網",
       "category": "台股市場"
     },
     {
@@ -2054,7 +2158,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdTRiSlE3S0NQZWpucUFRZGplZEJHT2kwTDBVUUdiWVJZTGpIckpZU3pzOFctWGt3QlREMUtTMlY0QXZUVFFDM0VVRWtEVElJYTBjeFZYU1c0Z9IBX0FVX3lxTE5aUGl2NHlRYnN1V0xkLXh0YXFkMFdmVWU0Vlo0SUJFLVMxckppZWNyR2ZscWcxY1hqRlQwSUZlZERxYXRIck80SnhtMGMyQWNfREt1dUU4Rzc1NGtnSDJF?oc=5",
       "summary": "台積電拉尾盤 台股選前量縮收漲156點 經濟日報",
       "published_at": "2026-11-27T06:00:45+00:00",
-      "source": "聯合新聞網",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
@@ -2070,16 +2174,24 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ETTg2dFZCNXdGdHIydTJUSFlzSlFMS3ljNDBJUjRuazhUVVpySUhsc29oYzIxSlgxYmdxVFRReTlfdklGX2lzYmZibXZXVGEzQUhGNHI3eXF1QdIBX0FVX3lxTFBjb3FQakVJVHNsWW5qZjdQWHlDTEZwS2pYYmE4ckN2Wno3VEZaQ0ozd2VWbjMtUGtXd1cyT0w2SGc3NWF5TFpOTTREMnFqaDVnUDJIUlN5ZEd2X2JWVS1F?oc=5",
       "summary": "台股漲156.27點 經濟日報",
       "published_at": "2026-11-27T05:54:49+00:00",
-      "source": "聯合新聞網",
+      "source": "經濟日報",
       "category": "台股市場"
     },
     {
-      "title": "301台灣關稅15%不疊加！何時實施？ART是否重簽？關鍵5問一次看－中央社｜商周 - 商周",
+      "title": "301台灣關稅15%不疊加！何時實施？ART是否重簽？關鍵5問一次看－中央社 - 商周",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aY0hldnZEdmNiUlNvTGpmTHY1STZwS0VHMFRhQ2FseVZ0Y1FDWFRnd0RldmlZNEhjcy0yaXZaTFNlWkVHdDVGRlVZaFNaSm1wLVBQMUVsN2tMbXdWRzJoWFFlMUZORjl6ZzAyQQ?oc=5",
-      "summary": "301台灣關稅15%不疊加！何時實施？ART是否重簽？關鍵5問一次看－中央社｜商周 商周",
+      "summary": "301台灣關稅15%不疊加！何時實施？ART是否重簽？關鍵5問一次看－中央社 商周",
       "published_at": "2026-11-27T05:54:15+00:00",
       "source": "商業周刊",
       "category": "投資理財"
+    },
+    {
+      "title": "NVKMDJ新聞內文-{42F01C4D-9F11-4FC9-AE5B-603CE88F94FE} - 臺灣企銀基金理財網",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEFtYmhHdWdOWDhzenY1LVh6cFR1amh3Y3d5ZVpWSXc0QkJKUUxsdTA3UnlNY1BQc0hDUzhtTmFTZ1dfVDNldV9XcV9LZkdCOFBoSW1mTHViNWlrTGN5OGxDcDhTOXpGQ2Q3aUttME5VWnZxUnpxVmI2VVcwYVdsdWN3b0RBZ0taVF82dkpfUWd1Y0U5c2pWZGZtdmJBRTByVmQ5YjkwemM4LXlHZWVXX1B6bGxIVUN6X3hXX0pzbHluSzdH?oc=5",
+      "summary": "NVKMDJ新聞內文-{42F01C4D-9F11-4FC9-AE5B-603CE88F94FE} 臺灣企銀基金理財網",
+      "published_at": "2026-11-27T05:45:42+00:00",
+      "source": "MoneyDJ理財網",
+      "category": "台股市場"
     },
     {
       "title": "〈台股盤後〉尾盤強拉197點由黑翻紅 收漲156點守3萬9 PCB、光通訊股走弱 - 鉅亨網",
@@ -2122,30 +2234,6 @@
       "category": "台股市場"
     },
     {
-      "title": "台股半導體 ETF 人氣逆勢升溫 10月來受益人數增41.7% - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMGdoTUxRRlU1WE5WNDFqNXVaSXB3Wnd6TzFtWXQzdUNHd2k4ejFRc1RMbFI2bDdJWFNJYTg5YTc2OVQwaWxWNGllSFRlaXl0X2Fz0gFYQVVfeXFMTzlOQzhyU2VxRVpuaWhXUnM1a3l1ZS1KLTVXWGl5TUFTLTFsdmZ6MDRiRGw1MlNiMVotcHY2azRVOWxxYXBWQ2R0Nl9hQkJTV2pMZ2p5RlVaVQ?oc=5",
-      "summary": "台股半導體 ETF 人氣逆勢升溫 10月來受益人數增41.7% UDN",
-      "published_at": "2026-11-27T04:36:11+00:00",
-      "source": "聯合新聞網",
-      "category": "台股市場"
-    },
-    {
-      "title": "美半導體股遭血洗 南韓散戶急撈底、狂買SOXL - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlZ5LUphbTJpT2tmajFhYTVYLW9paVI0QnhKTzRwdURwRUplY0tVUFdlajYtRVpYWGxZa3pNS3FrRkdOZ3FoYkxoZGVvaHRZY2QxTlZLWk1HVF9fTmliMUF6czlBS1RaM2pNV3Z3Qk9ZZTU1cnJXRWRJbE51SVVOUXZXRHU4d3VBSFNPc1YyRnVUZw?oc=5",
-      "summary": "美半導體股遭血洗 南韓散戶急撈底、狂買SOXL MoneyDJ",
-      "published_at": "2026-11-27T04:25:00+00:00",
-      "source": "MoneyDJ理財網",
-      "category": "台股市場"
-    },
-    {
-      "title": "台股可以買了嗎？ 分析師點名必買這8檔 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Fbmgzejk0MzlOU3c0S1RiZVdUYkdrMmJiektVSy1LWFA4ZDQ3bURON3RLN1VlX1N1THhEaFpoTlhOWWp3VFRXZ0pUekxFUlhu0gFWQVVfeXFMT0dzbjNSM2l2U3NwajZtMklkY1Z6aDVscjk2NTNXQUxjQkVPNlNtdW5ocmpkUU1TWThoLXQyWkZvVDZaSGJYaURmRnpZOFl3RE9kdWE0Y3c?oc=5",
-      "summary": "台股可以買了嗎？ 分析師點名必買這8檔 UDN",
-      "published_at": "2026-11-27T04:24:24+00:00",
-      "source": "聯合新聞網",
-      "category": "台股市場"
-    },
-    {
       "title": "《基金》外資賣超、關稅隱憂干擾投信：短線台股將高檔震盪- 理財 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONkRSY2tvZWxXSGoyVUhwRUNnRDdIUzIweE1HME5LLS1SVHU1aDNHdVVvYjUzMjFBVGtWZ0kxb05LTVUyeDBpLURWa1RPbnpYZ1ZTZkhrN3l6V2hnSkpr?oc=5",
       "summary": "《基金》外資賣超、關稅隱憂干擾投信：短線台股將高檔震盪- 理財 工商時報",
@@ -2160,14 +2248,6 @@
       "published_at": "2026-11-27T03:50:00+00:00",
       "source": "ETtoday財經雲",
       "category": "台股市場"
-    },
-    {
-      "title": "馬斯克全美孩童每人送2股SpaceX股票 總值逾180億美元 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ITmdMZE9sWUZBOUJrS1R3cWN2STVfSDhFT0lKX1dubEpiTlJiS1Z1NThhMm1rbG9abUFNQTF3LXlEZ2d4WlRpcmhqRTZOYWo0aWNDVFdUMXdwdXdBcmYxNHZPYk1rVVp3UTZLc0ZuamM1cHNPM1lCZlNyUQ?oc=5",
-      "summary": "馬斯克全美孩童每人送2股SpaceX股票 總值逾180億美元 財訊",
-      "published_at": "2026-11-27T03:49:15+00:00",
-      "source": "財訊",
-      "category": "投資理財"
     },
     {
       "title": "美股指數期貨最新報價 11:37 - MoneyDJ",
@@ -2199,14 +2279,6 @@
       "summary": "選前最後一個交易日台股反彈至39,500點前現賣壓- 證券 工商時報",
       "published_at": "2026-11-27T03:29:00+00:00",
       "source": "工商時報",
-      "category": "台股市場"
-    },
-    {
-      "title": "〈台股開盤〉台積電扮演撐盤神山 領台股盤中一度漲逾300點收復10日線 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFZEQ4S1NiNUJUcHFzc1NjaGJYVUJwTEFnS3NtWmkxYnZzUHdYcm9FakpHdnkxMVFsaDhZaFVOMG1aWm5kNVBIWkV0LVJ5NXM?oc=5",
-      "summary": "〈台股開盤〉台積電扮演撐盤神山 領台股盤中一度漲逾300點收復10日線 鉅亨網",
-      "published_at": "2026-11-27T03:18:30+00:00",
-      "source": "鉅亨網",
       "category": "台股市場"
     },
     {
@@ -2354,6 +2426,14 @@
       "category": "台股市場"
     },
     {
+      "title": "【台股真的跌完了嗎？】4大落底訊號揭密！12月反攻強勢股藏在這？！ - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTYVl4VVUzS3lyV3E0VEw4bC14RUJBRlB3RGFVUmw2SXVObXJETnR1d3oyX3V6T2phc1EyLWVBdDhHcnlPSlQxbGZiTUZ3czQ?oc=5",
+      "summary": "【台股真的跌完了嗎？】4大落底訊號揭密！12月反攻強勢股藏在這？！ 鉅亨網",
+      "published_at": "2026-11-27T00:30:55+00:00",
+      "source": "鉅亨網",
+      "category": "台股市場"
+    },
+    {
       "title": "美股休市台積電期貨上揚 台股拚緩步墊高 - ETtoday財經雲",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KMEV4dEdRN29YOUE2aUhFUkJpMkFIQWFHRkZGU1BWdFk4bjlOYjNLVS1YS09kekVwMGVQSFMtejJGblNadk9lbUZJaU92bFZLc0HSAVBBVV95cUxOakFMMWZHWXZIX1NHbFFheXllMzdzcDhkTnRwRkdoYmMxei1iUDZYV05DVEx4aEtqR0hPWlc3YnlBU1Z5ellZMlVrQjdBSGxaLQ?oc=5",
       "summary": "美股休市台積電期貨上揚 台股拚緩步墊高 ETtoday財經雲",
@@ -2434,17 +2514,17 @@
       "category": "台股市場"
     },
     {
-      "title": "台股築底訊號利率、外資賣壓是關鍵- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZHY3VWxTODdhZ3h2VktDLWVPLXUzWGZiUXlMVnJkTHhrdHZVSXJteDI5S04yZkdTTkVKc2hIWEhWVnhqMFBPLUhMeUlvR09kRVpTRkRybk5INy1jMkRB?oc=5",
-      "summary": "台股築底訊號利率、外資賣壓是關鍵- 日報 工商時報",
+      "title": "富邦投信董事長黃昭棠：台股明年走麥當勞行情- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqNE1hcVhCdnBGaDJpaE8zUVY5M0RmY0xKN3QzRU5xaktuWWhqZ0tlZUl4SklTSnJ5TGllRDFoTnZldHNFUGhOc0lEU2NNWUxsaEZ6ZmhfMkR5bTBna25J?oc=5",
+      "summary": "富邦投信董事長黃昭棠：台股明年走麥當勞行情- 日報 工商時報",
       "published_at": "2026-11-26T19:00:00+00:00",
       "source": "工商時報",
       "category": "台股市場"
     },
     {
-      "title": "富邦投信董事長黃昭棠：台股明年走麥當勞行情- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqNE1hcVhCdnBGaDJpaE8zUVY5M0RmY0xKN3QzRU5xaktuWWhqZ0tlZUl4SklTSnJ5TGllRDFoTnZldHNFUGhOc0lEU2NNWUxsaEZ6ZmhfMkR5bTBna25J?oc=5",
-      "summary": "富邦投信董事長黃昭棠：台股明年走麥當勞行情- 日報 工商時報",
+      "title": "台股築底訊號利率、外資賣壓是關鍵- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZHY3VWxTODdhZ3h2VktDLWVPLXUzWGZiUXlMVnJkTHhrdHZVSXJteDI5S04yZkdTTkVKc2hIWEhWVnhqMFBPLUhMeUlvR09kRVpTRkRybk5INy1jMkRB?oc=5",
+      "summary": "台股築底訊號利率、外資賣壓是關鍵- 日報 工商時報",
       "published_at": "2026-11-26T19:00:00+00:00",
       "source": "工商時報",
       "category": "台股市場"
@@ -2506,14 +2586,6 @@
       "category": "台股市場"
     },
     {
-      "title": "中國信託證券投顧：明年台股獲利成長約30% AI 仍是核心要角 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04bkZGZk1PcHBwSzN2TlhoTVJmcmdub3pWcnk2MEdtZWpZb3hQSlJGSUVwaHNOcVhENGZlN3gxR3lENU1ZN3VWcjZBS0RpNGFnaUszYzZwazFKUdIBX0FVX3lxTE40OHZRclA4bENTaWVkcGItUWIxTkZtM0hlYS1yS3hESGJnRUp2UnRzS1lXU0NWSnZybDkteDg1aW9vSEpzSTVqNjNmbjhnVzdQRWd5cXBwUEpiSjhKSlZN?oc=5",
-      "summary": "中國信託證券投顧：明年台股獲利成長約30% AI 仍是核心要角 經濟日報",
-      "published_at": "2026-11-26T14:01:00+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
       "title": "輝達搶貨、股價卻腰斬，怎麼回事？真相是載板缺貨才開頭 - 商業周刊",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVlVHU2VjWjNwV3Rxb1BfUDBnUVJyY3lKSk1EdWdJRFlUcjdJd0Q4cWNBTFJKT3pkYVpabkdLUWEzQXF1bUZLRUxSMmU0dWxLc29kcXNBNmtWWklqV1ZQMFV5Y2g1aDNWWXlfazhUb2k?oc=5",
       "summary": "輝達搶貨、股價卻腰斬，怎麼回事？真相是載板缺貨才開頭 商業周刊",
@@ -2538,19 +2610,19 @@
       "category": "產業科技"
     },
     {
+      "title": "ETF買對，更要配對！跟著股海老牛掌握投資好滋味EDM - 商周",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ra0FuVEFJbWNJWHZ1RjV2SFlURFN4cHdlTER3bUxnbXI3NlBoYkE3aDZEYmkxTW9xNk9zTzVEQ014THlRUkwwdDJJd3pLMU5xcFY0TGU2UGZFdw?oc=5",
+      "summary": "ETF買對，更要配對！跟著股海老牛掌握投資好滋味EDM 商周",
+      "published_at": "2026-11-26T11:24:11+00:00",
+      "source": "商業周刊",
+      "category": "投資理財"
+    },
+    {
       "title": "今日最夯 ETF／台股漲近千點 00992A 漲逾9%衝第一 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MeFNRZ0FfVVNPYmhkMFZ4R0x0dUhtVl8xYmFtU1VlZTg2VE9iTkplX2VkRzQ0akZWOTdBQ2FhRXRval9KWTY2eHdZMV9QWVgydEw5UC1PMS10QdIBX0FVX3lxTE1rTVY1a3lhYXFiWmhjQm4xVGtMU2pvNXN1b0FjVzEtVFBfamwzbkxIcFBvcEt4ZzVRU3B3QkR4TW93c0Z3OGpRQXJaOF8tUFJDNk9xdTZ1dTFrLXFzUWtR?oc=5",
       "summary": "今日最夯 ETF／台股漲近千點 00992A 漲逾9%衝第一 經濟日報",
       "published_at": "2026-11-26T11:23:07+00:00",
       "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
-      "title": "國際資產管理業者深化臺灣布局主動施羅德AI台股今掛牌上市- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUX18tcHVhMFZtVlNaYVAyQXE3VGRyQWdaXzZ5VUVYTExVZmFaM050cUU1Z29aU1BQR21BbGZqMmJQOTNFVkZBNkY3UTBlRjNTSGx0VzJuX25JNk5tdFVF?oc=5",
-      "summary": "國際資產管理業者深化臺灣布局主動施羅德AI台股今掛牌上市- 證券 工商時報",
-      "published_at": "2026-11-26T11:17:00+00:00",
-      "source": "工商時報",
       "category": "台股市場"
     },
     {
@@ -2570,12 +2642,20 @@
       "category": "台股市場"
     },
     {
-      "title": "台積電砸226億美元赴德州蓋2奈米廠！分析師點出台灣「2大無可取代核心」－中央社｜商周 - 商周",
+      "title": "台積電砸226億美元赴德州蓋2奈米廠！分析師點出台灣「2大無可取代核心」－中央社 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aZlJiR1JZVjE0bnJwV3JoQ1lUQnVyQVdDejFMTWk4TnNGeWlRa0RybzVPbFN3QVI2cnNKc3FDVURBbnJ4NkxJV0wyNWdKWkZ1WVF0ampPdGpzSkhIYV9nQnJYMGNLdw?oc=5",
-      "summary": "台積電砸226億美元赴德州蓋2奈米廠！分析師點出台灣「2大無可取代核心」－中央社｜商周 商周",
+      "summary": "台積電砸226億美元赴德州蓋2奈米廠！分析師點出台灣「2大無可取代核心」－中央社 商周",
       "published_at": "2026-11-26T10:04:23+00:00",
       "source": "商業周刊",
       "category": "投資理財"
+    },
+    {
+      "title": "台股3檔「抓去關」新名單 千金股漢測明起處置到12／3 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2Y04xcmpnbWU1OHZsVVEzaGFpSW9nUlFkWnlFdTdXRnl0M3R5Tk0yaEJuWHNYSkhwSUcwMUJJVzUtYzBTQkFWckdaMkRXUGhlZmfSAVBBVV95cUxNZ2ZmZ3BBS1NWRXVhVTVkM1BpWlVMTUhxVWtJQVpMR24zZGV5ZUU1T2MwVElOZjY3blZWaDlidWdzbnQ4Q3JydFlqRHI1TS01Wg?oc=5",
+      "summary": "台股3檔「抓去關」新名單 千金股漢測明起處置到12／3 ETtoday財經雲",
+      "published_at": "2026-11-26T09:47:00+00:00",
+      "source": "ETtoday財經雲",
+      "category": "台股市場"
     },
     {
       "title": "00918新一季配息砍定了？就算只配1元，年化仍逾13％、今年比去年多領近9成！股價36→30元，現在進場正划算？ - 今周刊",
@@ -2583,14 +2663,6 @@
       "summary": "00918新一季配息砍定了？就算只配1元，年化仍逾13％、今年比去年多領近9成！股價36→30元，現在進場正划算？ 今周刊",
       "published_at": "2026-11-26T09:42:00+00:00",
       "source": "今周刊",
-      "category": "投資理財"
-    },
-    {
-      "title": "對抗「仁勳惶惶、Jensen恐懼」 富邦006208啟動一拆七 降至一張3萬元甜甜價 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QS3NKaDlXWVk5NGN5ZWlwS3diZmRHZnFkbENRNmxyUXdKMk4wSGZRZW9FUUF2QXNIWHdHdFpRSHVuaGxZNFFhbmpiLW1yMXhSMFdTUGpJU2djcjRwVFJLRExkZXk3eEZjVDhSeDgtWDNmMXk0Zmo3X0M5dw?oc=5",
-      "summary": "對抗「仁勳惶惶、Jensen恐懼」 富邦006208啟動一拆七 降至一張3萬元甜甜價 財訊",
-      "published_at": "2026-11-26T09:34:51+00:00",
-      "source": "財訊",
       "category": "投資理財"
     },
     {
@@ -2658,22 +2730,6 @@
       "category": "台股市場"
     },
     {
-      "title": "台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQlNEWmRBVHN6OWs4THVIeF9NZzBZbUtDUG9XU0lQb0w1Tlh3VDR4OXQxdlBiVVBuN1MzTWtjWGdKLUZieS1CMmFLWUlvbC1xQ09vZTFJaEszd9IBX0FVX3lxTFBTSU43MDhDbDRnYnU0RzVqa2plMVpXSlBoby15dUlRWTFfSVRQUWlnR1B0bm96YmdOb3FXemtBQThzbWdCUnhYUEJDcDR2QlB6cm43aUR6MGNvbEk2ZGJN?oc=5",
-      "summary": "台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ 經濟日報",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
-      "title": "台股強彈956點 外資續提款！三大法人賣超132億元 自營商終止連八賣 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xZkNnRlFKTzg4R2habGJ6X2d5akRfQjJFWG50Qk9mQjM2WXVidl9tTDNHLVp2bkgySG5ySHMtZVRZajA1OG1US1lkazl2R05jcVVZMnVPZWJxd9IBX0FVX3lxTE13Sk5ROEhsNnhydW1rZGN5b1JKWjRqRUJWclJCVENQODlQSnJfVVFoWE50d1JGaWF3a21yZ3VFaEZRVHdfd1Z3X2Z1U2k0MmFONmRLdkxRc1hTWjUxcW4w?oc=5",
-      "summary": "台股強彈956點 外資續提款！三大法人賣超132億元 自營商終止連八賣 經濟日報",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
       "title": "每月定期定額5萬，他股災加碼「每天扣5萬」！從賠光700萬到42歲財務自由，「扣下去再扣上來」獲利上百萬 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEFjc3pBUFBmbEt3Z085VFJGRFBvazNkY0ZjbGc0RU9qSkNzTFp4S003Qm9OZ3dVeUc0T1cxbHQ4MDc0T3R1X0o1eWlFV3AwUlhvVndFcXRRZ0g3cDVhc25ZMG43bGVzTlc4cnFBaTN1dHlzUEdmcWN2YmpNc2pFdQ?oc=5",
       "summary": "每月定期定額5萬，他股災加碼「每天扣5萬」！從賠光700萬到42歲財務自由，「扣下去再扣上來」獲利上百萬 今周刊",
@@ -2698,36 +2754,12 @@
       "category": "投資理財"
     },
     {
-      "title": "三大法人賣超台股132.65億元 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oTXhBb2tkdDZlNm13RENNOV9CME15SF9vMkhIamhRbnBkNlJxOGJFb19BeWcybE01QVgyU1hZMm5qckNjNURPenB4OW5mSGwtek0zSTJiRTZ6UdIBX0FVX3lxTE5tUGpoTjRSQ3pscmVnMGhsckgxQ0V6ZlNQRG5SNGhEZ1hIWjRKQVRhVzh6S0VpSlEycjVrYW5oc2JDbWNwaS1qVTBka2pjdGJzeXRtd2g4dEU3Y1o3SEow?oc=5",
-      "summary": "三大法人賣超台股132.65億元 經濟日報",
-      "published_at": "2026-11-26T07:30:20+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
-      "title": "三大法人賣超台股132.65億元 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12SkVLMC1hclJJdkJfc28wdDhKZTJOUkMxVEFXQmFQOXJ1NkNEX3N0dHZ5OTFSdzlha0NfbGFwYWFxWDVtR3BQUXpuOVB4ZG1IRTlMNEk0R0NSQdIBX0FVX3lxTE5aMk1FMDJpSWtERmZVTEY1aHRma01UQVlQWlhpdkdWWXB2UzVsa3dPOS10YXk5bFZCbmZrR0NQM2ctUGVDMGgtR2ZRbVpXT3dyUnUwaEhWeDBjR2V1VE1F?oc=5",
-      "summary": "三大法人賣超台股132.65億元 經濟日報",
-      "published_at": "2026-11-26T07:30:20+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
       "title": "台股強彈近千點！外資卻再賣491億分析師示警4萬點別追高- 證券 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DTXBOYTh6UGw2cHBaem1LTFhjb2s3ZjNWeXpFc1lxTkJZSUdvRWM5ZlVGR3p3ZDhpYkJLS00xZC11NUMzUHA5enpmbzYzTDBaN3REQXlTMVJCaHpDQ25V?oc=5",
       "summary": "台股強彈近千點！外資卻再賣491億分析師示警4萬點別追高- 證券 工商時報",
       "published_at": "2026-11-26T07:18:00+00:00",
       "source": "工商時報",
       "category": "台股市場"
-    },
-    {
-      "title": "傳產股真的比較抗跌？2次股災揭密：買對產業不如買對價格 - Smart自學網",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOV3l5S1J6TkRaQ1BPSHFWVXVGSmpjM3hCWjhtdzRMcE9JNnlUQkltdnJYS3lYODlqX1ZZUER4YTBpSmtqNVQyLVdKTTBacy15ZkNsdU5ta2c4WDhxUVRNY3cxODl4WWNFbVpBNTU4aFpmZlN2Y3BKZ0E2Tzc?oc=5",
-      "summary": "傳產股真的比較抗跌？2次股災揭密：買對產業不如買對價格 Smart自學網",
-      "published_at": "2026-11-26T06:37:13+00:00",
-      "source": "商業周刊",
-      "category": "投資理財"
     },
     {
       "title": "航海王長榮新金主曝光！00919砸254億抄底 帳上賺逾21億 - ETtoday財經雲",
@@ -2738,35 +2770,11 @@
       "category": "台股市場"
     },
     {
-      "title": "台股收漲956點站回39000點 法人：短線年線震盪 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xTXN0UGRmamxmN1gyMG40dV82UURvenB0YlYyQTQ0RENBTWJnV2FVckhwU1llTllaZG5DZDNUQkFGRlpMa0ZuMEpkdEVydWJFRDlDQXhqeXZ0QdIBX0FVX3lxTE5abXkwT1padnhxbkk3UWV6bThMQjBIdTk0N0RqWVh6TVhsUFhsTmNKcy1yeTlISDZTaC05LWRSWlIyYjhYcTF1Vmp1MTE3NXE1NVlOOG0yeElJRFJGbHZ3?oc=5",
-      "summary": "台股收漲956點站回39000點 法人：短線年線震盪 經濟日報",
-      "published_at": "2026-11-26T06:21:49+00:00",
-      "source": "經濟日報",
-      "category": "台股市場"
-    },
-    {
-      "title": "股災就該買中華電？想「賣電子、買傳產」，先搞懂獲利的2大關鍵 - 商周財富網",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1meUM1UGtWUUxpLW5YbXlsX294NG9ZbkJlWF9yYTBES1ZjSnY1ZFQtdUpST2tfMWlsWkptY0JUenZjWlU0em15UWp1dU5oU1NqYkg4dEF2bjFNeGlYSmljaFlnZDA0bG5QNURFRUJkYi1Wbm93Z1E?oc=5",
-      "summary": "股災就該買中華電？想「賣電子、買傳產」，先搞懂獲利的2大關鍵 商周財富網",
-      "published_at": "2026-11-26T06:18:34+00:00",
-      "source": "商業周刊",
-      "category": "投資理財"
-    },
-    {
       "title": "台股狂飆956點收復39K！衛星概念股、PCB族群全面噴出- 證券 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FYndwWk10VDUxeGsxVkhJTUxBNHlJcHIycl9zU2pnZTlMUk4teGExMkdFR1Z0bDlkemRpSEdtVnN0dEdLQ1cwaWxRbHUtTkQxR2F6aXFWS1NYa01VUENV?oc=5",
       "summary": "台股狂飆956點收復39K！衛星概念股、PCB族群全面噴出- 證券 工商時報",
       "published_at": "2026-11-26T06:16:00+00:00",
       "source": "工商時報",
-      "category": "台股市場"
-    },
-    {
-      "title": "銅礦商ETF連跌13週、史上首見 反彈可期？ - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmJtQllLeTlqUExtTTl0dm0yR1pVSkF5SlZTaTk4bWtXUklMN0d3LWMtNWRZVERSVDFwWkRIQVRfc0RqRzk1MlZJV1dOZVI2MUdQQWRUWFFxZzVkZUhfYWVXSjhrVEZzWmNqNm1CSTlkMFQzWXRvX0FvbnpIUFB0MHA5bDA4clRGRzJmeFMtMTJWUQ?oc=5",
-      "summary": "銅礦商ETF連跌13週、史上首見 反彈可期？ MoneyDJ",
-      "published_at": "2026-11-26T06:04:00+00:00",
-      "source": "MoneyDJ理財網",
       "category": "台股市場"
     },
     {
@@ -2794,6 +2802,14 @@
       "category": "產業科技"
     },
     {
+      "title": "台股反攻、新台幣同步強彈午盤升1.76角收復32.9元價位- 金融 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaamdyR0IwS1U1S1FidVNaekxTVVp0VkRKVWlLZ195LVlpU0l2Y3A0TWJEcnhxS08yZzg2a0dMRkhQS3FEc1RvcFBXZXhHNjI5NFFHNVh3X19zRUpWTXpz?oc=5",
+      "summary": "台股反攻、新台幣同步強彈午盤升1.76角收復32.9元價位- 金融 工商時報",
+      "published_at": "2026-11-26T04:36:00+00:00",
+      "source": "工商時報",
+      "category": "台股市場"
+    },
+    {
       "title": "Threads時代的客訴 - 商業周刊",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NTzNPelZkNTNDTnZCTVhuRTQzV0x5cjg4X3VtdGFaR2szdXhVTXU0VE95YmVMcnVHcDV5eDU5TVhfM1hYRnk3am11ZFk5SEVrMjFwMXhldXZ1anZDdEpIWWFxLW1aSExZYW1UQk9lSHA?oc=5",
       "summary": "Threads時代的客訴 商業周刊",
@@ -2810,17 +2826,9 @@
       "category": "投資理財"
     },
     {
-      "title": "沈春華認起貪念付巨額學費…股市從大賺到虧錢、帳面差8位數！看黃仁勳11天從地獄到天堂：學到投資一堂課 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0pLejJoeUpqOXZxbHpTdktFZEdncHJsTklEOGEySktaRFhtaDZWTmllTWtyRWFsNm40ZFhkVHhWQ2VSbGFPaUstMjJoNjMwN2Ntam5Sd0xidWJPdUpvV1AyS3dyWGQ2eVp4cEp3RGFxdnZvZWNKSU5uaFJjNnJVcg?oc=5",
-      "summary": "沈春華認起貪念付巨額學費…股市從大賺到虧錢、帳面差8位數！看黃仁勳11天從地獄到天堂：學到投資一堂課 今周刊",
-      "published_at": "2026-11-26T03:49:23+00:00",
-      "source": "今周刊",
-      "category": "投資理財"
-    },
-    {
-      "title": "他回來，輝達已多了一個委員會…解讀：黃仁勳回歸與改變世界的11天－封面摘要｜商周 - 商業周刊",
+      "title": "他回來，輝達已多了一個委員會…解讀：黃仁勳回歸與改變世界的11天－封面摘要 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91a1lZWXBvZ2RzYzdOcE01dG9UNFNfOTltMjZReXhHbGNBbjhWQ092ZkhGdDdWaFlWSUxJRy1Yd3k4SEVRUzc3ckRLOV9ENzdNbDkxTGhLaDJNLXNrV3ZoamdUMA?oc=5",
-      "summary": "他回來，輝達已多了一個委員會…解讀：黃仁勳回歸與改變世界的11天－封面摘要｜商周 商業周刊",
+      "summary": "他回來，輝達已多了一個委員會…解讀：黃仁勳回歸與改變世界的11天－封面摘要 商周",
       "published_at": "2026-11-26T03:30:00+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -2840,6 +2848,14 @@
       "published_at": "2026-11-26T02:46:00+00:00",
       "source": "ETtoday財經雲",
       "category": "台股市場"
+    },
+    {
+      "title": "0050每月存1萬、跌破年線再加碼，20年竟滾出5000萬！老牛實測4種買法：賺這筆錢得先過這一關 - 今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnZlTEJzM1BOb0tUOFhYMVNXaU5ldWI4bm8tMWFMTE95VThsT1JjVUU2bmh4VU05Y19KaE1acTJDQ2NJVUdsWGtkVEhJMXhwb0VKZ2xsZF9JUGtNd1JjamtJUEtJZUhVaWE3cFliVWJrUE1TUUtwMGJ2YWlnSXdORw?oc=5",
+      "summary": "0050每月存1萬、跌破年線再加碼，20年竟滾出5000萬！老牛實測4種買法：賺這筆錢得先過這一關 今周刊",
+      "published_at": "2026-11-26T02:42:00+00:00",
+      "source": "今周刊",
+      "category": "投資理財"
     },
     {
       "title": "股匯雙漲！「老大」出手新台幣強升1.76角 台股飆1200點 - ETtoday財經雲",
@@ -2866,6 +2882,14 @@
       "category": "投資理財"
     },
     {
+      "title": "台積電漲10元至2160 台股漲796點來到38991點 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VmdyaFFGTUMzRlJFMFBCczZKYUFXRVhVSnlNdjlmcXk5Rk5XUUhlb181MG5Nd0VpV3B6Z3JBcU5QV0ZBWWhvdWJnaFc1dVdaWnfSAVBBVV95cUxNN3ZRQkpwQmRoNmhBbE1Jdks1emQ3WUNBNmJtY3hVM0M3T0dDYW81cTlfNFd5NVRWOFA2VGszT0VicUlscVFfRVB1d3NSQ3NRZA?oc=5",
+      "summary": "台積電漲10元至2160 台股漲796點來到38991點 ETtoday財經雲",
+      "published_at": "2026-11-26T01:03:00+00:00",
+      "source": "ETtoday財經雲",
+      "category": "台股市場"
+    },
+    {
       "title": "台股狂瀉14000點沒在怕 達人揭多頭回歸3關鍵 - ETtoday財經雲",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRGs3d1ZtVm9PZERQRGZXa3J5bWMzekxHbFlnSFVSeW1mT25TWVgtRkpuSDk3cG9aek5CUWt5eUZzdU4tanVta0VBSVNTR29YUXfSAVBBVV95cUxQN0phbWh3SkI0Q09XQ1M4RjVuWkw1UlRMSk5TUHVkWWVqbDNaS04zWXh3NnhJUDUwczlIX01waV8tTXlIWUNSNU9oVGtoWmgzSg?oc=5",
       "summary": "台股狂瀉14000點沒在怕 達人揭多頭回歸3關鍵 ETtoday財經雲",
@@ -2888,14 +2912,6 @@
       "published_at": "2026-11-25T22:55:25+08:00",
       "source": "中央社科技",
       "category": "產業科技"
-    },
-    {
-      "title": "79％企業強化AI投資，卻貢獻不多 讓AI滾出新複利先過五關 - 商業周刊",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82VTVPVGUzQjBaU05FN3NTNGpHTzRZY19JT0g2VWlxa003RXFaaHB0MDJpV0M2cmM5Y2pqVmlpbS1kQjRqNEtVQ0ROQXZOOHFDdldwWEs2dGxoSEMzX2xCcFhrbVV2bDFaTEx4M09ZdXRsdw?oc=5",
-      "summary": "79％企業強化AI投資，卻貢獻不多 讓AI滾出新複利先過五關 商業周刊",
-      "published_at": "2026-11-25T22:08:23+00:00",
-      "source": "商業周刊",
-      "category": "投資理財"
     },
     {
       "title": "福衛八號第2顆衛星完成運送前審查 預計12/28起運赴美",
@@ -2962,9 +2978,9 @@
       "category": "台股市場"
     },
     {
-      "title": "台股祭28年來大招！融資維持率降到120%，是救市還是害了散戶？－商周頭條｜商周 - 商周",
+      "title": "台股祭28年來大招！融資維持率降到120%，是救市還是害了散戶？ - 商周",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03OFg5dFgyck5LNUdQQ2JvRk9XaDZwUGg1cnJsS01YZ2paN2diVFdDbnowX3pCeHhrZ0ZzVEdfN3FKTTVNTHFuanplOFA4ZEpGc19Yd1o3TnBMOWNjS2VJMnFB?oc=5",
-      "summary": "台股祭28年來大招！融資維持率降到120%，是救市還是害了散戶？－商周頭條｜商周 商周",
+      "summary": "台股祭28年來大招！融資維持率降到120%，是救市還是害了散戶？ 商周",
       "published_at": "2026-11-25T10:25:57+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -2978,26 +2994,10 @@
       "category": "台股市場"
     },
     {
-      "title": "投資金額上看336億！近7千坪「信義犁和都更案」 台灣人壽聯手達麗奪標拿下 - 都更全都通",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93dWFLZ2lGQmE2M055NkxpZlV0aDN6UHN0U1V4bHVmdkhxY1ZkajIzUEJFNDhTU2hzMGF5dzhqdFBzLTNyTWg3LW9pUW9XemJjLTZnT3NLVENSemJtQXRHbw?oc=5",
-      "summary": "投資金額上看336億！近7千坪「信義犁和都更案」 台灣人壽聯手達麗奪標拿下 都更全都通",
-      "published_at": "2026-11-25T09:50:43+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "量化交易大咖精準投資 挾《陽光》《雙囍》光環 昕璟娛樂張君銘挑戰文創掛牌路 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NczVTSG0xbEhxQ0JCZEJFWmwyNDdsSU4wdWFINUVZdTIwZFFkdEJfekd3NU93V2hJUk1QdXBiOGdQODFROU4zLUVLNjB2YlcxWUZPcEFLTDN3V1FXa3ppUEdEWGJnWDRmVnJQVWZoWEFsU1EtNUtGN09uMA?oc=5",
-      "summary": "量化交易大咖精準投資 挾《陽光》《雙囍》光環 昕璟娛樂張君銘挑戰文創掛牌路 財訊",
-      "published_at": "2026-11-25T09:43:34+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "外資連8賣！ 一文看進出前10大 台積電遭砍2.6萬多張 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdVlZeC1uQ000U1kyekZHby1MX3pEVWprVTM4Sm1RZ0NyX0NkaXdZb25ZTko3QVRER3Y4c19vLTMtMkRYd05nclJTWGZKbVFtbkHSAVBBVV95cUxQRmxHZXFhUmNkVWVoUDkzdktZd1U5Vk9KRk9GQWFPRXBWR0RIblZWelJsTS1NZkxoQWljdjFnVkR6UnhnejFxR1k1NGxpaExVOQ?oc=5",
-      "summary": "外資連8賣！ 一文看進出前10大 台積電遭砍2.6萬多張 ETtoday財經雲",
-      "published_at": "2026-11-25T09:28:00+00:00",
+      "title": "台股4檔「抓去關」新名單 力銘遭45分鐘撮合最嚴格 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbFNyOFZnREdXZTNQdHdwQ2k1ZnNFYVd0RW1ENU5Tci1UbW9XVmM1b2RXNXV3VFVqZnVCeWRkOE5CblJqZWo1dk9qQ0JWN05aRlHSAVBBVV95cUxPbl9wT2xfYVVuTXJlODgteUxKRHJzSHdCbEU5N2xBNU9tX1VxLTVTZnNXSFpkMEV2Ry1pdEJta2lvdUpfUXZsQ0FCcXZqTUNRQw?oc=5",
+      "summary": "台股4檔「抓去關」新名單 力銘遭45分鐘撮合最嚴格 ETtoday財經雲",
+      "published_at": "2026-11-25T09:47:00+00:00",
       "source": "ETtoday財經雲",
       "category": "台股市場"
     },
@@ -3018,6 +3018,14 @@
       "category": "投資理財"
     },
     {
+      "title": "沈春華認起貪念付巨額學費…股市從大賺到虧錢、帳面差8位數！看黃仁勳11天從地獄到天堂：學到投資一堂課 - 今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0pLejJoeUpqOXZxbHpTdktFZEdncHJsTklEOGEySktaRFhtaDZWTmllTWtyRWFsNm40ZFhkVHhWQ2VSbGFPaUstMjJoNjMwN2Ntam5Sd0xidWJPdUpvV1AyS3dyWGQ2eVp4cEp3RGFxdnZvZWNKSU5uaFJjNnJVcg?oc=5",
+      "summary": "沈春華認起貪念付巨額學費…股市從大賺到虧錢、帳面差8位數！看黃仁勳11天從地獄到天堂：學到投資一堂課 今周刊",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "source": "今周刊",
+      "category": "投資理財"
+    },
+    {
       "title": "00981A、00406A狂炸百萬天量，0050、0056逼跌停買點到？融資忙籌錢、存股族猛搶…孫太揭下手前「1保命關鍵」 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeERpbGF3Q3lvZWVmczZWZ3RzVm51VHR2MTR0azhZWG5YajRUdFcxNmVfNUUta0FaSl9HRFp4WWJvV0hHUW9KN0FOOGJlVVhrVGMwVTVoV0JkSU5IdkVOWE1IWmRnT3RiLVZXMUpWUHEtMkp1djY2X0JVZU1YU2gtSA?oc=5",
       "summary": "00981A、00406A狂炸百萬天量，0050、0056逼跌停買點到？融資忙籌錢、存股族猛搶…孫太揭下手前「1保命關鍵」 今周刊",
@@ -3034,11 +3042,11 @@
       "category": "投資理財"
     },
     {
-      "title": "AI加劇網路攻擊威脅！CrowdStrike砸近440億美元收購Zscaler 創資安史上規模最大併購 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40SzNVeDlhWUc1UDNIRkZPaXI3NEJlQVBCVmJLV1lLN2JOVzJITGZ5RjNYcFQ2Q1F3VE8yNXc5QmhGcG8yYTZDcFkxV2cxaEdYSG9tUzJvbEV3VWNQQ1pjTDhLbXVRTGlYbHVQT3g3dG9VMEdsS1ZqbkVqaw?oc=5",
-      "summary": "AI加劇網路攻擊威脅！CrowdStrike砸近440億美元收購Zscaler 創資安史上規模最大併購 財訊",
-      "published_at": "2026-11-25T07:28:57+00:00",
-      "source": "財訊",
+      "title": "AI需求仍在，台股卻被大修正...基本面轉弱了？郭恭克：從「接單動向」看懂這波下跌的隱藏風險 - 今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTZ3V1Flckh1TEVRd0FsdnE5eDNjQlJVUW9ub0NacUNhTDVCd3BzOU13ZkxkZUdRUTlaMGN1NVZHdUFURmNlQTJwLTNXdURXb3lxWlhUZHU2Q3FrSlVJZXpXa3VveGZZX2RGbGpfN2J4bFNXbUtBN3FZV3hUNmJrbg?oc=5",
+      "summary": "AI需求仍在，台股卻被大修正...基本面轉弱了？郭恭克：從「接單動向」看懂這波下跌的隱藏風險 今周刊",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "source": "今周刊",
       "category": "投資理財"
     },
     {
@@ -3098,14 +3106,6 @@
       "category": "台股市場"
     },
     {
-      "title": "瑤池金母對戰關稅帝君！ 00981A觸跌停再爆百萬張巨量 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44ejg0WUJZd3owekh0c0JuUFR0cFotTTNuYkI3SnZDaGFRbnFIUS1fOElpVFp0WDk3N1hjYWprVGZPb2d6cmRIenRvX3lOYXVSUEHSAVBBVV95cUxPQlk1SHVOVWU2WkpPT1VHanp6MHJ2X1Qza1A1ajA0ZEZqSE82bHhVWFZxd1JFOTM3VDJfRl9qODBQWEE3bWtyNkp6bU9YbFYzUw?oc=5",
-      "summary": "瑤池金母對戰關稅帝君！ 00981A觸跌停再爆百萬張巨量 ETtoday財經雲",
-      "published_at": "2026-11-25T04:38:00+00:00",
-      "source": "ETtoday財經雲",
-      "category": "台股市場"
-    },
-    {
       "title": "台股今一片慘綠！反指標女神「點名1檔股」 逆勢上漲刷新高 - ETtoday財經雲",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93VGtvMXlvQk13ZnNiVWQxb3g1X1RRSUQtUmdHRk5xeE93a09RWklkQ0w3YThUYlFoNTBZaFdCQ2EyQ3k2eU84WlhxMGxFbG02OVHSAVBBVV95cUxPa1VLWWxFcjVOT01vT01fRl9PU2ZtRDF1YXF1Zk9PMnIyNG1yRjhvSGl1a0todG1MVTRudEtCRFljWGNrVkh6WWF0aFl2OWVOWg?oc=5",
       "summary": "台股今一片慘綠！反指標女神「點名1檔股」 逆勢上漲刷新高 ETtoday財經雲",
@@ -3130,14 +3130,6 @@
       "category": "台股市場"
     },
     {
-      "title": "「輝」煌僅1天！昨搶不到、今打折大放送 股民崩潰：大盤如妖股 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96TG9qR0xEei10bXNIalRNNGxIZEJ1dGZseTNmcHZEUUhrS3NhUXFYeDRsOWFuM3NWZ2U5aXVyVHJtYkR2UzRzcUZ5TVA2S3FibmfSAVBBVV95cUxOODlSQWlrV0hFU0FSZTMzeXBHbEJhcFhBa2xpNmRiSjdHd3VGeURKY01vN2VjT04tWmEyYnlGVU0wSHdLc3IxNkVMbE01dVRDeg?oc=5",
-      "summary": "「輝」煌僅1天！昨搶不到、今打折大放送 股民崩潰：大盤如妖股 ETtoday財經雲",
-      "published_at": "2026-11-25T03:23:00+00:00",
-      "source": "ETtoday財經雲",
-      "category": "台股市場"
-    },
-    {
       "title": "商周.com - 商業周刊",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcUR6Z1YwMkp6LWFwWVdHNFFQUHIwdzJBQ1BMWDQ1V3BYUjRyR3p2dE5GV0RkVjdleXBPYTFuc3J0Um56d1VSTFN0TUtLREdwc1psTWMxM25IbFE3RlJkcnRsNC1VclJjWWdjMUlVMA?oc=5",
       "summary": "商周.com 商業周刊",
@@ -3146,9 +3138,9 @@
       "category": "投資理財"
     },
     {
-      "title": "黃仁勳回歸，科技股能漲多久？股市大戶：股票部位不超過5成－大咖投資日記｜商周 - 商周",
+      "title": "黃仁勳回歸，科技股能漲多久？股市大戶：股票部位不超過5成－大咖投資日記 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IcUVjMm9VdndoSlNtQUtNR1RCT1RFTGZTSlpZYmdwR05lMGtwQk5WWU1Cdk5SeW9ra0lWZW11MVlCYW1kb3ZDNTJaa2xCaGV5cDdDYlVFMkFtaU9lS0U5QS1Ta25MZw?oc=5",
-      "summary": "黃仁勳回歸，科技股能漲多久？股市大戶：股票部位不超過5成－大咖投資日記｜商周 商周",
+      "summary": "黃仁勳回歸，科技股能漲多久？股市大戶：股票部位不超過5成－大咖投資日記 商周",
       "published_at": "2026-11-25T03:14:12+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -3175,14 +3167,6 @@
       "summary": "黃仁勳慶祝行情涼了？川普關稅揮刀 台股再狂瀉近3,000點 工商時報",
       "published_at": "2026-11-25T02:10:00+00:00",
       "source": "工商時報",
-      "category": "台股市場"
-    },
-    {
-      "title": "關稅戰台股嚇跌2825點史上盤中第3慘 上市櫃千家下跌 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GMFFzaU9UczBkLTZIZGtvZUFTNlZvbTRjc1oteTQyYkhlbDJGR21xWDltTXRzSUZYcjRlazJnalM5d3cxNVU5eTNhemdpcU1paFHSAVBBVV95cUxQb29UZ3hfR24zTzlkRl95NlhlNnRYd0VLWlI3a3F3el9lLUt6UU1RR2I5WV81Vzh3N1o5RXMyMnVldnhVQ0xUX3RKVEoyOEdRMw?oc=5",
-      "summary": "關稅戰台股嚇跌2825點史上盤中第3慘 上市櫃千家下跌 ETtoday財經雲",
-      "published_at": "2026-11-25T02:04:00+00:00",
-      "source": "ETtoday財經雲",
       "category": "台股市場"
     },
     {
@@ -3218,17 +3202,25 @@
       "category": "投資理財"
     },
     {
-      "title": "黃仁勳回歸，台股暴漲暴跌還能追？「3加1」個變數仍待解－商周頭條｜商周 - 商周",
+      "title": "〈美股早盤〉狂歡只一天？黃仁勳回歸行情降溫 輝達拖累主要指數開低 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12c2RXV21lR1RjT1FHS1hoQUh3LU5icHJOV0F2VS1KcFVPbXZKOHNSTUx0Z1FNRXBDcjAyTnpmT2tfNmpoSEhWalQyYXAwc1E?oc=5",
+      "summary": "〈美股早盤〉狂歡只一天？黃仁勳回歸行情降溫 輝達拖累主要指數開低 鉅亨網",
+      "published_at": "2026-11-24T14:57:13+00:00",
+      "source": "鉅亨網",
+      "category": "台股市場"
+    },
+    {
+      "title": "黃仁勳回歸，台股暴漲暴跌還能追？「3加1」個變數仍待解 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXNVMtSTM5QjlWNzd3S3EtOVppUk9fb21LVEpXWUtScHI0VG5iMF9tSF85dnJxaUYxelBwb0w0T2RJRDFkT1Zib2NySW9DYk5Jc3FuVm4zWTBvUkt5alE5Vy1nY21ZZw?oc=5",
-      "summary": "黃仁勳回歸，台股暴漲暴跌還能追？「3加1」個變數仍待解－商周頭條｜商周 商周",
+      "summary": "黃仁勳回歸，台股暴漲暴跌還能追？「3加1」個變數仍待解 商周",
       "published_at": "2026-11-24T14:31:07+00:00",
       "source": "商業周刊",
       "category": "投資理財"
     },
     {
-      "title": "黃仁勳重掌輝達，台股會漲幾天？AI大多頭回不來，供應鏈3大變局一次看－商周頭條｜商周 - 商周",
+      "title": "黃仁勳重掌輝達，台股會漲幾天？AI大多頭回不來，供應鏈3大變局一次看 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUUoxUjhITE1QdEtzWUdNUzFSWHRQRTB5bUhPZUtKd3otd2xDOGNkUFAzbkJhZUhWMGZ2aFdwazF5V1N2U0VSNmhLazJRUFEyaDlhY2ZUNmwzZUlmSVF2RFJB?oc=5",
-      "summary": "黃仁勳重掌輝達，台股會漲幾天？AI大多頭回不來，供應鏈3大變局一次看－商周頭條｜商周 商周",
+      "summary": "黃仁勳重掌輝達，台股會漲幾天？AI大多頭回不來，供應鏈3大變局一次看 商周",
       "published_at": "2026-11-24T14:19:54+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -3258,19 +3250,19 @@
       "category": "投資理財"
     },
     {
-      "title": "全球生醫IPO募資大增62％！藥廠併購升溫 台灣生技迎新契機 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KODQ0WXprVnkwQk9UNUZodFRFMkJWNkNzM2N0dDdpOXQ4RDlRaElYMjlWOE1EVk9nRGdNMG1ZaXRSajZIYUNwSmNwOHQzbDBSbkFPLUJuTzFJTy1kaEo0cHd5ajBndDVfU2UyenNkaEZNNXVtcVU3Z3kwZw?oc=5",
-      "summary": "全球生醫IPO募資大增62％！藥廠併購升溫 台灣生技迎新契機 財訊",
-      "published_at": "2026-11-24T10:27:47+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
       "title": "勞退自提不如買0050？同樣存10年，退休金差多少？所得稅率5％、12％、20％...哪種人自提更划算？ - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVG81SnRGY0dPQzJqM0FwM3JuQmw2S1pEMXVfdEx1TklWUE5tSzlMV3dTR0Rrd1RiRUJUNDFiNzB2aVBkRExBWFpCQkczWkJENDBUVmpILWNZb3dXNTEyY1dBbGw5RVN3endtMHZxU24xcFNONGxSUWFQTy1zR1k4Rg?oc=5",
       "summary": "勞退自提不如買0050？同樣存10年，退休金差多少？所得稅率5％、12％、20％...哪種人自提更划算？ 今周刊",
       "published_at": "2026-11-24T10:06:00+00:00",
       "source": "今周刊",
+      "category": "投資理財"
+    },
+    {
+      "title": "重掌輝達台股狂漲3千點！從北士科到兆元宴，揭黃仁勳在台5大「喊水會結凍」影響－網路溫度計DailyView - 商周",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yanlCM2JSTFNrSDVxNHVvZEV3LWY1ZnBXV3RCWjh2cWVjQVpZdWNFOHI2Mkl5eGhaZ29zb0ZoRjc4cmt4Z1luc2dIM3ZJblBaZFNzN3VUYjU0OVplNmE5OThR?oc=5",
+      "summary": "重掌輝達台股狂漲3千點！從北士科到兆元宴，揭黃仁勳在台5大「喊水會結凍」影響－網路溫度計DailyView 商周",
+      "published_at": "2026-11-24T09:40:48+00:00",
+      "source": "商業周刊",
       "category": "投資理財"
     },
     {
@@ -3282,9 +3274,9 @@
       "category": "產業科技"
     },
     {
-      "title": "黃仁勳回鍋，輝達、川普、對中鷹派誰是贏家？各取所需背後的隱形代價－商周頭條｜商周 - 商周",
+      "title": "黃仁勳回鍋，輝達、川普、對中鷹派誰是贏家？各取所需背後的隱形代價 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jM21BYU94RUhneWVmaGVBZ09kVXRqZkFSbjlNU0U3NjRUbWpjQW1RSk5Kb3U4bFFXRjRhdmxZcUJSaTdhSUdVQlIxc0pKUDRoX1d3RVEtMmFXQ1RIVWI1X1d3?oc=5",
-      "summary": "黃仁勳回鍋，輝達、川普、對中鷹派誰是贏家？各取所需背後的隱形代價－商周頭條｜商周 商周",
+      "summary": "黃仁勳回鍋，輝達、川普、對中鷹派誰是贏家？各取所需背後的隱形代價 商周",
       "published_at": "2026-11-24T09:32:27+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -3354,6 +3346,14 @@
       "category": "投資理財"
     },
     {
+      "title": "金價26年狂飆20倍！陳重銘點名009830：AI基建搶鋼鐵、稀土商機全包| 存股族愛ETF | 股市 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xRE00dmI2dzNaa3hUZE9tZWxsMjdjLUhGX01pWGNfMDNJdXh6dzRnUDlQcldDb1N0bEY1NDRwdEc2ZVJyTU5qQ1B0elRGRF9ZQS0w?oc=5",
+      "summary": "金價26年狂飆20倍！陳重銘點名009830：AI基建搶鋼鐵、稀土商機全包| 存股族愛ETF | 股市 UDN",
+      "published_at": "2026-11-24T03:49:11+00:00",
+      "source": "Google 新聞－陳重銘",
+      "category": "投資人－陳重銘"
+    },
+    {
       "title": "黃仁勳回來了！00981A、00991A、00406A...台股搶反彈買誰？盤點10檔AI股、7檔主動式ETF...抄底首選它「股息價差雙賺」 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNl84Y21XeXNkOURoUUZnY3dEVExmTFpTZ0UyR0ZFS2cycUhlWHItTmcyTDhjaVpkV25wLXZsbWxFWHNvTDNaUDg3VWhBVmR3YXZWNUxwUU5jTHZ4SzFrSjRQNE9xajZCQlNsZy03TDFfZG5POWI2bDlEems5Szhudg?oc=5",
       "summary": "黃仁勳回來了！00981A、00991A、00406A...台股搶反彈買誰？盤點10檔AI股、7檔主動式ETF...抄底首選它「股息價差雙賺」 今周刊",
@@ -3378,9 +3378,9 @@
       "category": "台股市場"
     },
     {
-      "title": "川普：是我說服了董事會！黃仁勳閃電回鍋輝達，揭白宮介入決策內幕－商周頭條｜商周 - 商周",
+      "title": "川普：是我說服了董事會！黃仁勳閃電回鍋輝達，揭白宮介入決策內幕 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VSzZFYVotVUFYY292eFBIcGE1SnZWT3d5eWpmTHVMMlFwQnVuQVJqUmE2a0RycndaZHZiZVRaeG4tZkRnR3dzeW1NNGVuREJGckVIcWxvZFJ2c0dtZFROc21R?oc=5",
-      "summary": "川普：是我說服了董事會！黃仁勳閃電回鍋輝達，揭白宮介入決策內幕－商周頭條｜商周 商周",
+      "summary": "川普：是我說服了董事會！黃仁勳閃電回鍋輝達，揭白宮介入決策內幕 商周",
       "published_at": "2026-11-24T02:01:27+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -3506,9 +3506,9 @@
       "category": "投資理財"
     },
     {
-      "title": "史上最大IPO也救不了！那斯達克蒸發4兆美元，美股為何全面失控？－中央社｜商周 - 商周",
+      "title": "史上最大IPO也救不了！那斯達克蒸發4兆美元，美股為何全面失控？－中央社 - 商周",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YcHVVNWdXQ29JZTRHakt0ZnMxOEFUdV92ancwSVdQdXpEV0dpSW5tV3VOT0VoS3R6MzZhM0NCWHJLaTEyQWdjMXhQTlRNZVVkNVplLVdjQUdzZjdWcExxY3NGSExtUQ?oc=5",
-      "summary": "史上最大IPO也救不了！那斯達克蒸發4兆美元，美股為何全面失控？－中央社｜商周 商周",
+      "summary": "史上最大IPO也救不了！那斯達克蒸發4兆美元，美股為何全面失控？－中央社 商周",
       "published_at": "2026-11-23T05:08:09+00:00",
       "source": "商業周刊",
       "category": "投資理財"
@@ -3578,14 +3578,6 @@
       "category": "投資理財"
     },
     {
-      "title": "金控法說陸續登場，股市波動加劇將影響業績前景？本週投資人得留意這3件事 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sMGhzTWVla0V5ZmFSc0NxaVRyNGpwb202Um9GdVZYdjRwcFgwSE1XRU1jNHFKa1JhZU9EeXUxX1BkU1JIcGhBXzhKT2RCV3poc0J6b2dISTh5NU1ucV9oY3hfejdLdHV2Y0dmRTNIa2xYc05JUmU5UkhXSQ?oc=5",
-      "summary": "金控法說陸續登場，股市波動加劇將影響業績前景？本週投資人得留意這3件事 財訊",
-      "published_at": "2026-11-22T09:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
       "title": "主動式ETF配息縮水第一槍！00400A首腰斬 15萬人受影響 - ETtoday財經雲",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uanhQbGNOcEZwVXFQa2ZRVXNwbksxbVcwSE1sN3hWemduYjkwR2kxMlBicnF1c2FNSld4ZmJqbUxlMXBrRkM2Wng5Qk9QNXlDTUHSAVBBVV95cUxOTkRFLXNaM1VaVTdtSVhvNUs4YjdfclJVYk4zWlNldVJHcUpjT2Fxa2FkRUNweHhubGwxcVRpVi1YZEFlSW8tQll5UTFKUUlsYQ?oc=5",
       "summary": "主動式ETF配息縮水第一槍！00400A首腰斬 15萬人受影響 ETtoday財經雲",
@@ -3642,14 +3634,6 @@
       "category": "產業科技"
     },
     {
-      "title": "股票市值一日損失323萬！華倫老師授1招「幾年後翻漲5倍」 - TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xVURyOGtKdThWT1ByUl9PNzJEUzFvRy1mcWR0S3ZQWjA5TXFZNGtNb1ZrZE1WaHJhWHlNY2t1M3JyTWU5dDlSVjF1blZFMjA?oc=5",
-      "summary": "股票市值一日損失323萬！華倫老師授1招「幾年後翻漲5倍」 TVBS新聞",
-      "published_at": "2026-11-21T03:13:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "Slush創業盛會 芬蘭總統以台灣晶片製造剖析AI戰略依賴",
       "link": "https://www.cna.com.tw/news/aopl/202611200348.aspx",
       "summary": "（中央社記者巫祈麟赫爾辛基20日專電）全球創業盛會Slush在芬蘭赫爾辛基登場，芬蘭總統史塔布親自發聲，直言在AI時代沒有任何國家能完全自主，核心競爭力在於擁有外界難以替代的技術優勢。他同時以台灣晶片製造的樞紐地位為例，深入剖析全球供應鏈的戰略依賴。",
@@ -3698,28 +3682,12 @@
       "category": "投資人－華倫老師（周文偉）"
     },
     {
-      "title": "愛榭克：本益成長比跌破一倍 美股甜甜價來了！ - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1udl9NcFBNWm8tSTBYTmc3MU5tZmNWTDBnVk5uZXVwaERGZEhfV1NYS0V4S3NIbHNPTzZVb20wZkFwSUdzRVlhUkFHMXY2X0lBbDB3d2VDTV96Q1EtUWY0d1IwRnNlc2J4TWFwcjZ0dkt6ZG1mbV9RT05uZw?oc=5",
-      "summary": "愛榭克：本益成長比跌破一倍 美股甜甜價來了！ 財訊",
-      "published_at": "2026-11-20T10:00:00+00:00",
-      "source": "財訊",
+      "title": "允許「神」存在的時代結束了！AI產業迎遲來的成人禮 - 商周",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKRU1PU3RSejBqMWVWalhVYTQ0NEJfTFlPMV8tTHB1SmVYenpxWUVkUERzWVdseTBjQ2RMdW4yY2ZoWVFxT252S2ZZSmp1MjFNLVNpQ1RMWGxoUDVTZVFUaHdQVlNoZ29qV3RqYjNKRU4?oc=5",
+      "summary": "允許「神」存在的時代結束了！AI產業迎遲來的成人禮 商周",
+      "published_at": "2026-11-20T08:00:45+00:00",
+      "source": "商業周刊",
       "category": "投資理財"
-    },
-    {
-      "title": "月薪3.8萬時就每月硬存1萬投資！他靠定期定額累積財富 40歲存夠退休金 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FUklNX3IxZ1EwbmNUUldDdUhFTnJ2eEhWRDhnNTRCVG1mUFFNMXNBcTNNbm1PbkpNVUhKY2VfdFBUcThDM09JMHFZLXRMM1pWT0RoaHpkUjJlbndWNGJXcnBtQnR0N3FXN04xVHllQnRoeGdsQlgzOUpfNA?oc=5",
-      "summary": "月薪3.8萬時就每月硬存1萬投資！他靠定期定額累積財富 40歲存夠退休金 財訊",
-      "published_at": "2026-11-20T08:47:33+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "〈美股早盤〉Anthropic重挫拖累AI股！那指開盤跌逾1% 道瓊逼近修正區間 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxWlpJd0VLNjFjV0Q1VHVrLXlPaDE2Xy1SQXVIeUMzNXNxTDFrM0pocFk4cm1lT3U0NFZzUnFVaGFhTUd4WXI1endNY2ZMdzQ?oc=5",
-      "summary": "〈美股早盤〉Anthropic重挫拖累AI股！那指開盤跌逾1% 道瓊逼近修正區間 鉅亨網",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "source": "鉅亨網",
-      "category": "台股市場"
     },
     {
       "title": "持股1週慘賠數千萬！陳重銘崩潰「夠買1間房子」 點名股災最怕犯3大錯誤 - 三立新聞",
@@ -3728,14 +3696,6 @@
       "published_at": "2026-11-20T08:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
-    },
-    {
-      "title": "股票慘賠1300萬！投資達人曝「1招很有用」：幾個月後漲回50% - ETtoday新聞雲",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DbFNESDhNZC1IN0NmVG5QcktleTFVRDFDWGY2LS1kQ01JRElUdExwUThReDNtd0xubG42dzJrTnZzMUlTb3YyNlpjOFdicWJKcUFXSVNvUG05NnE1TEHSAUtBVV95cUxOY3hsc2trTG16OWdjaVpaYWZZY3hfZTB0WUM2NkNWb0llX245ZU5uWTJVZVZ2bDNMYWp2Wl9iaUVhWVd4X1ZGVnFRS0U?oc=5",
-      "summary": "股票慘賠1300萬！投資達人曝「1招很有用」：幾個月後漲回50% ETtoday新聞雲",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "台股一周蒸發7000點！「不敗教主」陳重銘也慘賠幾千萬 - TVBS新聞",
@@ -3757,30 +3717,6 @@
       "title": "張捷：崩盤後的龍頭股投資哲學 - 財訊",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sQjRlZ2tjTVJWZy05ZG9NRkFxRnE1WUx6TFhHaHJJdmhSQm05S25icUJCcG1iVU9qVXV5c3N5Tk0taHE3YU9PcG1BektWeXk5QVpkWEhZaGw0M0NCNkZmVzhoU2VSTGJldVdLQWk2Yno3TFI2eEtDeEtDOA?oc=5",
       "summary": "張捷：崩盤後的龍頭股投資哲學 財訊",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "華新麗華60年1》華邦電三支箭瞄準AI！焦佑鈞千億布局新循環 記憶體產業迎來重分工 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ndjdLd2d1ZGJKdFBzUktTWFVuWE93MDRPTmZXRXhGeDdxRGdMZkRmRkoycHdEYVUtSDVQVkR3Mmh5QkhHUDdiRkZGbXpvOFhsNGFVOEE0NnhsTVVhanJYUXZETmxLdVA4SW8zOUdTREkzdldZVW5IYm1LRQ?oc=5",
-      "summary": "華新麗華60年1》華邦電三支箭瞄準AI！焦佑鈞千億布局新循環 記憶體產業迎來重分工 財訊",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "金管會擴大限空令 1028檔股票跌逾3.5%禁平盤以下放空 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yVXdveTZVSGFLYjctUjZrUEROLXBnX1hqbVdsTEtlX1I5a3B5UGlJMFhJNnBBNnRqRFhPNXN6REpVUlNrSHluR0pHYTFoMm1xV2N1UXlzaktXMGw5Ynd1bWxDTjZncWU4Qld2Mzlab1FzQXNQbHU4STFXNA?oc=5",
-      "summary": "金管會擴大限空令 1028檔股票跌逾3.5%禁平盤以下放空 財訊",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "梁展嘉：備戰記憶體股賣壓 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwd1ZIcFFLNFJVS19DTXRBLUh4T2dJc2xyU1NZc29uM0hNcVI5eXNjT3AzSGxfdnU2U0RwcGxMU2E0ZlhOd2kzZnpfSzZQcl9YTk1jZTU3ei1RWmZkUVMwTzNGcVp4V1kzUFVFYlhHcndJWFhpRHVKZzU4TQ?oc=5",
-      "summary": "梁展嘉：備戰記憶體股賣壓 財訊",
       "published_at": "2026-11-19T08:00:00+00:00",
       "source": "財訊",
       "category": "投資理財"
@@ -3810,35 +3746,11 @@
       "category": "投資人－陳重銘"
     },
     {
-      "title": "台積電米玉傑站C位！科林研發砸30億美元擴大在台研發 搶攻AI商機 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wWDdrR1V0SHU2U0w0bGFwUDhFZTU2M3RXUFoySjBpR2J6QzNzc2RZc2pxLUhDTGo1UGZuSmlZU3dJVElMWWRFSVBLOHVqS1hiVU01dEdCeDE4amJ6WGNFMVNIUHVFTm1RM2c1b3FLMkJONHZHc0drTzdnVQ?oc=5",
-      "summary": "台積電米玉傑站C位！科林研發砸30億美元擴大在台研發 搶攻AI商機 財訊",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
       "title": "00406A配息0.138元，股價跌到7元更划算？波動比0050大，上市5個月含息仍賠錢...老手揭「6年回本」最大陷阱 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmtMX1k1bmZubjNFTng3VlpiNXAzeGVCQUVpLUdEa25UdDVZZVJhcTlUUk0wYjJ3dVFWeGxsbW5FVVBiVmFpQl9VM3R0RzRDenhhSloxOUJJR3c4ZFFDb0ZQT0NaVVo3M0xpNkJ0S0o3Q2pBRWd2RHFoOEdUWFVaUA?oc=5",
       "summary": "00406A配息0.138元，股價跌到7元更划算？波動比0050大，上市5個月含息仍賠錢...老手揭「6年回本」最大陷阱 今周刊",
       "published_at": "2026-11-16T08:00:00+00:00",
       "source": "今周刊",
-      "category": "投資理財"
-    },
-    {
-      "title": "政府應建立「非紅」供應鏈白名單 加速台灣成為「全球民主無人機供應基地」 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IRXB2WE9yZGtrY21WWHdCN1gweTdvRXVVbU4zMFVob0oxSkN5YnViWW9WUjVpV0FmY1NGaDVDTFJZM2xSOVM4NDExMmZzaHJCM0x6ZWNiVGNaTUhrakVSeEtqZzMtX1lqWE1IeGt1bXE4MVA4ZHBOSzdrTQ?oc=5",
-      "summary": "政府應建立「非紅」供應鏈白名單 加速台灣成為「全球民主無人機供應基地」 財訊",
-      "published_at": "2026-11-14T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
-    },
-    {
-      "title": "台灣金聯公辦都更首案！「文山靜」投資7.5億、最快2033年完工 - 都更全都通",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95VldjaXZaSzg2S1lWd1BRVEpFM05hSF9mT2FFTHgwSnFvSUhPOGw5aEdDSWl3NGVYckdCLUZ2U3JHbm83Ym02UUM2Z1doQXNDdjVTRlV3UUR0dkRUR1gzSQ?oc=5",
-      "summary": "台灣金聯公辦都更首案！「文山靜」投資7.5億、最快2033年完工 都更全都通",
-      "published_at": "2026-11-13T08:00:00+00:00",
-      "source": "財訊",
       "category": "投資理財"
     },
     {
@@ -3863,14 +3775,6 @@
       "summary": "世紀級AI上市案登場！看懂Anthropic如何牽動AI信心盤 - 商業周刊第2035期 - 商周線上讀 商業週刊",
       "published_at": "2026-11-12T08:00:00+00:00",
       "source": "商業周刊",
-      "category": "投資理財"
-    },
-    {
-      "title": "00631L規模衝破3185億！今年吸金2220億 投資人增至39.1萬人 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GMWROVmZvNW5NWldYa1R1OEtoTmNJZGtRUTg2U19xMFpxbjFFN21Hd0F4ZlZJRUlqUG5lV0Q1NWxkZmlOYmtTMTdUdTZnRmpBeGxMemQtVmUyZExXb0tSM0g4MHN5QTZXb0hpRUh1LWNrVXo4aGVWb1NJYw?oc=5",
-      "summary": "00631L規模衝破3185億！今年吸金2220億 投資人增至39.1萬人 財訊",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "source": "財訊",
       "category": "投資理財"
     },
     {
@@ -3920,14 +3824,6 @@
       "published_at": "2026-11-11T08:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
-    },
-    {
-      "title": "淺談馬來西亞清真產業發展策略 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVczBrUzdEMHZoaWxCS2Y2YkpuYlZySFZqdUdaU3YwOW82WERNRVcydFZ3d3E3eVFGa0pjS0UxQjRWWmU4X0lEVVRwdHN0SGhxNVhsSFphdzJEUTJqUWl3amt1Yy1LS0ZwMU1JTXFEakREQXB5cFBpRkVEMA?oc=5",
-      "summary": "淺談馬來西亞清真產業發展策略 財訊",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "source": "財訊",
-      "category": "投資理財"
     },
     {
       "title": "不敗教主-陳重銘. . #股利價差雙賺全攻略 正式開放預購啦～ 60 堂投資課，濃縮 40 年精華> https://shifuclass.com/zi8Fp 現在報名，輸入折扣碼【bubuy】再折$300！ 我發現，80% 的人投資股票，總是小賺大賠。漲一點就急著賣掉獲利，一跌卻捨不得停損，最後越套越深 - Facebook",
@@ -4026,17 +3922,17 @@
       "category": "投資人－陳重銘"
     },
     {
-      "title": "股災就是跳樓大拍賣！不敗教主靠2檔打造搖錢樹、加碼「這檔ETF」 揭2類人最佳進場術- 理財 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZXE4RHRKR0JWX3Y3TmlaZGNPVDhBVTFuckZsT1doQ3NKLUNmWWFnUHZ2c2E3blF6cWdMalg0WUNWX0xucjlPY1haa0RGVDY2b09OUmJGSUt5QW9HQjhV?oc=5",
-      "summary": "股災就是跳樓大拍賣！不敗教主靠2檔打造搖錢樹、加碼「這檔ETF」 揭2類人最佳進場術- 理財 工商時報",
+      "title": "00830溢價3％別急追！陳重銘喊台積電「送分題」 加碼100張00685L | 存股族愛ETF | 股市 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5YklUV21sOVdQYzdsNlpWajJ2M194RmhMZVk4Q2FUNndHVU9tcENZcjdqcUFFclhOaEcyaHpHTTJqWkdnRFhYa1pYeXVfdG42U3Y0?oc=5",
+      "summary": "00830溢價3％別急追！陳重銘喊台積電「送分題」 加碼100張00685L | 存股族愛ETF | 股市 UDN",
       "published_at": "2026-10-20T07:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
     },
     {
-      "title": "00830溢價3％別急追！陳重銘喊台積電「送分題」 加碼100張00685L | 存股族愛ETF | 股市 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5YklUV21sOVdQYzdsNlpWajJ2M194RmhMZVk4Q2FUNndHVU9tcENZcjdqcUFFclhOaEcyaHpHTTJqWkdnRFhYa1pYeXVfdG42U3Y0?oc=5",
-      "summary": "00830溢價3％別急追！陳重銘喊台積電「送分題」 加碼100張00685L | 存股族愛ETF | 股市 UDN",
+      "title": "股災就是跳樓大拍賣！不敗教主靠2檔打造搖錢樹、加碼「這檔ETF」 揭2類人最佳進場術- 理財 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZXE4RHRKR0JWX3Y3TmlaZGNPVDhBVTFuckZsT1doQ3NKLUNmWWFnUHZ2c2E3blF6cWdMalg0WUNWX0xucjlPY1haa0RGVDY2b09OUmJGSUt5QW9HQjhV?oc=5",
+      "summary": "股災就是跳樓大拍賣！不敗教主靠2檔打造搖錢樹、加碼「這檔ETF」 揭2類人最佳進場術- 理財 工商時報",
       "published_at": "2026-10-20T07:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
@@ -4069,14 +3965,6 @@
       "title": "不敗教主-陳重銘 on Reels - Facebook",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ3Bfdm13ai0xY0lzTS1CdmRkd2h2YjlwRm5WcFRNZGxfSGd0LS1ULUlqN2ZlNTVLYnNCdUVDNnVQdk01Y0pFaVRvRmxNX0tSREFxaVB4WFoySS1RdzNaZnV0d3dGb2l1VktucFhjVmpQTDNxNC1ZTjFBaUdUVlR6VFF5bUE2SlZKTEdpRG9MOGJWV0I3azVmZlBTdk9mQURUeDE4U3o5RFNLak5YaU45eHNtTThjNzdtNFlxV2FXdll5Ty1sMHBHN2xEX1JnN05ETEYwSDJKTjVURzF4VWNYVm1lOVhFbHVOVE9KMmpmYnowMmc1OWRqNldPU3JCSVNSejUxRVlmSDBmVEE1OWg4M1ktOHdnV0NsQnZOWA?oc=5",
       "summary": "不敗教主-陳重銘 on Reels Facebook",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "source": "Google 新聞－陳重銘",
-      "category": "投資人－陳重銘"
-    },
-    {
-      "title": "不敗教主-陳重銘. . 趙建銘終於還錢了，還加碼1000萬，陳幸妤表示現金部分已經入帳！ 陳老師也幫三個小孩存一億多的股票，我可以隨意把錢拿回來嗎？ 你一定要注意這件事，#不然會被連補帶罰！ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMisAdBVV95cUxPMnhPQ1U3R281Uk9YSXMyZVV5a2V4bFBfMFFadnMtb1AydXkwbUl1WUttM1p5OHUwNnplZ0FBa08tRC1abHhSekM5SFdad0FyZDQ0M1pmNFg4WDcxZ3lWQkhIVHNWaU9KRTE4ZEVVcXFlRzR3RGdZMmlWdEQtR2RVMERiSU95MW1lejBVbm9ETkVyUjBieHZINUhobDhZQXo4NUNOSVktb1h3TVg1OXNqTEFlay1nVFdPN0xmRlN1ZW5kbHFWTW9VUlNJZ1Q4TUFXRnBqWXFhR3BhOVpWSzg5MHdqdTBoMFM1dDRZckZ4YTdIWXdxYnlvRlQxaUw2b1AtU21QRFRNVmF0MEtUVUhNZkZVUVozRFVRYUxESDJSTW9SUGZwVGo5UHhFelY2czdBX1Q5bXpSdWxEcGNoUlVwTzd0VzBQR0xRVjV2UzBCZzNycEc0eUpIYTJTOE55X05VYmVVaXZXNERqWlBCaDNyaVFMSk8yVEFQWUxfMmctX1RxU1JlSUE4eW1TZ3ZnQVkzRVctMHBLejRQdXdheFpPVlhrZUdRUzJHMWxkQkM1Y0wzN2FsellRbjZpWlFJNDh4djlNV0xZek5yUDN2LVkzZ2NTdnVsXzlGN2RrMnl4QnBJM09LeVRCTU5yRnJvWjJHTDVsZVVoNlhXNjV5RmNQZ3lGMnZ5OWxwZnMzamx0UzIwR0VDOHBsUFB4MWNod2ZVWUVETUhRWXR6Zm80QWJjQ2pHcEx1bEIzdHdKdl9jdV9vSTdCRjNmd3B0VXQxNXpFb1U2VkIwOFNwU21fUjFheXZjUlA3WjBuNngxTl85S0xfUS1YQTZBRU1yM0xLbGQ1TnhrTEg2U3p6U2l3Y1hKdDA5dlY2S1NRa0pEcnUzUXNIM3lXaWZaakpBdUVaZzVFQ2dDbUZXRFlKdVBPaDFzOVFad3VKQk5mTXNwbmhrUm1FcGNKOEI2TmU3V1JOMUdDejExejZRSmVjcDRiZVY0ZE9FNjFTeUlJU2diUG9kQ2ItZUpJeXQ4ellONDk0cTV4U1NYRGs5RVdOTEdSZ1gwdmdjUl9aaTZaeXF6MzNaRUZSYXZLUVQ5QldqRzJ2ZFB6YndIQWxkcjJwTXk4NWFrcHJ4djFheklHLU96YW9pbVhlR2poNWRpTFVIVXpPaFlUZUlsSlVaOXRSYjRtYnRDM1NtTVZnTC1lRXcyeTZwbEdlUHBFNDJ2ZjZVVTd5ZDJMXzFZb3ZXNElMRHNlSzdqTg?oc=5",
-      "summary": "不敗教主-陳重銘. . 趙建銘終於還錢了，還加碼1000萬，陳幸妤表示現金部分已經入帳！ 陳老師也幫三個小孩存一億多的股票，我可以隨意把錢拿回來嗎？ 你一定要注意這件事，#不然會被連補帶罰！ Facebook",
       "published_at": "2026-10-07T07:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
@@ -4136,6 +4024,14 @@
       "published_at": "2026-09-23T07:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
+    },
+    {
+      "title": "堅持投資自己了解的公司 股神巴菲特不跟風照樣能從AI熱潮中受益 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iSUhCT253cEUxWm5HV25JVWNHNmNKeTZVLTBRUTZSVTBpN1FzUExHYllERTBWV1JPSkdjMGc3V0QteU5MZjd6QkFyR1FYdmpkMTR5N1JJc2xRLXFWQTBiVzlRM1Y3VEx0QmRvWWlHdGtEWk01dWpOeUhJRQ?oc=5",
+      "summary": "堅持投資自己了解的公司 股神巴菲特不跟風照樣能從AI熱潮中受益 財訊",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "0050被超車了！「這檔」今年狂飆106%最強 陳重銘揭台積電魔咒：大象很難往上跳 - Yahoo股市",
@@ -4258,6 +4154,14 @@
       "category": "投資人－陳重銘"
     },
     {
+      "title": "除了馬斯克，誰擁有最多SpaceX股票？這家公司手握5.5億股領先 哈佛大學也有份，還買進台積電！ - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tVXkxNHdyN0ZuSXgwLWs2RE5Ia1B6MmNtdV96U1Y0MGM3aE9pRUFRQ1pDYml2YW52NXdPQ194MVhXQ19iWGV5aHlsSWNKd2t1amExTGp0QUFObURPS2dXa1I3Z1JOQUdlZWZkZ2tVakRVaDIwU1VNbDZrNA?oc=5",
+      "summary": "除了馬斯克，誰擁有最多SpaceX股票？這家公司手握5.5億股領先 哈佛大學也有份，還買進台積電！ 財訊",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "100張爽配4張！ 陳重銘曬「這檔」印鈔神器：賺千萬都沒感覺 - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPeWFsNzN1NW9qTnh1a3owN0FxZjk5a0ExUFRoM0dLSlZZX3RIZXI0VGZINFR1eXRFR1pQTUJKUGdhcm1laklJaGFzamJxOFpGSk5EeDdPZzhVNGx1cW1vMGxxZHlXV2Ixbm9zb0ZaNjAtN3RZZW1TZUJDRDhBX0plNHlMRlV3T0o2a1pPZkc0R1AxemJHdndEZUZTalhLcm1nNXFFcEFlN1NkRm9wUEswa0RfX1pHSGVPMEcxZENWcFdvdVl0VkgtSUtwZWRMRFo0aEtEdG1xZGFqX2FubE1Ock5RVGdYYjVsOXVra0FmcWxjcXZnb2pjSDVTMmdXbUhEbGdMWjFFbk83YUdaOWdvQU5BdDg2S3p2WkdnWm9BNzFwejE2bzZWck1YWW9YdWl4RlNNSUROQ1oxUkthUUN4TzBEN1h5VHZwVVpjVmdObzl6Uy12SXptT09STWhXSHQwLVE?oc=5",
       "summary": "100張爽配4張！ 陳重銘曬「這檔」印鈔神器：賺千萬都沒感覺 Yahoo股市",
@@ -4282,12 +4186,12 @@
       "category": "投資人－陳重銘"
     },
     {
-      "title": "寶雅(5904)一拆十首日飆漲停！一張79萬變7.9萬可以買？今年配息25.5元、他存股6年領悟：股票買一次，股息領終身 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3A4cHM5SElrUjMwRnN5ZUlYeGxfalRXWUFNUURFTmhJUlJveUFpbDFudk5xTlFGNzIycms1bUV5djdKcTNNYmlKQWNFT0xTdDYwZHJOZGg2X2FFV1YzZ0FyYV9EWFBkZXBBanJTbFo4SGlZWFhBOGV1N2hVNXlYZw?oc=5",
-      "summary": "寶雅(5904)一拆十首日飆漲停！一張79萬變7.9萬可以買？今年配息25.5元、他存股6年領悟：股票買一次，股息領終身 今周刊",
+      "title": "1000萬退休金投0050還是0056？理財作家實驗「資產差距466萬」最新結果曝 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPQUtNcGhQRjR1dHI1OHJURHJud1hoaGstT0Z1WUwyTlNGMzFkMjh3dFdnSnhJSUVjR0E0MlA0LVZ3dENBSHp6UmJDQzRLTUZqd3ZYV1Z1d2NPeTQwNGNCblF4bWd4dl9IanRCaHprOUkxRlYyenZMUTdwcjNQdko3TU1JOW5kZGhMZXAwTHhrNGg1U3dubURXd3I3OEtNaEE2YTM3MlFlUFNwaVhLSlIwQzlTMmhscVFlWjVYS1c4YmxRcFdEWEFSb1FmTUQwVTBwcmdUc3RRbzVndUhKdmNyYnNacVp3U2JtdUJjWWpINWpqdnNrd1hjWkNRR1VkMlhxRlRuMTY0QVFrbmNyWXZnS0tVWUZKdGR3U3JKWEpuRVQxbDY0YTFpUkdadEsyT05IWTRaNzZHSm56a1Q5NXJXd3RUdWRvZmtJWWxGSjB5THdVa2wxTGZkS0VQTXRBZndRTE5MY2M0WUpGdWdTbXIyV01vTVMtWlNHNWFaeEZDMEdCak9uNEtj?oc=5",
+      "summary": "1000萬退休金投0050還是0056？理財作家實驗「資產差距466萬」最新結果曝 Yahoo股市",
       "published_at": "2026-08-11T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "source": "Google 新聞－施昇輝",
+      "category": "投資人－施昇輝"
     },
     {
       "title": "6月後台股不再一帆風順！ 陳重銘大買「這檔」：已經佈局1000張 - Yahoo股市",
@@ -4336,22 +4240,6 @@
       "published_at": "2026-07-31T07:00:00+00:00",
       "source": "Google 新聞－陳重銘",
       "category": "投資人－陳重銘"
-    },
-    {
-      "title": "台股大跌出手了！財經作家砸107萬只買「2檔ETF」：見獵心喜 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wajFQaVh3Tjd5bVFWV2tJSTdFS2dBTGtoSFdGQzZ5MzVRNXp2NTJPRm91a0pVTWsxei0wak5Ka004YzVNR0trN2JwUi1Ma1hOX2fSAVBBVV95cUxOR2Z0NTJpbjk1bHlITjU2dkxVUHN5SFdIWURCQXZHLWI5MGtDNS16ZmZwUUZhQkFXNHFuTHA2M2ZtT2l0WkM4U0hpbk5YOUdVZA?oc=5",
-      "summary": "台股大跌出手了！財經作家砸107萬只買「2檔ETF」：見獵心喜 ETtoday財經雲",
-      "published_at": "2026-07-29T07:00:00+00:00",
-      "source": "Google 新聞－施昇輝",
-      "category": "投資人－施昇輝"
-    },
-    {
-      "title": "0050跌破百元要搶嗎？郭哲榮喊大盤跌破4萬就砸「幾千萬」買...施昇輝曝10字心法喊「2類ETF別碰」 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWo0NkFEa29sekMtSXZCM2JBVnRvNXF0RE5IeFByU1VQbWdfWkF3WFVIdnRjVU9uRW1NQkowbUhfaDVfZVctd0FNVjBHTDd2MVRUZF9jbVRGRnJTTUlBNi1LUFNwbmhfX3B2Z3FWeExnR09lUkNwbklkeE9FcUQtUQ?oc=5",
-      "summary": "0050跌破百元要搶嗎？郭哲榮喊大盤跌破4萬就砸「幾千萬」買...施昇輝曝10字心法喊「2類ETF別碰」 今周刊",
-      "published_at": "2026-07-29T07:00:00+00:00",
-      "source": "Google 新聞－施昇輝",
-      "category": "投資人－施昇輝"
     },
     {
       "title": "碰到大跌就買進！陳重銘曝「十年難得一遇」潛力股在台灣 首選台積電、0052 - 工商時報",
@@ -4410,12 +4298,20 @@
       "category": "投資人－股魚"
     },
     {
-      "title": "黃仁勳喊AI是史上最大基建！華倫老師談「穩中求勝」佈局00407A的理由 | 觀傳媒 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sN3NsWGUxdmlNMTFCbHJGT010Q3JyOWcyQkk1TnYzNVc0WU5VanlDUFhlOGR5ZFcwUHdnZXZodVRBVHJWRnhwRW01Qzh6ckdmZzZoeFNR?oc=5",
-      "summary": "黃仁勳喊AI是史上最大基建！華倫老師談「穩中求勝」佈局00407A的理由 | 觀傳媒 LINE TODAY",
-      "published_at": "2026-06-22T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "title": "緯穎股東會2》首度配發股票股利！洪麗寗：向「股王」請教，吸引更多投資人參與 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZNks3V1BuMlgyNkc3LThUM2ZQR29JX2pVd1RaWUt0TDVOTFM1WVpiZXZSV2JPTXdJamNYSWpKR1FqeVcwbW40M3BTUEROR081WmFIOE03Ni1VamluazUxcXJYQWZTbVNMaTQ1clNrVk1hRFltUmhNYXZaUQ?oc=5",
+      "summary": "緯穎股東會2》首度配發股票股利！洪麗寗：向「股王」請教，吸引更多投資人參與 財訊",
+      "published_at": "2026-05-25T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "李鎮宇：台灣半導體產業是「反荷蘭病」 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3ZjJaS1dSUnMzQy1YYTVmampXeU1GRzlPRWtsMlJmVEJscFZzN2MtZ09FbHZJV25qZGVxdFpCVk1UNWdZNC1xekxIVUxUaEFvMi00a1FPQ0RlbVRTeWcyXzhkOVZualNlaTBydkVlMEE0NDhDUTlSdDNkOA?oc=5",
+      "summary": "李鎮宇：台灣半導體產業是「反荷蘭病」 財訊",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "台股暴漲「沒買這個」就輸了？ 股魚揭背後真相：要理性 - Yahoo股市",
@@ -4424,6 +4320,14 @@
       "published_at": "2026-05-14T07:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
+    },
+    {
+      "title": "股市還會繼續漲？何時該賣？價值投資大師霍華‧馬克斯分享這3個重要觀念 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nY1FzQW4yNFF0YWF4RmlqZ2l2LUhsNjY4T3RYa0h4WE9wSThYR3NyZElGSnZlOEtsZmJvOVlkaGEzS3JWcGd1YTNlNG96MTZndmxWbm5iVmdFME13dTd6MnFuNUdKMzhZcmRZVU9sSjJhLTlIMUNoUEczNA?oc=5",
+      "summary": "股市還會繼續漲？何時該賣？價值投資大師霍華‧馬克斯分享這3個重要觀念 財訊",
+      "published_at": "2026-04-28T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "台積電衝天價！投資達人點名「1檔ETF」早在場內：還左擁右抱 - ETtoday財經雲",
@@ -4474,6 +4378,14 @@
       "category": "投資人－施昇輝"
     },
     {
+      "title": "長抱好股不一定最賺？投資老手揭關鍵操作：獲利差10倍 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uT3FKUk5Hd3JvZ0lVMS1nMzRXM3VOUm9XV1lCb1hQLTlSSmRnTXZTakwzVTg5VzcwYmFQSVdXcDA1X0VGS0VVeHZjUDkwaFlKajNxdkFYd3BmTVV1RmdVeVpLNndGalBnUl9QNF9HbXNBRFoxYS1adVZ6VQ?oc=5",
+      "summary": "長抱好股不一定最賺？投資老手揭關鍵操作：獲利差10倍 財訊",
+      "published_at": "2026-03-10T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "0050破76元就開搶？外資6天賣39萬張、KD 20以下才能買？施昇輝：想安心只選「這種買法」 - 今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTThMMG9MN0VqQW9JZmlPc3pBeFBHa1ZXZ0lSWDh6aDBPMGlKRS1yaUpnb0o5UEEyQi1QR00wZW9PUzNod1BoNWNkMkhmTHhKaUx0RzVsZEhhU2l6US1uRXJybUJvdWQxSlF1Vzg0SHZIcTN1Y3lVT2V0YUtNLWpVVw?oc=5",
       "summary": "0050破76元就開搶？外資6天賣39萬張、KD 20以下才能買？施昇輝：想安心只選「這種買法」 今周刊",
@@ -4490,12 +4402,44 @@
       "category": "投資人－股魚"
     },
     {
+      "title": "俄烏停戰、中國動向將成產業兩大轉捩點 長春林書鴻：今年是石化業轉折關鍵年 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6elB6UUhiWlVWU0V4Z3hFZFh5Y3pya2x5RUx0Wkp1ZlNIdWdIaE12c2ZMbEVxNmc3VEtlaWEwOHhqd0IyQnE0ZUpZVldJN2t1dlFFcVh1NG5Oam5Wa3RVT2k3MVdBc1dMb2tDakdDckdfUVpwM040SW9Oaw?oc=5",
+      "summary": "俄烏停戰、中國動向將成產業兩大轉捩點 長春林書鴻：今年是石化業轉折關鍵年 財訊",
+      "published_at": "2026-02-25T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "買就對了！投資達人曝「TMD投資法」攬牢牢 點名看好「這檔」與高股息ETF - Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSGpXQ3lFZmVUeERZc1Bkd24yNHpxOTk1Tmw4YXZkTElTdnZ1RmpOdmgzVzY5QUVIak05VzhjUlY0WmJ2WmNlMGZHRi0wRERfRGhidjR3T2hfeFBBRHI5VW9BQUxOYVFPVGVKYU5mQkp4b05zRFFfbHNJUTNTdHp3bUxLdW1GXzNER1lWSm1HMVJtR3hvUmtTa2lzZm91RGZZWDNhczllRzNDTEpNRWVTMWZqZlB2NEI4NlJaRVV0VzFBMDdVODhPN2xuX1dwdnkzdldOVjZQTVVrbWp0MTdUcEJHbzhRYTZYcTFhTjZ2bHhCT2h4YVdBZ01Ea1FqRkNnUGlrYUtON3J1R2FBZDBadVpScmV5TmFxaEItZjRRMzlNYzFwZnFZRWloQ0lPSkRhbDQ0WkUxa0xZTElQZE5kM28ydVRyQ0F6?oc=5",
       "summary": "買就對了！投資達人曝「TMD投資法」攬牢牢 點名看好「這檔」與高股息ETF Yahoo股市",
       "published_at": "2026-02-20T08:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
+    },
+    {
+      "title": "股票何時該賣？專家：遵守1個簡單原則，比設定停利更重要 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXRHJCTF9FS0FvYmI2ekpBQlRvTE11WGlRallvNXc2VmZZbHl1aGNKTklVOUEzUlFaN0hnSzR2eTIwRFdXdzNhbktvaDl2RE5lcVUtelJqbElWbEtiM3RkSll3U1dVRzIzVVlwYjlUbzdnWS1mcGhiSTd4UQ?oc=5",
+      "summary": "股票何時該賣？專家：遵守1個簡單原則，比設定停利更重要 財訊",
+      "published_at": "2026-02-13T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "別再守著成本價不放！投資心法大翻轉：向上加碼贏家、別等谷底撿便宜 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvVS1iSVp0OFpLazlWN01lN0FBYzRRSXNwdGFpUWNVLWw2dFFJaHA5dzVraXJTRlBrMERkR19MSUNIVERCVWRlcm0zb05ocjNPSjA0ZEFZYVBnajhUSEVFWWdvbTZ3bjhTNUpUaldxd0FYWXZJVExvVEdSNA?oc=5",
+      "summary": "別再守著成本價不放！投資心法大翻轉：向上加碼贏家、別等谷底撿便宜 財訊",
+      "published_at": "2026-02-13T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "梁展嘉：「一線投資法」獲利了結 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MZmNDY01GZkJNazlqRHlmdDhxSkVfSXNCZFhuLUdPMkEzTEM3WS02VE1jbXZJa2pvVmtVR0pYMG1rbmhzTDBTWTJTUWhxaXhIQzVCeXNJcm0tR0JHc3doUWVWV1dBb3d3WXlfZ3E4TW9ibmZYSF9meHREdw?oc=5",
+      "summary": "梁展嘉：「一線投資法」獲利了結 財訊",
+      "published_at": "2026-02-11T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "別等崩盤才ALL IN！股魚曝2026最新ETF攻略：0050跌●％就加碼大賺96%！何時該賣？這招移動停利再多賺10 - 今周刊",
@@ -4554,22 +4498,6 @@
       "category": "投資人－施昇輝"
     },
     {
-      "title": "零股術滾出7千萬！他靠「買黑不買紅」存股21年 年領300萬 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjeU5FMUJQR1dHNHUzZVRJR2NOX1ZBVWVoUHFYTFN5LWNBY2RPbENwWWp6Z0tFZFRrSjc2UERIZVZJQ19JZklDckw0Um1BQVQ5YWfSAVBBVV95cUxNUzB4N3hkUERzVXZja2VUSXI2anRVZXMxSlQ1UWZIR0NaZ3RBWlBSM1RtTTc5ak9GRS0wV3JKYXd4eDBsN2c0Y2hJeGFTTC1jUw?oc=5",
-      "summary": "零股術滾出7千萬！他靠「買黑不買紅」存股21年 年領300萬 ETtoday財經雲",
-      "published_at": "2025-09-07T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "存股達人3／年領300萬股息達人1招估價 7檔私房股買點全公開 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FQVVVSXp5M2JUZnJLeUViZVdoUVJzSUhTWVZFeDFOX182bUVZM2hLdTdDd2Y5ckNWNG11SGdOcEJ5NWNSSWlTb1NqNzh6XzNBOXNNeEN5X2FBdVhlN2c?oc=5",
-      "summary": "存股達人3／年領300萬股息達人1招估價 7檔私房股買點全公開 鏡週刊Mirror Media",
-      "published_at": "2025-09-04T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "景氣燈號連3綠，股市卻熱呼呼？股魚揭「股市紅利最大的那一段」 - Smart自學網",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9INzdGZUhDd3RxVXZ2UlMzZF9wQXQxVWhBNTdMS0E1MFV1X2JibGRBaExfLXRXQXhPWnMyVWdpUGJfQzYzRWJYUTVaMEp4TWFFRXBQUm5Wek1uS2RBUXlqSkwxaWZyQ0JqZGVqRFBYT3BtT2pic2pxRGwydXQ?oc=5",
       "summary": "景氣燈號連3綠，股市卻熱呼呼？股魚揭「股市紅利最大的那一段」 Smart自學網",
@@ -4578,12 +4506,12 @@
       "category": "投資人－股魚"
     },
     {
-      "title": "達人理財／21年零股術滾出7500萬 存股達人轉攻科技股再賺千萬 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ROXdRTUNhMGNMc1VNNWtvNFdMWDZPb0xuVXhYV2xZR1dnUzc2bkpQa2JXOGEwUnZBSVZjMEpTZ2JlVEJJalUzbVllRU1ZdXBMMzYzSlVUQ0ZRaERrVUE?oc=5",
-      "summary": "達人理財／21年零股術滾出7500萬 存股達人轉攻科技股再賺千萬 鏡週刊Mirror Media",
-      "published_at": "2025-09-01T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "title": "50歲存款才200萬怎麼退休？股魚曝「年賺8％的中年致富公式」：利用勞保一次領這樣做，65歲滾出1600萬 - 今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2ZLSTlWYjFiWTZLMEFNeklTRUxTdmxpc3BKNktvOGc1ZDcxSHlCbjgyMTBGZUozSkZkdWw5WERQa2JlcnNXenhuR1dzZS1zbFdNT2hyZXRkNW1xYnZxdk0tSEJRTFU0NnNzRGp5dzNmVXRZY2xjQ3c2enA2UndXeg?oc=5",
+      "summary": "50歲存款才200萬怎麼退休？股魚曝「年賺8％的中年致富公式」：利用勞保一次領這樣做，65歲滾出1600萬 今周刊",
+      "published_at": "2025-08-27T07:00:00+00:00",
+      "source": "Google 新聞－股魚",
+      "category": "投資人－股魚"
     },
     {
       "title": "景氣再亮綠燈，0050能買了？股魚「景氣燈號投資」20年不敗秘訣、獲利73%：等待「這訊號」勝率最高 - 今周刊",
@@ -4613,9 +4541,17 @@
       "title": "一路買下去吧！樂活大叔施昇輝解析風險幾乎零的4檔ETF，買它殖利率幾乎10% - Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPYk1mdUdmS0RYc203Y29lejRyTWtZVEZ1V09WdEMxN2JRUEowZDZTemJXYTVZRDdMeE1NUXh1UUg1WUlEc3NwY2Q1cm5vaUNENng4dXdEUE5wWmdHYlpCRmFPbldHTkVmc1FYWWpRcEN0bnNJU01faDJnWnVCSTZPeGRwaFJ6eHpGSW5QNDFxLURoU041UTNEMVA5c08zUXZVcGFOenlWUU1zX3pmOUlnWTM4MDg1UFBoVENoVlpUY0FuS2RqWDRLZlBaay1yTVFtU1JScnpRSHBMX1NQRFNOd0dOSzJZbXZXOEl6ejVQQzlTVkhXNHlOQWJFM3RBUjc1TnlQb1BKZjh5dXhVT2lSeWtNaUhUV1VaYlRjNFVoNXNyelpHVU1BVUsyU2tERXNXTGI2TUU4WmtNRVU2ZGFKelRRRFNUMzYzVGlVU1FWYU4tOFJ1Y2hSb040NmtWVUw1djUyTXl3UU1ZWU5UZDhOUmtqQ0NNMXU0RzJhMUhSSFp0Q01wRHZJbVNQYnd6b0daaDdXc05GN0VlLTE2VzFrQkdpYVg1Z005Z25EMmtB?oc=5",
       "summary": "一路買下去吧！樂活大叔施昇輝解析風險幾乎零的4檔ETF，買它殖利率幾乎10% Yahoo新聞",
-      "published_at": "2025-06-16T07:00:00+00:00",
+      "published_at": "2025-06-15T07:00:00+00:00",
       "source": "Google 新聞－施昇輝",
       "category": "投資人－施昇輝"
+    },
+    {
+      "title": "「為什麼我買的股票不會漲？」5大錯誤心態讓你賠錢賠到心碎 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xVXpJODVCTDMtV0RtbWxKaUF2MjhXRkVzZjZybHJ1cHphTE10MWxaWUdhQkdiOEVJaG5KSWJlbTFWbjVXYk1sNG41b0tVa0phb0JoQkhUOEQtaDV3eXUwbXVmbERfcmRyd3RhV2V4MnBqT2s0MWprcUlnTQ?oc=5",
+      "summary": "「為什麼我買的股票不會漲？」5大錯誤心態讓你賠錢賠到心碎 財訊",
+      "published_at": "2025-05-29T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "存股每年爽領280萬！這招把50萬稅金變1萬！ - TVBS新聞",
@@ -4626,12 +4562,20 @@
       "category": "投資人－華倫老師（周文偉）"
     },
     {
-      "title": "他歷經多次股災「薪水買爆民生消費股」年領300萬股息！比起台積電、ETF，看好這5檔「加速財富重新分配」 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1lXTGlNU1l4Ql9QMlN4dHpZeEw1OUo1VGRJdHBsUWVsbTlYUDJtNHdDYzNISmJOSDRRNFJ5bm85YUJrTGc4NlhKMFc1S29DaGVmSjFZUnlqR3JuejRFcnNiYUlSWkZOYTBjUWZ3YXdQOE96STFGVVV3WTJqOVVpeA?oc=5",
-      "summary": "他歷經多次股災「薪水買爆民生消費股」年領300萬股息！比起台積電、ETF，看好這5檔「加速財富重新分配」 今周刊",
-      "published_at": "2025-04-07T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "title": "不用抄底逃頂！跨越牛市、熊市都能賺的股票投資法 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NbEdKbDhpSDUxYllMRVlFRTlDWHRUWWFLU3ZlQWtZVXg1VjhUOTl4Q1dYQTR5d0FyX3FhcG9kUl84VHZPLVpSTnZvdzhNd0FkdnhEZXpCUlRpODlHWXpMR3QtR3YtM3YwYUVhVHJHUTE5VjJzQ3RsTDJkMA?oc=5",
+      "summary": "不用抄底逃頂！跨越牛市、熊市都能賺的股票投資法 財訊",
+      "published_at": "2025-04-11T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "0050「1拆5」！股票分割迷思解析，股民必懂的表象與真相 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBET1VUV2JBNzFaS25RTzlhR09RRzZzQjRTdm16WFEwZFE1aElMSXdESFhZYW5hTTltY29pcGoyYWZ1SGVIWVludlNhWWFYMk42eDNjTUxpT0UtRTdZM1BLUEtiLWhObE1kc0NYbjcxM3V3UnUzcFVFZUc2OA?oc=5",
+      "summary": "0050「1拆5」！股票分割迷思解析，股民必懂的表象與真相 財訊",
+      "published_at": "2025-02-27T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "繼承哪些股票可留作紀念、傳承子女？施昇輝教你算回本年數，避開「遺產稅都賺不回來」的地雷股 - 50+全國最大熟齡媒體",
@@ -4650,18 +4594,18 @@
       "category": "投資人－施昇輝"
     },
     {
-      "title": "中年存股不嫌晚！用這招月領12萬提早退休！ - TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5va0cwZEpkWXRENmdPX2hmSld1cnZIcmtDbndzUjVhV0Nla3dvS0dpYzNwZ2c1eHJrWkFrNWhxR0xYTFBRN1hZRDNMNlgybDA?oc=5",
-      "summary": "中年存股不嫌晚！用這招月領12萬提早退休！ TVBS新聞",
-      "published_at": "2025-01-02T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "跟著政策走輕鬆賺？日股ETF多頭拼圖 股魚：「有這檔」才夠 - 東森新聞",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PV28xWDJHOG1OSzlJMGpLUlJ6OTN6U2phY0VjVzY4c081MTdaWnl1SWVHenRveVpHeUJoUEZGLUJiczVDNVU2Z3NSVjlWWHVVbG5kNmc4bw?oc=5",
       "summary": "跟著政策走輕鬆賺？日股ETF多頭拼圖 股魚：「有這檔」才夠 東森新聞",
       "published_at": "2024-12-13T08:00:00+00:00",
+      "source": "Google 新聞－股魚",
+      "category": "投資人－股魚"
+    },
+    {
+      "title": "存0050會不會破產？有圖有證據！股魚算給你看，存20年的結果「錢變好多」 - 商周財富網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBteHBpYUgwT3NWT1NBeTJjSXJwTjdGUWFMamZ3TkJSNV9GN2JYaHJwTXdieGZ4Y1Q0VlZjZ0J2Q2wyM1lPU2ZOcHZfaDdIMjVVR3loX3d1eE1uOVZEU1lmc0pVaTg5Zm5fVGNwM3VmajVQRXpIZ3c?oc=5",
+      "summary": "存0050會不會破產？有圖有證據！股魚算給你看，存20年的結果「錢變好多」 商周財富網",
+      "published_at": "2024-11-21T08:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
     },
@@ -4672,14 +4616,6 @@
       "published_at": "2024-04-03T07:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
-    },
-    {
-      "title": "卜蜂、中保、崑鼎…「20年從沒換過股！」老手12檔私藏名單曝：做好１件事、亂世也不怕- 基金 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xTDFVd0t5TW9nczdGSk9uSkxWVmJGdmJObVNEeUJTSzVaZXZnLXRDQXBMUW1fN2I1Wm80WHc5VzYwSERMMFZQczBiQVpZMkM0ZjRxOVNyQi1iVE9WNzlYOVhvd2JDU2U0MlE?oc=5",
-      "summary": "卜蜂、中保、崑鼎…「20年從沒換過股！」老手12檔私藏名單曝：做好１件事、亂世也不怕- 基金 旺得富理財網",
-      "published_at": "2024-03-30T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "挑對產業龍頭股賺20倍，華倫老師點出選擇「護城河個股」5大關鍵 - 今周刊",
@@ -4698,6 +4634,14 @@
       "category": "投資人－施昇輝"
     },
     {
+      "title": "上班族沒空盯盤怎麼找買點？20年投資老手：「兩時機進場」打造穩定被動收入 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yRWNjWmJRa3Q0bnlVMWtLLU9sQTNfXzBOM0FfV3dJVHZ3YlJ5YXRQNm1jRVlGeHQ1VWlfSFUzemdVLWVWYUJzR3lmTUZuT1ppaWVtUll6SnpGcTNVUnlJaUIyNEptOGtvdThDNVlSZXVCM1FCYWoxS1hMMA?oc=5",
+      "summary": "上班族沒空盯盤怎麼找買點？20年投資老手：「兩時機進場」打造穩定被動收入 財訊",
+      "published_at": "2023-12-04T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
       "title": "買ETF可以賺大錢？施昇輝：投資忌諱拿特例當通則，曝「操作策略」掌握進出時機 - 財訊",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Rmlvby1NT2dHdFEtSTN5X3V6SU5waWp5M2N0OWpRN2RJb21DRzBxUWkxRmp1alNObXZRcjNZTVgxRnY2dWR4eFRBR2I0ZVA5Z2J4Y1pDODRpbkUycGl2cEs3a2NBQmxwNnEya1F3SHhULXI4YXVSVXotbw?oc=5",
       "summary": "買ETF可以賺大錢？施昇輝：投資忌諱拿特例當通則，曝「操作策略」掌握進出時機 財訊",
@@ -4712,14 +4656,6 @@
       "published_at": "2023-10-16T07:00:00+00:00",
       "source": "Google 新聞－施昇輝",
       "category": "投資人－施昇輝"
-    },
-    {
-      "title": "華倫 | 股利與成長 x 雙贏實戰 - CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNVHhnMEgxZ0tYNVRIUGxRRno2LVZkcGF0Z2R0MWgyeVE4dW5aYlFGWFAxOGt2UW9SMUdfLWlvMWZ6QmpOMGVuRUl1cE1SdWdqQ2tJcFRnQmpYQQ?oc=5",
-      "summary": "華倫 | 股利與成長 x 雙贏實戰 CMoney",
-      "published_at": "2023-05-18T15:47:43+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "金融股沒發股利就沒價值了？股魚：股價修正是機會還是危機，端看你是哪種投資人 - 商周財富網",
@@ -4738,12 +4674,12 @@
       "category": "投資人－施昇輝"
     },
     {
-      "title": "買10元中華食漲到70、80元...都還在買！華倫：存股首選2特質長線贏大盤 - 幸福熟齡",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15Ym1QbnVQQzFNX2p1czB3VFJWbFE4RzN2cURxZEtUVGs5UEJlaVA3amZBVmZ6Xzhwb1hQUWJqbVNPZF9LNmdtWmRiSnNQYjJBcVlobmN1MHVWbmhFclRhdnBWbmZrcFhOUEc2YmV1cndUeHI3MERRbExfTQ?oc=5",
-      "summary": "買10元中華食漲到70、80元...都還在買！華倫：存股首選2特質長線贏大盤 幸福熟齡",
-      "published_at": "2023-02-24T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "title": "興櫃飆股1》興櫃股票怎麼買？一次看懂4大進場時機點，把握蜜月期可望先後拉一波 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqa2NKVTVsMnhKMFRTX3dyUDVVS1ZFMjdBbEZSOXlWOVVUQUJDNEt5bUktVzhFTm96NUt2OHRYLUtQT2VqOEtDV3luVHRzd0hkZHJvdUIzSnBKX2RsQkYtaW1NZkN0TDRqbTZHYjVFamcyTUVBU0FkaEpRMA?oc=5",
+      "summary": "興櫃飆股1》興櫃股票怎麼買？一次看懂4大進場時機點，把握蜜月期可望先後拉一波 財訊",
+      "published_at": "2023-03-06T08:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "【達人理財】大浪來了也不怕 股魚靠山式投資年領百萬息收 - 鏡週刊Mirror Media",
@@ -4752,22 +4688,6 @@
       "published_at": "2023-01-23T08:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
-    },
-    {
-      "title": "45歲財富自由，不工作也能年領250萬股息！他效法巴菲特投資策略，6 條件篩出優質存股標的 - 風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZjI4SWtIaVRzalN1TXhoX3h3djlONFBTM3BKWTVBd0pnSGliVzNOSjdHTXJ6TlZ0R3VYX04zTlJMNk1YYUhoaEZtRkV5Vmc?oc=5",
-      "summary": "45歲財富自由，不工作也能年領250萬股息！他效法巴菲特投資策略，6 條件篩出優質存股標的 風傳媒",
-      "published_at": "2023-01-11T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "【零股攻略3】持股一度蒸發千萬仍在搬零股 華倫老師續買的是這3類股 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPVEdOVV9XQUhQM2lFb3JZa2tsOEQxX3lOVFhIMWpyOE1WcnY0N2MtTHktNW02YW4wWHE1RFNQXzU5d3lVYTg5eFcwUlRFUF9VbXVZSFFqZDE3TnZaRUE?oc=5",
-      "summary": "【零股攻略3】持股一度蒸發千萬仍在搬零股 華倫老師續買的是這3類股 鏡週刊Mirror Media",
-      "published_at": "2022-12-15T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "國中代課老師存股17年，51歲躺領250萬股息、身價膨脹6千萬：存股，我選這4種股票 - 幸福熟齡",
@@ -4802,28 +4722,12 @@
       "category": "投資人－施昇輝"
     },
     {
-      "title": "傻傻把錢放定存，小心通膨巨獸全吃光！華倫老師用6招選出長期獲利好公司，滾出6 千萬資產 - 風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tTng3M180Vk5Oa1pkanBCTlR1S0QybTVwQ2lTR0xfYU9TdzB3OV9saGxSVXFkY1dxYzhDSk8zcGdadEh0V1ltZ2VqeXlYZm8?oc=5",
-      "summary": "傻傻把錢放定存，小心通膨巨獸全吃光！華倫老師用6招選出長期獲利好公司，滾出6 千萬資產 風傳媒",
-      "published_at": "2022-01-04T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "為什麼投資0050、0056，不買個股？樂活大叔施昇輝揭開「投資達人」不肯承認的真相 - 商業周刊",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00M2MzazEyVUlJVEwzZUowVkdreHkzRzZ5VjZ1VEJINThLS1R3RHhDZGxrNkRCdFZMSEhxVWxzUktuUVB0RGhGeUEwWlJTNnhvX3czckNpeUdoUGREYlAzYnBMMVowUQ?oc=5",
       "summary": "為什麼投資0050、0056，不買個股？樂活大叔施昇輝揭開「投資達人」不肯承認的真相 商業周刊",
       "published_at": "2021-12-28T08:00:00+00:00",
       "source": "Google 新聞－施昇輝",
       "category": "投資人－施昇輝"
-    },
-    {
-      "title": "存股懶人包》3大忌 「賠到不肯停損」最慘 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zNkg4WmY1WXB3UVR3RVh5cTFJcGxnTk56MmlQSHQzbEVCR1VzUVQwMEc5LW5obktFbTdrNFcxYzhWci1YUmtEcVpWZTdWYnYxREd3LXRaYjdJSVBWaDF3VDN4X2laSjNvWHFxZVU0bklyUUJHYl9yLVVoVQ?oc=5",
-      "summary": "存股懶人包》3大忌 「賠到不肯停損」最慘 財訊",
-      "published_at": "2021-11-21T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "財訊新聞中心｜所有內容-財訊雙週刊 - 財訊",
@@ -4848,6 +4752,14 @@
       "published_at": "2021-07-02T07:00:00+00:00",
       "source": "Google 新聞－施昇輝",
       "category": "投資人－施昇輝"
+    },
+    {
+      "title": "投資該單筆投入還是分批買進？投資達人3層面分析：選「這個方法」報酬率比較好！ - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lTnpBSTVsTTRibU52WXNoSXhlMndIQXpXUXZGZmRBSEl2NnphX2hqS0dJVkFqWm9LTTh5M2k2RHJlOG1Jb2Fyc3VoM0ozNVpPYzJiSlIxVFJFNXNWS3RycW9ZLXhzaEJFa3NRUHdCOVdYRGRLM29qMFJGaw?oc=5",
+      "summary": "投資該單筆投入還是分批買進？投資達人3層面分析：選「這個方法」報酬率比較好！ 財訊",
+      "published_at": "2021-06-27T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "影片》股魚親授愈跌賺愈多的投資方法！ - Smart自學網",
@@ -4882,60 +4794,12 @@
       "category": "投資人－華倫老師（周文偉）"
     },
     {
-      "title": "【認識風險篇】退休工程師不看盤 看燈號盯財報遨遊股海賺 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3d0l2N1F3RjlXNTc2bEczTVhLTXd4dWs5ZEphR2E2QU5KZzctTFcyQTdMZEYyUFc4T2JVOFZueFM1WmZ3N0VFMnI3bVlVZXJzTXNLVXM4MlRLMG8?oc=5",
-      "summary": "【認識風險篇】退休工程師不看盤 看燈號盯財報遨遊股海賺 鏡週刊Mirror Media",
-      "published_at": "2020-12-25T08:00:00+00:00",
-      "source": "Google 新聞－股魚",
-      "category": "投資人－股魚"
-    },
-    {
-      "title": "【宅食經濟4】比台積電還賺！ 這2檔股票買來放著不管年賺20% - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZGhmUnVaNUdkMW5kV0hJNzdXV0VpcHNoa2luc0FKOGVQWUw3TTB2R0lZWHhnSGdWbFNTcU1teF9qVDhJYVRSbjVlVU9hN21uUlVhWTY4OHlFUzQ?oc=5",
-      "summary": "【宅食經濟4】比台積電還賺！ 這2檔股票買來放著不管年賺20% 鏡週刊Mirror Media",
-      "published_at": "2020-10-26T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "小資族買「零股」！他月投資1萬買進3檔...3招讓錢滾大 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByVi1wNzZ3bGZuVXJrWHVNdGhiaktFUGJ2S1hxU0hkbm5tV3NYU25FSTR0Q1FMeUdpY2Ewa1NtXzhxYjdac2NJYkxVdUh2Zk5KWEHSAVBBVV95cUxORlZkYTJmVko0UTNiUDZMS2JNWG45UTdWSHdOQkdXVVdmdDRQWldNbjJXaldLVy00QVAwTlFSd1ZpdHhpMnV2Si1YZ1lxUjJoLQ?oc=5",
-      "summary": "小資族買「零股」！他月投資1萬買進3檔...3招讓錢滾大 ETtoday財經雲",
-      "published_at": "2020-09-04T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "存股看長不看短 平均年賺12% - Smart自學網",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWt0QUtsT29ZWVRkSEk1OFZfY1QydHRLbnVBNl9fOEdxOHJ4dE8tQm5vVVB1TThadHM1UlFoV0VOTDc2amRvUjFFa29zTGxYN0dpaEN2bDZCN3ZDMEo5Z29fT0liWm9DWG5RMWJsWHh5UXF3N2d3dU83c1dySXNXUg?oc=5",
-      "summary": "存股看長不看短 平均年賺12% Smart自學網",
-      "published_at": "2020-08-01T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "電子工程師股魚利用周末學投資 以「不看盤投資術」的投資哲學每年穩穩賺20％ - CMoney",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tXzU3TDRXRndFUXcxTy1UQXZUX29UVVEtb3I3RjJHaUFLSEsyRkwzOWRKcG81cDZBNlNON0h6NnQteWVON19TbGxnX1NCQk42MTNWbGpTWHBReXd6dkg0N21JQUc?oc=5",
       "summary": "電子工程師股魚利用周末學投資 以「不看盤投資術」的投資哲學每年穩穩賺20％ CMoney",
       "published_at": "2020-03-12T09:39:20+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
-    },
-    {
-      "title": "年領破百萬！存股3天王公開「2020口袋名單」 萬點不怕：選股不選市 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ReF9mYnd4bkg1RkZhUmlZdVA1QjVTXzVJMnVrVFMzak82MENTOHJscGdqTEZINHRNbU96QlNXVUZSS2dCQWl6ZHZRLXB3cVdOSFHSAVBBVV95cUxPNjZCeVp0Wl92Z0ZBV3N1aWZ3dkN6dmNkQzB5alNGRmpqakhjNWR3YTNTN3gtM3FrajVOY2FLSzVrQ1VDR2p4TVhQWjlNZENlQg?oc=5",
-      "summary": "年領破百萬！存股3天王公開「2020口袋名單」 萬點不怕：選股不選市 ETtoday財經雲",
-      "published_at": "2020-01-05T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "價值投資達人》流浪教師華倫靠「複利威力」存股 一年領息170萬元 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SU3p6TXVLRllWQ3dzMUs5QkM5YWNXZlM0UUFDR2VGSDBmOUlMVTUwV0dmNkFaQU43ZUVTOHNHdjlmSlFpZFdCTXhBNXk3X0dWcGlPVG1wbWlSVktzSUhURFp6X0FlXzFBME1UcXA1bFdrbkduM2hudWZySXpPWGc?oc=5",
-      "summary": "價值投資達人》流浪教師華倫靠「複利威力」存股 一年領息170萬元 今周刊",
-      "published_at": "2019-12-11T08:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
     },
     {
       "title": "股魚 20 年來不看盤，就靠 5 大指標找潛力股！幫太太買隱形眼鏡，竟也能挖到績優股！ - CMoney",
@@ -4946,12 +4810,20 @@
       "category": "投資人－股魚"
     },
     {
-      "title": "華倫老師讓每一塊錢都替你賺錢 專注市場上5%股票，12年滾出3000萬 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PbGRrY1U2YWdvall1QXBSQjF1bzlJcXREaUJHWWI4dVo5by1faGRIZ0FTQmZFOHdIZDRSUFB0WDVQSG85aS1Sd2pwOFNXTGs0NFFpT0J1YUxuSnVsakU4Z0dGRFZUT0hKMk5VVmR5NFBoM0diM3Q0Z01EUQ?oc=5",
-      "summary": "華倫老師讓每一塊錢都替你賺錢 專注市場上5%股票，12年滾出3000萬 財訊",
-      "published_at": "2019-07-06T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
+      "title": "存了股票，要抱多久才能賣？ 用「固定報酬率」收割守住獲利果實 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tb1RVWk9Nd1BqLTRtYWFvMzF5OS1WQ0Z0R0pKdVZfYkxmdU1PR1BITlJMdFNzc3JRb2xfdnVBWENISHNEeDZ3ZFhkWjlpWGtGS05zNVRIcXVIZ2JsMmR6clFJMlZobEcyVUdLZGtiZ0x6VE50enl4MHVNOA?oc=5",
+      "summary": "存了股票，要抱多久才能賣？ 用「固定報酬率」收割守住獲利果實 財訊",
+      "published_at": "2019-08-17T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
+    },
+    {
+      "title": "痛下決心砍股票 才是獲利的開始 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YdWFUMGh2WHJGblRpTnAyOXJXaHR2R1F1eUVneWJBUEE1YzM4R2NqaUpMYVlWZGNDOEZ4T2RBVE83N3lNazhwUEs4YXB4Smc2RGFCVHVrdk40VG96U2pQVms3RW1xX2MzRXhtcEN6RE1ETFd4TnVXWFBNWQ?oc=5",
+      "summary": "痛下決心砍股票 才是獲利的開始 財訊",
+      "published_at": "2019-05-18T07:00:00+00:00",
+      "source": "財訊",
+      "category": "投資理財"
     },
     {
       "title": "【投資理財/股市】年領171萬股息！老手教你避開高息股投資三大雷區 - 今周刊",
@@ -4978,30 +4850,6 @@
       "category": "投資人－華倫老師（周文偉）"
     },
     {
-      "title": "【流浪教師存股術】他當代課老師教過13所國中 靠存股終於告別流浪 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZmRmandYakVVMHFsMzZVZ0o0RElmR2hLLWt2MEhObjBDR2xoY1pZMkI4LW5UZ2dWZUJjNlN3Qkd2b0N6ZEIxRDM5czcxLWphLXFidjI3WlRDNjg?oc=5",
-      "summary": "【流浪教師存股術】他當代課老師教過13所國中 靠存股終於告別流浪 鏡週刊Mirror Media",
-      "published_at": "2018-06-20T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "【流浪教師存股術】逛賣場挑雙贏股 流浪教師3千萬退休金自己掙 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fWkpSWXdoUW0wRzR2RkN5QUJid2NuZHNuNUpWN1hMTElEeGJNQUxXQUstbV8zWUJkQkpSbVpBbDJVTWlrSU8tV1pJV0lLclZrZHM4emR5Y0x5azBCbHc?oc=5",
-      "summary": "【流浪教師存股術】逛賣場挑雙贏股 流浪教師3千萬退休金自己掙 鏡週刊Mirror Media",
-      "published_at": "2018-06-20T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "【流浪教師存股術】他用4條件篩選長抱這檔股票 13年賺超過6倍 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JWGpOMDhRR2ZMdW0zcUNsZmIybXdyYm9UOWlIaGw3T0hOM0VvUE5CZnZpb1p0eFBKSjhnbUVwUEo3NjBXbkFtNmg1LXliVmhFWTRPWE53V3lDZDA?oc=5",
-      "summary": "【流浪教師存股術】他用4條件篩選長抱這檔股票 13年賺超過6倍 鏡週刊Mirror Media",
-      "published_at": "2018-06-20T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "股魚用3本筆記累積千萬資產 年領股利50萬元 - Smart自學網",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOEhYVjQ3UFVLSTFCbk5weHNDN1o2VllMd1BFd2ZmRmNpa0ZoRjhheTdMMVNCZlplWmw5NkFGYl9PdFItUjNXeVFTbmlWS2hoVlVLOTNLajZOTXFNOGw3dDh6MFdKbG83Y3FEUVVHWkk1dWRkdGRMVGxR?oc=5",
       "summary": "股魚用3本筆記累積千萬資產 年領股利50萬元 Smart自學網",
@@ -5010,34 +4858,10 @@
       "category": "投資人－股魚"
     },
     {
-      "title": "【巴菲特股東會專題報導】學股神一樣思考 找出台灣12檔「金牛股」 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Q0pVenJsdDBiYmJxbWVUek00QWQ3b1F5LUUzNkFRYXdER1lhT1JUX01iWmNKUzlSd3pkaS1RanZzc0hiZW5EYUtRaUdwYV9zWFMzczNCbUxhNnRXdkk4RlZmU0RZaGJpVHpFdkZ0c2RCRnFGSXNrck0tTHVmbkk?oc=5",
-      "summary": "【巴菲特股東會專題報導】學股神一樣思考 找出台灣12檔「金牛股」 今周刊",
-      "published_at": "2017-05-11T07:00:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
-      "title": "流浪教師存零股存到3000萬 - CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsX1JqbElUOE4yN1FxLWw4N2U1WHRKcS1pd3JzaU1Jb0NCWTVGSURQQ2RhSy1HaXJFYVA3Q294ZENNS1JwQV9NTW5jQWxtLXFmUFRmOGxGRVJ3WlJmUlJMRV9VaWM?oc=5",
-      "summary": "流浪教師存零股存到3000萬 CMoney",
-      "published_at": "2017-04-06T14:56:00+00:00",
-      "source": "Google 新聞－華倫老師",
-      "category": "投資人－華倫老師（周文偉）"
-    },
-    {
       "title": "誰是股魚？ - 不看盤投資術 - 股魚 ｜投資小學堂 - CMoney",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlSTIzX3hoVm4tQkhsTGJXbDV5V2RPV1NSVEZ5MjFpWWIyeGhZUE04azdXWkpJTEFnSlhCNVl3TmstRm9hVy0yZXI2NlRRcTl6Y3d3T2ZJN3JxZjFBcWN1ejFvdUY?oc=5",
       "summary": "誰是股魚？ - 不看盤投資術 - 股魚 ｜投資小學堂 CMoney",
       "published_at": "2015-09-19T02:21:34+00:00",
-      "source": "Google 新聞－股魚",
-      "category": "投資人－股魚"
-    },
-    {
-      "title": "價值投資達人股魚 - 教你3種估價法 算出好股合理價 - CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKYUpTd2gzbDEyWUM1SXNTUk43aklWcnlIcm9yQ0ZyOHVjeHU5QkNTcU9jbDN2b3JGUW84ZUZHV21Fak1qZ1Y2QlZHV0ZlVEViLTRxenphazNGamxfQXNjeWdocFI?oc=5",
-      "summary": "價值投資達人股魚 - 教你3種估價法 算出好股合理價 CMoney",
-      "published_at": "2014-06-05T07:00:00+00:00",
       "source": "Google 新聞－股魚",
       "category": "投資人－股魚"
     },
