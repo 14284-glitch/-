@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-01T02:56:39.487523+08:00",
-  "finished_at": "2026-12-01T02:59:54.431517+08:00",
+  "started_at": "2026-12-01T11:35:04.674078+08:00",
+  "finished_at": "2026-12-01T11:38:24.995392+08:00",
   "trigger": "github",
   "status": "warning",
-  "host": "runnervm3lb7s",
+  "host": "ip-10-0-135-112",
   "steps": [
     {
       "name": "更新財經新聞",
@@ -12,8 +12,8 @@
     },
     {
       "name": "更新ETF熱門成交排行",
-      "status": "success",
-      "message": "成功 50 項，失敗 0 項"
+      "status": "warning",
+      "message": "即時來源暫時無法連線，沿用最近成功資料：('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "name": "更新台股行情",
@@ -28,17 +28,17 @@
     {
       "name": "更新法人與籌碼資料",
       "status": "success",
-      "message": "成功 73 項，失敗 0 項"
+      "message": "成功 74 項，失敗 0 項"
     },
     {
       "name": "更新最近一次基本面與估值",
       "status": "warning",
-      "message": "成功更新 50 項；23 個標的暫無新資料，已保留最近成功資料"
+      "message": "成功更新 50 項；24 個標的暫無新資料，已保留最近成功資料"
     },
     {
       "name": "更新最新股利公告與發放日",
       "status": "success",
-      "message": "成功 73 項，失敗 0 項"
+      "message": "成功 74 項，失敗 0 項"
     },
     {
       "name": "更新FRED與ALFRED總體資料",
