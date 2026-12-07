@@ -1,258 +1,258 @@
 {
   "ranking_method": "latest_daily_traded_value",
   "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?type=ALLBUT0999&response=json",
-  "source_date": "115年12月04日 每日收盤行情(全部(不含權證、牛熊證、可展延牛熊證))",
-  "updated_at": "2026-12-07T05:05:48.561046+08:00",
+  "source_date": "115年12月07日 每日收盤行情(全部(不含權證、牛熊證、可展延牛熊證))",
+  "updated_at": "2026-12-08T02:59:53.392742+08:00",
   "items": [
-    {
-      "code": "00631L",
-      "name": "元大台灣50正2",
-      "traded_value": 13082668347
-    },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "traded_value": 9869707136
+      "traded_value": 20175320444
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "traded_value": 17987418365
     },
     {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "traded_value": 8574580490
+      "traded_value": 9364202280
     },
     {
       "code": "00406A",
       "name": "主動中信台灣收益",
-      "traded_value": 5587663300
-    },
-    {
-      "code": "00919",
-      "name": "群益台灣精選高息",
-      "traded_value": 5518036165
-    },
-    {
-      "code": "00685L",
-      "name": "群益臺灣加權正2",
-      "traded_value": 4564316997
+      "traded_value": 7911448843
     },
     {
       "code": "00632R",
       "name": "元大台灣50反1",
-      "traded_value": 3733598106
+      "traded_value": 6201621972
     },
     {
-      "code": "00991A",
-      "name": "主動復華未來50",
-      "traded_value": 2288370786
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
+      "traded_value": 5843252254
     },
     {
-      "code": "009816",
-      "name": "凱基台灣TOP50",
-      "traded_value": 1688745469
-    },
-    {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "traded_value": 1490726856
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "traded_value": 5722673641
     },
     {
       "code": "0056",
       "name": "元大高股息",
-      "traded_value": 1382940197
+      "traded_value": 3093467315
     },
     {
-      "code": "00992A",
-      "name": "主動群益科技創新",
-      "traded_value": 1255890196
-    },
-    {
-      "code": "00830",
-      "name": "國泰費城半導體",
-      "traded_value": 1225095162
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "traded_value": 2511714151
     },
     {
       "code": "00878",
       "name": "國泰永續高股息",
-      "traded_value": 1207281273
+      "traded_value": 2090819751
     },
     {
-      "code": "00403A",
-      "name": "主動統一升級50",
-      "traded_value": 1039451330
-    },
-    {
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "traded_value": 879827335
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "traded_value": 1878189726
     },
     {
       "code": "0052",
       "name": "富邦科技",
-      "traded_value": 872297251
+      "traded_value": 1788417378
     },
     {
-      "code": "00663L",
-      "name": "國泰臺灣加權正2",
-      "traded_value": 781127757
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "traded_value": 1751780195
     },
     {
-      "code": "009828",
-      "name": "中信台日韓PCB",
-      "traded_value": 776000761
+      "code": "00403A",
+      "name": "主動統一升級50",
+      "traded_value": 1471341687
     },
     {
       "code": "006208",
       "name": "富邦台50",
-      "traded_value": 707804460
+      "traded_value": 1379656733
     },
     {
-      "code": "00927",
-      "name": "群益半導體收益",
-      "traded_value": 636070416
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "traded_value": 1266879009
     },
     {
-      "code": "00881",
-      "name": "國泰台灣科技龍頭",
-      "traded_value": 575542189
+      "code": "00663L",
+      "name": "國泰臺灣加權正2",
+      "traded_value": 1124627587
     },
     {
-      "code": "00982A",
-      "name": "主動群益台灣強棒",
-      "traded_value": 444484971
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "traded_value": 967135994
     },
     {
       "code": "00675L",
       "name": "富邦臺灣加權正2",
-      "traded_value": 433605406
+      "traded_value": 930584663
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "traded_value": 766250186
+    },
+    {
+      "code": "00927",
+      "name": "群益半導體收益",
+      "traded_value": 670466376
+    },
+    {
+      "code": "00830",
+      "name": "國泰費城半導體",
+      "traded_value": 641522326
     },
     {
       "code": "00935",
       "name": "野村臺灣新科技50",
-      "traded_value": 422859207
-    },
-    {
-      "code": "00947",
-      "name": "台新臺灣IC設計",
-      "traded_value": 415252811
-    },
-    {
-      "code": "00891",
-      "name": "中信關鍵半導體",
-      "traded_value": 408603589
-    },
-    {
-      "code": "00662",
-      "name": "富邦NASDAQ",
-      "traded_value": 372072890
-    },
-    {
-      "code": "00953B",
-      "name": "群益優選非投等債",
-      "traded_value": 368537207
-    },
-    {
-      "code": "00875",
-      "name": "國泰網路資安",
-      "traded_value": 351695121
+      "traded_value": 547926343
     },
     {
       "code": "00400A",
       "name": "主動國泰動能高息",
-      "traded_value": 341513829
+      "traded_value": 514379634
     },
     {
-      "code": "00646",
-      "name": "元大S&P500",
-      "traded_value": 336356461
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "traded_value": 472449965
     },
     {
-      "code": "00637L",
-      "name": "元大滬深300正2",
-      "traded_value": 328733575
-    },
-    {
-      "code": "00892",
-      "name": "富邦台灣半導體",
-      "traded_value": 318777400
-    },
-    {
-      "code": "009829",
-      "name": "大華韓國KOSPI50",
-      "traded_value": 309696630
-    },
-    {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "traded_value": 294404741
-    },
-    {
-      "code": "00708L",
-      "name": "期元大S&P黃金正2",
-      "traded_value": 285232263
-    },
-    {
-      "code": "00418A",
-      "name": "主動復華台灣新星",
-      "traded_value": 282984905
-    },
-    {
-      "code": "00985A",
-      "name": "主動野村台灣50",
-      "traded_value": 263035020
-    },
-    {
-      "code": "00405A",
-      "name": "主動富邦台灣龍耀",
-      "traded_value": 239113897
-    },
-    {
-      "code": "00407A",
-      "name": "主動凱基台灣",
-      "traded_value": 217609470
+      "code": "009828",
+      "name": "中信台日韓PCB",
+      "traded_value": 468883255
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "traded_value": 212807936
+      "traded_value": 447603535
     },
     {
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
-      "traded_value": 211549779
+      "code": "00891",
+      "name": "中信關鍵半導體",
+      "traded_value": 421106415
     },
     {
-      "code": "00670L",
-      "name": "富邦NASDAQ正2",
-      "traded_value": 211479505
+      "code": "00708L",
+      "name": "期元大S&P黃金正2",
+      "traded_value": 417114496
     },
     {
-      "code": "00715L",
-      "name": "期街口布蘭特正2",
-      "traded_value": 202081358
+      "code": "00980A",
+      "name": "主動野村臺灣優選",
+      "traded_value": 356555003
     },
     {
-      "code": "00673R",
-      "name": "期元大S&P原油反1",
-      "traded_value": 193406918
+      "code": "00407A",
+      "name": "主動凱基台灣",
+      "traded_value": 350428642
     },
     {
-      "code": "00757",
-      "name": "統一FANG+",
-      "traded_value": 189579617
+      "code": "00662",
+      "name": "富邦NASDAQ",
+      "traded_value": 343032651
     },
     {
-      "code": "00735",
-      "name": "國泰臺韓科技",
-      "traded_value": 184428386
+      "code": "00947",
+      "name": "台新臺灣IC設計",
+      "traded_value": 341472754
+    },
+    {
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "traded_value": 333904555
+    },
+    {
+      "code": "00985A",
+      "name": "主動野村台灣50",
+      "traded_value": 305598087
+    },
+    {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "traded_value": 305568501
+    },
+    {
+      "code": "00875",
+      "name": "國泰網路資安",
+      "traded_value": 302877384
+    },
+    {
+      "code": "00418A",
+      "name": "主動復華台灣新星",
+      "traded_value": 294314742
+    },
+    {
+      "code": "00923",
+      "name": "群益台ESG低碳50",
+      "traded_value": 246539952
+    },
+    {
+      "code": "00990A",
+      "name": "主動元大AI新經濟",
+      "traded_value": 242601473
     },
     {
       "code": "00415A",
       "name": "主動群益核心50",
-      "traded_value": 177496332
+      "traded_value": 232849418
     },
     {
-      "code": "00738U",
-      "name": "期元大道瓊白銀",
-      "traded_value": 165606494
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "traded_value": 214439712
+    },
+    {
+      "code": "00892",
+      "name": "富邦台灣半導體",
+      "traded_value": 214029135
+    },
+    {
+      "code": "00646",
+      "name": "元大S&P500",
+      "traded_value": 199019023
+    },
+    {
+      "code": "00676R",
+      "name": "富邦臺灣加權反1",
+      "traded_value": 190753923
+    },
+    {
+      "code": "00953B",
+      "name": "群益優選非投等債",
+      "traded_value": 189141482
+    },
+    {
+      "code": "00416A",
+      "name": "主動台新臺灣中小",
+      "traded_value": 164641377
+    },
+    {
+      "code": "00715L",
+      "name": "期街口布蘭特正2",
+      "traded_value": 162766181
+    },
+    {
+      "code": "00637L",
+      "name": "元大滬深300正2",
+      "traded_value": 152861959
+    },
+    {
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "traded_value": 150718909
     }
   ]
 }
