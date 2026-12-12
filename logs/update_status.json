@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-12T14:22:24.471315+08:00",
-  "finished_at": "2026-12-12T14:25:28.388639+08:00",
+  "started_at": "2026-12-12T20:04:12.808443+08:00",
+  "finished_at": "2026-12-12T20:07:28.552937+08:00",
   "trigger": "github",
   "status": "warning",
   "host": "runnervm5g69j",
