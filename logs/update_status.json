@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-25T10:52:12.392931+08:00",
-  "finished_at": "2026-12-25T10:55:21.849220+08:00",
+  "started_at": "2026-12-25T21:29:52.943925+08:00",
+  "finished_at": "2026-12-25T21:32:18.414553+08:00",
   "trigger": "github",
   "status": "warning",
-  "host": "runnervmee2he",
+  "host": "ip-10-0-136-35",
   "steps": [
     {
       "name": "更新財經新聞",
