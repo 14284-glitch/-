@@ -2,7 +2,7 @@
   "ranking_method": "latest_daily_traded_value",
   "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?type=ALLBUT0999&response=json",
   "source_date": "115年12月24日 每日收盤行情(全部(不含權證、牛熊證、可展延牛熊證))",
-  "updated_at": "2026-12-26T10:43:17.789980+08:00",
+  "updated_at": "2026-12-26T20:48:03.065044+08:00",
   "items": [
     {
       "code": "00631L",
